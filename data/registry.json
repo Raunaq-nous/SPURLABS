@@ -505,7 +505,30 @@
     "Signal ingestion from plans, queues, permits and filings, with entity resolution across sources",
     "Fit scoring against the customer’s criteria, with the evidence behind each score",
     "Build Advisor: a deliverability model across turbine slots, transformer lead times, contractor backlog, craft labor, interconnection and gas supply, each verdict linked to its source"
-   ]
+   ],
+   "screens": [
+    {
+     "file": "assets/tools/opportunity-map/s01-tracked-clients.jpg",
+     "title": "Tracked clients",
+     "what": "The directory of 76 clients and organisations the map watches for project signals."
+    },
+    {
+     "file": "assets/tools/opportunity-map/s02-project-profiles.jpg",
+     "title": "Project profiles",
+     "what": "Key projects with a profile for each: stage, capacity, planned and actual cost, dates and delay."
+    },
+    {
+     "file": "assets/tools/opportunity-map/s03-build-advisor.jpg",
+     "title": "Build advisor",
+     "what": "Picks the best-fit delivery model for a planned build from industry, region, size and priorities, with Yard experience alongside."
+    },
+    {
+     "file": "assets/tools/opportunity-map/s04-delivery-models.jpg",
+     "title": "Delivery models",
+     "what": "How each delivery model has performed in the Yard: number of projects, median cost against plan and median delay."
+    }
+   ],
+   "built_in": "Project Intelligence Toolkit"
   },
   {
    "id": "generative-concepts",
@@ -671,7 +694,50 @@
     "Escalation and currency by published cost indices",
     "Contingency drawn from the quantified risk distribution, not a percentage",
     "Estimate classification by design maturity, against AACE International 18R-97"
-   ]
+   ],
+   "screens": [
+    {
+     "file": "assets/tools/cost-line/s01-source-workbook.jpg",
+     "title": "Source workbook",
+     "what": "The Excel workbook that powers every cost, broken into inputs, formulas, reference tables and KPIs."
+    },
+    {
+     "file": "assets/tools/cost-line/s02-projects.jpg",
+     "title": "Projects",
+     "what": "Start a new cost estimate or reopen a saved one."
+    },
+    {
+     "file": "assets/tools/cost-line/s03-project-properties.jpg",
+     "title": "Project properties",
+     "what": "Set the project basics: units, product, region, procurement approach and currency, with a side panel recording where each value came from."
+    },
+    {
+     "file": "assets/tools/cost-line/s04-field-data-trace.jpg",
+     "title": "Field data",
+     "what": "The reservoir and field inputs in one table, each with its source and valid range, plus a trace panel on the right."
+    },
+    {
+     "file": "assets/tools/cost-line/s05-production-profile.jpg",
+     "title": "Production profile",
+     "what": "A 20-year oil and water production forecast generated from the field inputs and shown as a chart."
+    },
+    {
+     "file": "assets/tools/cost-line/s06-concept-selector.jpg",
+     "title": "Concept selection",
+     "what": "Pick the development concept, such as a tension leg platform, and the export routes."
+    },
+    {
+     "file": "assets/tools/cost-line/s07-schematic.jpg",
+     "title": "Schematic and capital total",
+     "what": "Build the facility from components and pipelines; the capital total updates as each piece is added."
+    },
+    {
+     "file": "assets/tools/cost-line/s08-cost-sheet-trace.jpg",
+     "title": "Cost sheet with trace",
+     "what": "One component priced bottom-up from quantity times unit rate, with engineering, management and contingency added and the formula behind a line opened up."
+    }
+   ],
+   "built_in": "Costline"
   },
   {
    "id": "investment-case",
@@ -740,7 +806,50 @@
     "Discounted cash flow with financing, debt sizing and coverage ratios",
     "Stochastic returns from the P50 and P80 cost and date distributions",
     "Scenario and sensitivity analysis on every driver"
-   ]
+   ],
+   "screens": [
+    {
+     "file": "assets/tools/investment-case/s01-oracle-home.jpg",
+     "title": "Enter company",
+     "what": "The ORACLE start screen. You type a company name and start the build, while the agent activity panel on the right waits for input."
+    },
+    {
+     "file": "assets/tools/investment-case/s02-research.jpg",
+     "title": "Research and comparables",
+     "what": "After the build runs, the research summary card and the agent activity log appear, listing each stage of the workflow and the number of calculation steps produced."
+    },
+    {
+     "file": "assets/tools/investment-case/s03-assumptions.jpg",
+     "title": "Model assumptions",
+     "what": "Revenue and cost assumptions used for the model, such as starting revenue, year 1 growth, gross margin and R&D share of revenue, shown as editable fields."
+    },
+    {
+     "file": "assets/tools/investment-case/s04-income-statement.jpg",
+     "title": "Income statement",
+     "what": "Five-year projection of revenue, gross profit, EBITDA and net income computed by the backend model builder."
+    },
+    {
+     "file": "assets/tools/investment-case/s05-cash-flow.jpg",
+     "title": "Cash flow and revenue chart",
+     "what": "The cash flow tab shows free cash flow per year, followed by the revenue growth chart."
+    },
+    {
+     "file": "assets/tools/investment-case/s06-valuation.jpg",
+     "title": "DCF valuation",
+     "what": "Free cash flow bar chart and the DCF result: enterprise value, WACC and terminal value."
+    },
+    {
+     "file": "assets/tools/investment-case/s07-autonomous-builder.jpg",
+     "title": "Autonomous builder",
+     "what": "An alternative single-input page where the AI classifies the company, finds comparables and builds the model. Its discovery call needs an LLM."
+    },
+    {
+     "file": "assets/tools/investment-case/s08-discovery.jpg",
+     "title": "Interactive discovery",
+     "what": "A questionnaire-driven flow where you give a company name and description, and the questionnaire, comparables, research and reasoning agents report their status on the right."
+    }
+   ],
+   "built_in": "Abacus"
   },
   {
    "id": "generative-scheduling",
@@ -824,7 +933,40 @@
     "Parametric durations and resources from quantities, productivity and crews",
     "Schedule-network Monte Carlo for P50 and P80 dates",
     "Multi-objective genetic algorithm over non-linear, resource-constrained sequences, each option tested by Monte Carlo simulation"
-   ]
+   ],
+   "screens": [
+    {
+     "file": "assets/tools/generative-scheduling/s01-project-3d-model.jpg",
+     "title": "3D project model",
+     "what": "A ten-storey concrete frame described as physical elements and supports; the engine turns these 60 elements into 300 activities."
+    },
+    {
+     "file": "assets/tools/generative-scheduling/s02-recipe.jpg",
+     "title": "Recipe",
+     "what": "The sequence of steps one element needs (rebar, formwork, pour, cure, strip), each with the crew it uses."
+    },
+    {
+     "file": "assets/tools/generative-scheduling/s03-resources.jpg",
+     "title": "Crews and resources",
+     "what": "The crews, materials and production rate the schedules draw on, with their costs."
+    },
+    {
+     "file": "assets/tools/generative-scheduling/s04-cost-vs-time.jpg",
+     "title": "Cost against time trade-off",
+     "what": "Over a thousand valid schedules plotted by duration and total cost, so the cheapest and fastest options can be seen and chosen."
+    },
+    {
+     "file": "assets/tools/generative-scheduling/s05-chosen-schedule.jpg",
+     "title": "Chosen schedule",
+     "what": "The selected schedule as a Gantt chart with crew loading, cost split and a 3D playback of the build."
+    },
+    {
+     "file": "assets/tools/generative-scheduling/s06-compare.jpg",
+     "title": "Compare schedules",
+     "what": "A pinned schedule shown with its duration, cost and how much of each crew and material it actually used."
+    }
+   ],
+   "built_in": "Generative Scheduler"
   },
   {
    "id": "generative-twin",
@@ -899,7 +1041,65 @@
     "Rule-based schematic layout for each industry family",
     "Component model with separate provenance for geometry, position and timing, and render checks before display",
     "IFC4 export of the generated model, with provenance kept for every element"
-   ]
+   ],
+   "screens": [
+    {
+     "file": "assets/tools/generative-twin/s01-upload.jpg",
+     "title": "Upload",
+     "what": "The start screen where you pick a schedule file and add other schedules or documents."
+    },
+    {
+     "file": "assets/tools/generative-twin/s02-column-mapping.jpg",
+     "title": "Column mapping",
+     "what": "A spreadsheet with unfamiliar column names asks you to say which column is the activity, name, location path and dates."
+    },
+    {
+     "file": "assets/tools/generative-twin/s03-project-chooser.jpg",
+     "title": "Project chooser",
+     "what": "Two files were read into three separate projects; you can open them together or one at a time."
+    },
+    {
+     "file": "assets/tools/generative-twin/s04-programme-mode.jpg",
+     "title": "Programme mode",
+     "what": "Each project has its own lane with activity counts and date range, plus a timeline and a list of links between projects."
+    },
+    {
+     "file": "assets/tools/generative-twin/s05-combined-3d-playback.jpg",
+     "title": "Combined 3D playback",
+     "what": "Thirteen sample projects sit in one 3D scene; pressing play shows work appearing as the timeline moves."
+    },
+    {
+     "file": "assets/tools/generative-twin/s06-project-model.jpg",
+     "title": "Project model",
+     "what": "A single project turned into a 3D model, with layer toggles, a work checklist and the stage timeline."
+    },
+    {
+     "file": "assets/tools/generative-twin/s07-inspector-activity.jpg",
+     "title": "Inspector: activity",
+     "what": "Pick any activity to see what it is, its dates and what changes in the 3D scene."
+    },
+    {
+     "file": "assets/tools/generative-twin/s08-inspector-coverage.jpg",
+     "title": "Inspector: coverage",
+     "what": "Shows how many activities became 3D shapes and how many stay on the timeline only."
+    },
+    {
+     "file": "assets/tools/generative-twin/s09-inspector-logic.jpg",
+     "title": "Inspector: logic",
+     "what": "The list of which task must finish before another can start, taken from the schedule."
+    },
+    {
+     "file": "assets/tools/generative-twin/s11-element-inspector.jpg",
+     "title": "Element evidence",
+     "what": "Clicking a shape shows why it exists, how sure the tool is, the dates it appears and the words in the schedule that led to it."
+    },
+    {
+     "file": "assets/tools/generative-twin/s12-exports.jpg",
+     "title": "Exports",
+     "what": "The export menu: offline viewer, audit pack, building model file, data files and spreadsheet."
+    }
+   ],
+   "built_in": "Schedule3D"
   },
   {
    "id": "risk-analysis",
@@ -1047,7 +1247,25 @@
     "Similarity matching on project attributes to assemble comparables",
     "Percentile benchmarking of cost, schedule and performance",
     "Root-cause classification across the reference class"
-   ]
+   ],
+   "screens": [
+    {
+     "file": "assets/tools/precedent/s01-choose-scope.jpg",
+     "title": "Choose what to test",
+     "what": "The start of a Reality Scan: pick an industry, a single project or a company to test."
+    },
+    {
+     "file": "assets/tools/precedent/s02-industry-scope-resolved.jpg",
+     "title": "Industry scope resolved",
+     "what": "Choosing Nuclear resolves to 20 projects, with options to use only the database's own data and to look at cost and schedule."
+    },
+    {
+     "file": "assets/tools/precedent/s03-project-scope-selected.jpg",
+     "title": "Project and comparable peers",
+     "what": "Starting from one project, Flamanville 3, the scan adds its comparable projects automatically: 5 projects in scope."
+    }
+   ],
+   "built_in": "Project Intelligence Toolkit (Reality Scan)"
   },
   {
    "id": "outturn",
@@ -1190,7 +1408,40 @@
     "Capital, commitment and approved-change aggregation across the portfolio",
     "Risk exposure aggregated only from eligible, quantified risks",
     "Readiness thresholds and safety aggregated to the portfolio"
-   ]
+   ],
+   "screens": [
+    {
+     "file": "assets/tools/cockpit/s01-dashboard.jpg",
+     "title": "Dashboard",
+     "what": "Headline numbers, a world map of tracked projects and a filter panel, showing the last 30 days."
+    },
+    {
+     "file": "assets/tools/cockpit/s02-time-window.jpg",
+     "title": "Widen the time window",
+     "what": "Sliding the days-back control to 84 days brings in older news and every figure updates."
+    },
+    {
+     "file": "assets/tools/cockpit/s03-capex-impact-filters.jpg",
+     "title": "Size and impact filters",
+     "what": "Only large projects (over 500 million dollars) with a higher impact score are kept."
+    },
+    {
+     "file": "assets/tools/cockpit/s04-sector-filter.jpg",
+     "title": "Filter by sector",
+     "what": "Choosing the Energy sector narrows the map and the totals to energy projects."
+    },
+    {
+     "file": "assets/tools/cockpit/s05-event-detail.jpg",
+     "title": "Event detail with evidence",
+     "what": "An opened event shows the summary, scores, size, the companies involved and the news source."
+    },
+    {
+     "file": "assets/tools/cockpit/s06-full-width.jpg",
+     "title": "Full-width view",
+     "what": "With the filter panel tucked away, the map and figures use the whole screen."
+    }
+   ],
+   "built_in": "Watchtower"
   },
   {
    "id": "forensic",
@@ -1324,7 +1575,25 @@
     "Hybrid vector and keyword retrieval with page-level citations",
     "Language models that read and extract; numbers are never generated by them",
     "Statistical test of which practices predicted outcomes"
-   ]
+   ],
+   "screens": [
+    {
+     "file": "assets/tools/hindsight/s01-choose-scope.jpg",
+     "title": "Choose a scope",
+     "what": "The start of Lessons Learnt: pick an industry, project or company to learn from."
+    },
+    {
+     "file": "assets/tools/hindsight/s02-industry-scope-resolved.jpg",
+     "title": "Industry scope resolved",
+     "what": "Choosing Nuclear resolves to 20 projects, ready to build a lessons deck."
+    },
+    {
+     "file": "assets/tools/hindsight/s03-project-scope-selected.jpg",
+     "title": "Project and comparable peers",
+     "what": "Starting from one project and its comparable peers."
+    }
+   ],
+   "built_in": "Project Intelligence Toolkit (Lessons Learnt)"
   },
   {
    "id": "stage-gate",
@@ -1397,7 +1666,20 @@
     "Gate criteria encoded as rubrics and checked against each deliverable",
     "Language-model review with cited findings, approved by people",
     "Readiness scoring weighted by the gaps that predicted outcomes"
-   ]
+   ],
+   "screens": [
+    {
+     "file": "assets/tools/stage-gate/s07-execution-readiness.jpg",
+     "title": "Execution readiness",
+     "what": "Readiness meters per discipline showing how ready the turnaround is to start."
+    },
+    {
+     "file": "assets/tools/stage-gate/s08-stage-gate.jpg",
+     "title": "Stage gate",
+     "what": "Six gates from strategy to close-out, each opening only when the evidence is in."
+    }
+   ],
+   "built_in": "T-MINUS"
   },
   {
    "id": "alignment-room",
@@ -1471,7 +1753,55 @@
     "Retrieval-assisted questionnaire authoring, with each question referenced to its source evidence",
     "Attention flags on missing, low-confidence and divergent answers",
     "Deterministic scenario simulation of follow-up cycles before a gate"
-   ]
+   ],
+   "screens": [
+    {
+     "file": "assets/tools/alignment-room/s01-welcome.jpg",
+     "title": "Welcome",
+     "what": "The landing page lays out the six steps from adding your own research material to exporting a finished survey, with a badge showing the service is online."
+    },
+    {
+     "file": "assets/tools/alignment-room/s02-knowledge-base.jpg",
+     "title": "Knowledge base",
+     "what": "Choose the kind of document and the audience, then attach files such as a bank of past questions, so the tool learns from your own material."
+    },
+    {
+     "file": "assets/tools/alignment-room/s03-documents-added.jpg",
+     "title": "Documents already added",
+     "what": "The list of documents already in the knowledge base, so you can see what the tool will draw on."
+    },
+    {
+     "file": "assets/tools/alignment-room/s04-plan-survey.jpg",
+     "title": "Plan survey",
+     "what": "Type the research goal, pick the audience and the quality of AI model, and list the topics that must be covered."
+    },
+    {
+     "file": "assets/tools/alignment-room/s05-validate.jpg",
+     "title": "Validate",
+     "what": "Lists what gets checked before a survey is released: clarity, leading questions, length and respondent fatigue, and privacy rules."
+    },
+    {
+     "file": "assets/tools/alignment-room/s06-export.jpg",
+     "title": "Export",
+     "what": "The final step downloads the finished survey as a data file, a spreadsheet or a readable document."
+    },
+    {
+     "file": "assets/tools/alignment-room/s07-classic-planner.jpg",
+     "title": "Classic view: survey planner",
+     "what": "The tabbed expert view gives each stage its own screen; the planner takes a goal, an audience and required topics."
+    },
+    {
+     "file": "assets/tools/alignment-room/s08-question-author.jpg",
+     "title": "Question author",
+     "what": "Ask for a set of questions of one type, such as a rating scale, on a single topic."
+    },
+    {
+     "file": "assets/tools/alignment-room/s09-model-registry.jpg",
+     "title": "Model registry",
+     "what": "Browse the AI models available to the tool, with provider, whether it is paid or open source, and a quality score."
+    }
+   ],
+   "built_in": "Pulse"
   },
   {
    "id": "asset-potential",
@@ -1528,7 +1858,70 @@
     "Performance curves against design and peers on the operating twin",
     "Value-at-stake model for each gap",
     "Sustaining capital ranked by return under a budget constraint"
-   ]
+   ],
+   "screens": [
+    {
+     "file": "assets/tools/asset-potential/s01-portfolio.jpg",
+     "title": "Portfolio overview",
+     "what": "The run header names the depth tier, the run and the agents used, then shows how much of the claimed saving is counted twice and which shared capabilities several processes rely on."
+    },
+    {
+     "file": "assets/tools/asset-potential/s02-value-bridge.jpg",
+     "title": "Value bridge",
+     "what": "A step-by-step walk from gross benefit, through the cost of building and running the change, to net benefit in a low, base and high case."
+    },
+    {
+     "file": "assets/tools/asset-potential/s03-prerequisites.jpg",
+     "title": "Prerequisite build cost",
+     "what": "Each foundation that must be built first is listed with its cost, the wave it belongs to, how that cost is shared and the evidence behind it."
+    },
+    {
+     "file": "assets/tools/asset-potential/s04-sensitivity.jpg",
+     "title": "Sensitivity",
+     "what": "Each assumption is moved to its low and high end in turn, so you can see which one swings the answer most and should be checked first."
+    },
+    {
+     "file": "assets/tools/asset-potential/s05-process.jpg",
+     "title": "Process view",
+     "what": "One business process opened up: who does it, how it runs today and where the pain is."
+    },
+    {
+     "file": "assets/tools/asset-potential/s06-evidence.jpg",
+     "title": "Evidence behind a claim",
+     "what": "Every statement carries a chip; opening one shows the source, its quality tier, its date and the exact quote it rests on, and statements with no evidence are flagged."
+    },
+    {
+     "file": "assets/tools/asset-potential/s07-scorecard.jpg",
+     "title": "Scorecard",
+     "what": "The process scored on nine dimensions, each with its reasoning and evidence."
+    },
+    {
+     "file": "assets/tools/asset-potential/s08-future-state.jpg",
+     "title": "Future state",
+     "what": "The redesigned process: which agents do which steps, where people stay in the loop, and how exceptions are handled."
+    },
+    {
+     "file": "assets/tools/asset-potential/s09-value-parameters.jpg",
+     "title": "Value parameters",
+     "what": "The inputs to the money calculation, each given as a low, base and high range with its basis, never as a single number."
+    },
+    {
+     "file": "assets/tools/asset-potential/s10-confidence.jpg",
+     "title": "Confidence per block",
+     "what": "How sure the tool is about each part, worked out term by term from how many claims are cited and how recent the sources are."
+    },
+    {
+     "file": "assets/tools/asset-potential/s11-critic.jpg",
+     "title": "Challenges from the critic",
+     "what": "A second reviewer challenges specific claims; upheld challenges strike the evidence and lower confidence."
+    },
+    {
+     "file": "assets/tools/asset-potential/s12-provenance.jpg",
+     "title": "Provenance",
+     "what": "Which agent, which exact model and which instructions produced each part of the run, so any figure can be traced and re-derived."
+    }
+   ],
+   "built_in": "Cartograph"
   }
  ],
  "evidence": {

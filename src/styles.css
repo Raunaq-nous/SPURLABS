@@ -314,3 +314,10 @@ html{background:var(--bg)}
  html.menu-open,html.menu-open body{overflow:hidden}
 }
 .theme-t{background:none;cursor:pointer;font:inherit}
+
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 24px}
+.gal figure{margin:0}
+.gal a{display:block;border:1px solid var(--line2);border-radius:10px;overflow:hidden;background:#0A0A0B}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.gal figcaption{padding:10px 2px 0}.gal figcaption b{display:block;font-weight:500;color:var(--ink)}.gal figcaption span{display:block;font-size:14px;line-height:1.4;color:var(--ink2);max-width:52ch}
+@media (max-width:900px){.gal{grid-template-columns:1fr}}
