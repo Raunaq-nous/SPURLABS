@@ -600,7 +600,8 @@
     "Constraint-based enumeration of layouts, screened against hard engineering checks, with Pareto comparison of the survivors",
     "Large option spaces explored, not three hand-drawn concepts",
     "Each option costed by Costline and valued by Investment Case on one basis"
-   ]
+   ],
+   "screens_note": "Its screens are not captured yet."
   },
   {
    "id": "cost-line",
@@ -807,49 +808,7 @@
     "Stochastic returns from the P50 and P80 cost and date distributions",
     "Scenario and sensitivity analysis on every driver"
    ],
-   "screens": [
-    {
-     "file": "assets/tools/investment-case/s01-oracle-home.jpg",
-     "title": "Enter company",
-     "what": "The ORACLE start screen. You type a company name and start the build, while the agent activity panel on the right waits for input."
-    },
-    {
-     "file": "assets/tools/investment-case/s02-research.jpg",
-     "title": "Research and comparables",
-     "what": "After the build runs, the research summary card and the agent activity log appear, listing each stage of the workflow and the number of calculation steps produced."
-    },
-    {
-     "file": "assets/tools/investment-case/s03-assumptions.jpg",
-     "title": "Model assumptions",
-     "what": "Revenue and cost assumptions used for the model, such as starting revenue, year 1 growth, gross margin and R&D share of revenue, shown as editable fields."
-    },
-    {
-     "file": "assets/tools/investment-case/s04-income-statement.jpg",
-     "title": "Income statement",
-     "what": "Five-year projection of revenue, gross profit, EBITDA and net income computed by the backend model builder."
-    },
-    {
-     "file": "assets/tools/investment-case/s05-cash-flow.jpg",
-     "title": "Cash flow and revenue chart",
-     "what": "The cash flow tab shows free cash flow per year, followed by the revenue growth chart."
-    },
-    {
-     "file": "assets/tools/investment-case/s06-valuation.jpg",
-     "title": "DCF valuation",
-     "what": "Free cash flow bar chart and the DCF result: enterprise value, WACC and terminal value."
-    },
-    {
-     "file": "assets/tools/investment-case/s07-autonomous-builder.jpg",
-     "title": "Autonomous builder",
-     "what": "An alternative single-input page where the AI classifies the company, finds comparables and builds the model. Its discovery call needs an LLM."
-    },
-    {
-     "file": "assets/tools/investment-case/s08-discovery.jpg",
-     "title": "Interactive discovery",
-     "what": "A questionnaire-driven flow where you give a company name and description, and the questionnaire, comparables, research and reasoning agents report their status on the right."
-    }
-   ],
-   "built_in": "Abacus"
+   "screens_note": "Investment Case is part of Costline. Its screens are not captured yet."
   },
   {
    "id": "generative-scheduling",
@@ -1176,7 +1135,8 @@
     "Analytic PERT and AACE estimate-class comparison as a cross-check",
     "Earned value and momentum forecasts once the project is live",
     "Integrated cost and schedule risk analysis to AACE International 57R-09"
-   ]
+   ],
+   "screens_note": "Its screens are not captured yet."
   },
   {
    "id": "precedent",
@@ -1325,7 +1285,8 @@
     "Reference class forecasting from the empirical distribution of comparable outcomes",
     "Adjustment only for structural traits supported by evidence",
     "Calibration: forecasts scored against actual outcomes over time"
-   ]
+   ],
+   "screens_note": "Outturn Forecast is part of Project Intelligence Toolkit, or can be added from it. Its screens are not captured yet."
   },
   {
    "id": "cockpit",
@@ -1409,39 +1370,7 @@
     "Risk exposure aggregated only from eligible, quantified risks",
     "Readiness thresholds and safety aggregated to the portfolio"
    ],
-   "screens": [
-    {
-     "file": "assets/tools/cockpit/s01-dashboard.jpg",
-     "title": "Dashboard",
-     "what": "Headline numbers, a world map of tracked projects and a filter panel, showing the last 30 days."
-    },
-    {
-     "file": "assets/tools/cockpit/s02-time-window.jpg",
-     "title": "Widen the time window",
-     "what": "Sliding the days-back control to 84 days brings in older news and every figure updates."
-    },
-    {
-     "file": "assets/tools/cockpit/s03-capex-impact-filters.jpg",
-     "title": "Size and impact filters",
-     "what": "Only large projects (over 500 million dollars) with a higher impact score are kept."
-    },
-    {
-     "file": "assets/tools/cockpit/s04-sector-filter.jpg",
-     "title": "Filter by sector",
-     "what": "Choosing the Energy sector narrows the map and the totals to energy projects."
-    },
-    {
-     "file": "assets/tools/cockpit/s05-event-detail.jpg",
-     "title": "Event detail with evidence",
-     "what": "An opened event shows the summary, scores, size, the companies involved and the news source."
-    },
-    {
-     "file": "assets/tools/cockpit/s06-full-width.jpg",
-     "title": "Full-width view",
-     "what": "With the filter panel tucked away, the map and figures use the whole screen."
-    }
-   ],
-   "built_in": "Watchtower"
+   "screens_note": "Cockpit has its own repository, Project Intelligence Cockpit, which has no code yet. Its screens are not captured yet."
   },
   {
    "id": "forensic",
@@ -1499,7 +1428,8 @@
     "Windows analysis of delay to AACE International 29R-03 and the Society of Construction Law Delay and Disruption Protocol",
     "Earned value and disruption quantification",
     "Business-case tests on the risk arithmetic"
-   ]
+   ],
+   "screens_note": "Forensic is part of Project Intelligence Toolkit, or can be added from it. Its screens are not captured yet."
   },
   {
    "id": "hindsight",
