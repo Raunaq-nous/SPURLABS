@@ -601,7 +601,19 @@
     "Large option spaces explored, not three hand-drawn concepts",
     "Each option costed by Costline and valued by Investment Case on one basis"
    ],
-   "screens_note": "Its screens are not captured yet."
+   "screens": [
+    {
+     "file": "assets/tools/generative-concepts/s06-concept-selector.jpg",
+     "title": "Concept selection",
+     "what": "Pick the development concept, such as a tension leg platform, and the export routes."
+    },
+    {
+     "file": "assets/tools/generative-concepts/s07-schematic.jpg",
+     "title": "Schematic and capital total",
+     "what": "Build the facility from components and pipelines; the capital total updates as each piece is added."
+    }
+   ],
+   "built_in": "Costline"
   },
   {
    "id": "cost-line",
@@ -1136,7 +1148,49 @@
     "Earned value and momentum forecasts once the project is live",
     "Integrated cost and schedule risk analysis to AACE International 57R-09"
    ],
-   "screens_note": "Its screens are not captured yet."
+   "screens": [
+    {
+     "file": "assets/tools/risk-analysis/s01-upload-schedule-file.jpg",
+     "title": "Upload a schedule",
+     "what": "The upload step with a synthetic Primavera P6 file (22 activities) chosen and ready to analyse."
+    },
+    {
+     "file": "assets/tools/risk-analysis/s02-cpm-analysis-metrics.jpg",
+     "title": "Schedule metrics and CPM reasoning",
+     "what": "Headline numbers for the project (213 days, 22 activities, 12 critical) next to a step by step explanation of the critical path calculation."
+    },
+    {
+     "file": "assets/tools/risk-analysis/s04-gantt-chart-critical-path.jpg",
+     "title": "Gantt chart",
+     "what": "Activities on a timeline with critical ones in orange, others in blue, and arrows for dependencies."
+    },
+    {
+     "file": "assets/tools/risk-analysis/s07-critical-path-diagram.jpg",
+     "title": "Critical path flow diagram",
+     "what": "The chain of activities that sets the project end date, drawn as linked boxes."
+    },
+    {
+     "file": "assets/tools/risk-analysis/s08-pert-network-chart.jpg",
+     "title": "PERT network chart",
+     "what": "Every activity as a box showing duration and float, joined by its dependencies."
+    },
+    {
+     "file": "assets/tools/risk-analysis/s09-resources.jpg",
+     "title": "Resources",
+     "what": "The crews, equipment and material imported from the schedule file, with unit rates."
+    },
+    {
+     "file": "assets/tools/risk-analysis/s11-optimization-settings.jpg",
+     "title": "Optimization settings",
+     "what": "Choose objectives (duration, cost, resource levelling), weights and how many alternative schedules to generate."
+    },
+    {
+     "file": "assets/tools/risk-analysis/s12-pareto-scenario-results.jpg",
+     "title": "Scenario trade-off chart",
+     "what": "50 generated alternative schedules plotted by duration against cost, with the best trade-offs highlighted."
+    }
+   ],
+   "built_in": "Gatiman"
   },
   {
    "id": "precedent",
