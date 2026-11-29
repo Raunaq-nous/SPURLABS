@@ -508,27 +508,43 @@
    ],
    "screens": [
     {
-     "file": "assets/tools/opportunity-map/s01-tracked-clients.jpg",
-     "title": "Tracked clients",
-     "what": "The directory of 76 clients and organisations the map watches for project signals."
+     "file": "assets/tools/opportunity-map/s01-ranked-signals.jpg",
+     "title": "Ranked signals",
+     "what": "Market signals for the Desert Basin ranked by fit, each with strength, capex, tier, solution and a next action. Illustrative screen on a synthetic demo case."
     },
     {
-     "file": "assets/tools/opportunity-map/s02-project-profiles.jpg",
-     "title": "Project profiles",
-     "what": "Key projects with a profile for each: stage, capacity, planned and actual cost, dates and delay."
+     "file": "assets/tools/opportunity-map/s02-fit-ranking.jpg",
+     "title": "Fit ranking and weights",
+     "what": "Adjustable weights re-rank the signals, and a matrix shows which are worth pursuing now. Illustrative screen on a synthetic demo case."
     },
     {
-     "file": "assets/tools/opportunity-map/s03-build-advisor.jpg",
-     "title": "Build advisor",
-     "what": "Picks the best-fit delivery model for a planned build from industry, region, size and priorities, with Yard experience alongside."
+     "file": "assets/tools/opportunity-map/s03-signal-evidence.jpg",
+     "title": "Signal evidence and fit",
+     "what": "One signal opened: the observation, the conditional hypothesis, how the fit score is built and the sources behind it. Illustrative screen on a synthetic demo case."
     },
     {
-     "file": "assets/tools/opportunity-map/s04-delivery-models.jpg",
-     "title": "Delivery models",
-     "what": "How each delivery model has performed in the Yard: number of projects, median cost against plan and median delay."
+     "file": "assets/tools/opportunity-map/s04-project-research.jpg",
+     "title": "Project research view",
+     "what": "A project profile for Harbor Point AI Campus with reported facts, news and every source with its status and quote. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/opportunity-map/s05-plan-a-build.jpg",
+     "title": "Plan a build",
+     "what": "The Build Advisor ranks delivery models for a planned build and shows what the record says about each."
+    },
+    {
+     "file": "assets/tools/opportunity-map/s06-six-constraints.jpg",
+     "title": "Six deliverability constraints",
+     "what": "Turbine slots, transformers, contractor backlog, craft labour, interconnection and gas supply, each with a verdict, a date effect and a source. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/opportunity-map/s07-delivery-date.jpg",
+     "title": "What sets the delivery date",
+     "what": "Each constraint on a timeline against the date it is needed, showing the earliest credible date as planned and if acted on now. Illustrative screen on a synthetic demo case."
     }
    ],
-   "built_in": "Project Intelligence Toolkit"
+   "built_in": "Project Intelligence Toolkit",
+   "screens_intro": "One real screen from Project Intelligence Toolkit. The rest are designed on a synthetic demo case."
   },
   {
    "id": "generative-concepts",
@@ -820,7 +836,40 @@
     "Stochastic returns from the P50 and P80 cost and date distributions",
     "Scenario and sensitivity analysis on every driver"
    ],
-   "screens_note": "Investment Case is part of Costline. Its screens are not captured yet."
+   "screens": [
+    {
+     "file": "assets/tools/investment-case/ic-s01-summary.jpg",
+     "title": "Investment Case: Investment case summary",
+     "what": "The project's returns, debt cover and value at the base estimate, at a likely cost and date and at a cautious one. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/investment-case/ic-s02-capital-spend.jpg",
+     "title": "Investment Case: Capital spend",
+     "what": "The cost estimate read from Costline by package, and the spend spread over the years of construction. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/investment-case/ic-s03-revenue-operating-cost.jpg",
+     "title": "Investment Case: Revenue and operating cost",
+     "what": "Capacity and energy income, fuel and running costs year by year, with the assumptions behind them. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/investment-case/ic-s04-financing.jpg",
+     "title": "Investment Case: Financing",
+     "what": "How the project is funded, how the loan is sized and the cover ratio in every repayment year. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/investment-case/ic-s05-scenarios-late-date.jpg",
+     "title": "Investment Case: Scenarios and late-date test",
+     "what": "The same case at three cost and date positions, and what missing the delivery window costs. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/investment-case/ic-s06-levers-sensitivities.jpg",
+     "title": "Investment Case: Levers and sensitivities",
+     "what": "Which inputs move the return most and what each available lever is worth. Illustrative screen on a synthetic demo case."
+    }
+   ],
+   "built_in": "Costline",
+   "screens_intro": "Designed screens on a synthetic demo case, Mesa Ridge Energy Center. Investment Case is part of Costline."
   },
   {
    "id": "generative-scheduling",
@@ -1150,47 +1199,38 @@
    ],
    "screens": [
     {
-     "file": "assets/tools/risk-analysis/s01-upload-schedule-file.jpg",
-     "title": "Upload a schedule",
-     "what": "The upload step with a synthetic Primavera P6 file (22 activities) chosen and ready to analyse."
+     "file": "assets/tools/risk-analysis/s01-risk-register.jpg",
+     "title": "Risk register",
+     "what": "Fifteen project risks, each with a probability, a range of cost and delay, an owner and a mitigation. Illustrative screen on a synthetic demo case."
     },
     {
-     "file": "assets/tools/risk-analysis/s02-cpm-analysis-metrics.jpg",
-     "title": "Schedule metrics and CPM reasoning",
-     "what": "Headline numbers for the project (213 days, 22 activities, 12 critical) next to a step by step explanation of the critical path calculation."
+     "file": "assets/tools/risk-analysis/s02-risk-detail.jpg",
+     "title": "Risk detail",
+     "what": "One risk opened up: its three-point cost and delay, the activity it hits, its mitigation and the evidence behind each number. Illustrative screen on a synthetic demo case."
     },
     {
-     "file": "assets/tools/risk-analysis/s04-gantt-chart-critical-path.jpg",
-     "title": "Gantt chart",
-     "what": "Activities on a timeline with critical ones in orange, others in blue, and arrows for dependencies."
+     "file": "assets/tools/risk-analysis/s03-schedule-network.jpg",
+     "title": "Schedule network",
+     "what": "The build schedule with float on every activity and how often each one decides the finish date. Illustrative screen on a synthetic demo case."
     },
     {
-     "file": "assets/tools/risk-analysis/s07-critical-path-diagram.jpg",
-     "title": "Critical path flow diagram",
-     "what": "The chain of activities that sets the project end date, drawn as linked boxes."
+     "file": "assets/tools/risk-analysis/s04-dual-simulation.jpg",
+     "title": "Two simulations compared",
+     "what": "The same risks run on the schedule and as a stand-alone list, with the gap between the two explained. Illustrative screen on a synthetic demo case."
     },
     {
-     "file": "assets/tools/risk-analysis/s08-pert-network-chart.jpg",
-     "title": "PERT network chart",
-     "what": "Every activity as a box showing duration and float, joined by its dependencies."
+     "file": "assets/tools/risk-analysis/s05-p50-p80.jpg",
+     "title": "Cost and date at P50 and P80",
+     "what": "The likely and the cautious final cost and finish date, and the contingency each one implies. Illustrative screen on a synthetic demo case."
     },
     {
-     "file": "assets/tools/risk-analysis/s09-resources.jpg",
-     "title": "Resources",
-     "what": "The crews, equipment and material imported from the schedule file, with unit rates."
-    },
-    {
-     "file": "assets/tools/risk-analysis/s11-optimization-settings.jpg",
-     "title": "Optimization settings",
-     "what": "Choose objectives (duration, cost, resource levelling), weights and how many alternative schedules to generate."
-    },
-    {
-     "file": "assets/tools/risk-analysis/s12-pareto-scenario-results.jpg",
-     "title": "Scenario trade-off chart",
-     "what": "50 generated alternative schedules plotted by duration against cost, with the best trade-offs highlighted."
+     "file": "assets/tools/risk-analysis/s06-drivers-owners.jpg",
+     "title": "Drivers and owners",
+     "what": "What moves the cost and the finish date most, and how much exposure each risk owner holds. Illustrative screen on a synthetic demo case."
     }
    ],
-   "built_in": "Gatiman"
+   "built_in": "Designed on the demo case",
+   "screens_intro": "Designed screens on a synthetic demo case, Mesa Ridge Energy Center. Every number comes from a 20,000-run simulation."
   },
   {
    "id": "precedent",
@@ -1266,20 +1306,41 @@
     {
      "file": "assets/tools/precedent/s01-choose-scope.jpg",
      "title": "Choose what to test",
-     "what": "The start of a Reality Scan: pick an industry, a single project or a company to test."
+     "what": "The start of a Reality Scan: pick an industry, a project or a company, and the comparable projects are added automatically."
     },
     {
-     "file": "assets/tools/precedent/s02-industry-scope-resolved.jpg",
-     "title": "Industry scope resolved",
-     "what": "Choosing Nuclear resolves to 20 projects, with options to use only the database's own data and to look at cost and schedule."
+     "file": "assets/tools/precedent/s02-run-complete.jpg",
+     "title": "Scan complete",
+     "what": "A finished scan of the Mesa Ridge estimate: every stage from scope to deck is recorded, with the four checks summarised. Illustrative screen on a synthetic demo case."
     },
     {
-     "file": "assets/tools/precedent/s03-project-scope-selected.jpg",
-     "title": "Project and comparable peers",
-     "what": "Starting from one project, Flamanville 3, the scan adds its comparable projects automatically: 5 projects in scope."
+     "file": "assets/tools/precedent/s03-benchmarking.jpg",
+     "title": "Estimate against the record",
+     "what": "The $2.36B estimate placed against 16 comparable plants on cost per kW, final cost overrun and months taken. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/precedent/s04-outside-in.jpg",
+     "title": "Outside-in check",
+     "what": "Cost per kW by approval year for comparable plants, with the Mesa Ridge estimate shown as stated and as the reference plants would build it. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/precedent/s05-package-split.jpg",
+     "title": "Package split check",
+     "what": "Each of seven cost packages as a share of the estimate, against the range seen in comparable plants. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/precedent/s06-scope-gaps.jpg",
+     "title": "Scope-gap check",
+     "what": "Six items that most comparable plants carried but this estimate leaves out, and what adding them does to the total. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/precedent/s07-evidence.jpg",
+     "title": "Evidence and sources",
+     "what": "Every cost and schedule value traced to a cited page, with the passage found and whether it was verified. Illustrative screen on a synthetic demo case."
     }
    ],
-   "built_in": "Project Intelligence Toolkit (Reality Scan)"
+   "built_in": "Project Intelligence Toolkit (Reality Scan)",
+   "screens_intro": "One real screen from Project Intelligence Toolkit (Reality Scan). The rest are designed finished-state screens on a synthetic demo case."
   },
   {
    "id": "outturn",
@@ -1340,7 +1401,40 @@
     "Adjustment only for structural traits supported by evidence",
     "Calibration: forecasts scored against actual outcomes over time"
    ],
-   "screens_note": "Outturn Forecast is part of Project Intelligence Toolkit, or can be added from it. Its screens are not captured yet."
+   "screens": [
+    {
+     "file": "assets/tools/outturn/s01-reference-class.jpg",
+     "title": "Reference class",
+     "what": "Sixty finished comparable plants, showing how far each ended up from its first estimate in cost and time. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/outturn/s02-forecast-p5-p95.jpg",
+     "title": "Forecast from P5 to P95",
+     "what": "The range of final cost and finish date for the project, taken from how comparable projects really ended. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/outturn/s03-structural-positioning.jpg",
+     "title": "Structural positioning",
+     "what": "Which features of the project are allowed to change the forecast, and how much, based on evidence only. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/outturn/s04-contingency-levels.jpg",
+     "title": "Contingency levels",
+     "what": "One forecast turned into three contingency amounts for the project director, the sponsor and the funders. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/outturn/s05-inside-and-outside.jpg",
+     "title": "Inside and outside views",
+     "what": "The outside forecast set next to the risk-register result, plus a check of the estimate against its design maturity. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/outturn/s06-calibration.jpg",
+     "title": "Calibration",
+     "what": "Forty past forecasts scored against what actually happened, to show how far the confidence levels can be trusted. Illustrative screen on a synthetic demo case."
+    }
+   ],
+   "built_in": "Designed on the demo case",
+   "screens_intro": "Designed screens on a synthetic demo case, Mesa Ridge Energy Center."
   },
   {
    "id": "cockpit",
@@ -1424,7 +1518,40 @@
     "Risk exposure aggregated only from eligible, quantified risks",
     "Readiness thresholds and safety aggregated to the portfolio"
    ],
-   "screens_note": "Cockpit has its own repository, Project Intelligence Cockpit, which has no code yet. Its screens are not captured yet."
+   "screens": [
+    {
+     "file": "assets/tools/cockpit/s01-portfolio.jpg",
+     "title": "Portfolio",
+     "what": "Three projects on one screen with cost, schedule, risk, safety and approved changes against each approved case. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/cockpit/s02-project-one-screen.jpg",
+     "title": "One project on one screen",
+     "what": "Cost, schedule, risk, safety, commitments and approved changes for Mesa Ridge against its approved case. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/cockpit/s03-cost-and-schedule.jpg",
+     "title": "Cost and schedule",
+     "what": "Planned, earned and actual spend with the forecast to completion, against the approved budget lines. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/cockpit/s04-drift-triggers.jpg",
+     "title": "Drift triggers and recovery",
+     "what": "Which warning rules have fired, and each recovery option priced against the cost of a day of delay. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/cockpit/s05-site-vision.jpg",
+     "title": "Site Vision comparison",
+     "what": "A drone view of the site beside the digital model's planned state for the same date, with differences boxed. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/cockpit/s06-measured-progress.jpg",
+     "title": "Measured progress",
+     "what": "Progress measured from site imagery against what was planned and what the contractor reported, and what that does to the forecast. Illustrative screen on a synthetic demo case."
+    }
+   ],
+   "built_in": "Designed on the demo case",
+   "screens_intro": "Designed screens on a synthetic demo case, Mesa Ridge Energy Center."
   },
   {
    "id": "forensic",
@@ -1483,7 +1610,40 @@
     "Earned value and disruption quantification",
     "Business-case tests on the risk arithmetic"
    ],
-   "screens_note": "Forensic is part of Project Intelligence Toolkit, or can be added from it. Its screens are not captured yet."
+   "screens": [
+    {
+     "file": "assets/tools/forensic/s01-business-case-test.jpg",
+     "title": "Business case test",
+     "what": "A draft business case checked against eight tests of its risk arithmetic, with a pass or fail and the reason for each. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/forensic/s02-contingency-position.jpg",
+     "title": "Contingency position",
+     "what": "Where the draft contingency sits among the simulated outcomes, and what the draft left out. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/forensic/s03-root-causes.jpg",
+     "title": "Root cause tests",
+     "what": "Each event that hurt the project tested as honest error, optimism or an incentive, with the document that shows it. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/forensic/s04-windows-delay.jpg",
+     "title": "Windows delay analysis",
+     "what": "The delay worked out window by window, so each day is tied to an event and a responsible party. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/forensic/s05-claims.jpg",
+     "title": "Claims quantification",
+     "what": "The contractor's claim for time and money set against what the delay analysis supports and how similar disputes ended. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/forensic/s06-project-reset.jpg",
+     "title": "Project reset",
+     "what": "Two independent methods rebuild the plan and budget at a stated confidence, with the decision rights that change. Illustrative screen on a synthetic demo case."
+    }
+   ],
+   "built_in": "Designed on the demo case",
+   "screens_intro": "Designed screens on a synthetic demo case, Mesa Ridge Energy Center."
   },
   {
    "id": "hindsight",
@@ -1563,21 +1723,42 @@
    "screens": [
     {
      "file": "assets/tools/hindsight/s01-choose-scope.jpg",
-     "title": "Choose a scope",
-     "what": "The start of Lessons Learnt: pick an industry, project or company to learn from."
+     "title": "Choose where the record can teach",
+     "what": "Pick an industry, a project or a company; the comparable projects are resolved and a lessons deck is built from sourced facts."
     },
     {
-     "file": "assets/tools/hindsight/s02-industry-scope-resolved.jpg",
-     "title": "Industry scope resolved",
-     "what": "Choosing Nuclear resolves to 20 projects, ready to build a lessons deck."
+     "file": "assets/tools/hindsight/s02-what-the-record-teaches.jpg",
+     "title": "What the record teaches",
+     "what": "The finished overview: outcomes, how many facts were checked against their pages, and four cited headline lessons. Illustrative screen on a synthetic demo case."
     },
     {
-     "file": "assets/tools/hindsight/s03-project-scope-selected.jpg",
-     "title": "Project and comparable peers",
-     "what": "Starting from one project and its comparable peers."
+     "file": "assets/tools/hindsight/s03-lessons-with-sources.jpg",
+     "title": "Lessons with their pages",
+     "what": "Each lesson shown with its lifecycle stage and the exact source pages it rests on. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/hindsight/s04-lessons-by-stage.jpg",
+     "title": "Lessons by lifecycle stage",
+     "what": "The same lessons surfaced stage by stage, from planning to operation, with counts of what worked and what failed. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/hindsight/s05-what-separated-best.jpg",
+     "title": "What the best outcomes had in common",
+     "what": "Six practices tested against delivered and overrun plants, showing which ones actually separated the best outcomes. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/hindsight/s06-heat-map.jpg",
+     "title": "Practice by project",
+     "what": "A grid of every plant against every practice, grouped by recorded outcome. Illustrative screen on a synthetic demo case."
+    },
+    {
+     "file": "assets/tools/hindsight/s07-source-page.jpg",
+     "title": "From lesson to source page",
+     "what": "Opening one lesson to read the passage on the cited page that supports it, with the match scores. Illustrative screen on a synthetic demo case."
     }
    ],
-   "built_in": "Project Intelligence Toolkit (Lessons Learnt)"
+   "built_in": "Project Intelligence Toolkit (Lessons Learnt)",
+   "screens_intro": "One real screen from Project Intelligence Toolkit (Lessons Learnt). The rest are designed finished-state screens on a synthetic demo case."
   },
   {
    "id": "stage-gate",
@@ -1740,49 +1921,19 @@
    ],
    "screens": [
     {
-     "file": "assets/tools/alignment-room/s01-welcome.jpg",
-     "title": "Welcome",
-     "what": "The landing page lays out the six steps from adding your own research material to exporting a finished survey, with a badge showing the service is online."
+     "file": "assets/tools/alignment-room/s02-research-objective.jpg",
+     "title": "Research objective",
+     "what": "The starting point of a survey: a plain-language goal, who it is for, the sample size, how sure the results must be and how long the survey should run."
     },
     {
-     "file": "assets/tools/alignment-room/s02-knowledge-base.jpg",
+     "file": "assets/tools/alignment-room/s03-knowledge-base.jpg",
      "title": "Knowledge base",
-     "what": "Choose the kind of document and the audience, then attach files such as a bank of past questions, so the tool learns from your own material."
+     "what": "Past question banks are uploaded and split into searchable pieces that the tool draws on when it writes questions; two sample banks are loaded here."
     },
     {
-     "file": "assets/tools/alignment-room/s03-documents-added.jpg",
-     "title": "Documents already added",
-     "what": "The list of documents already in the knowledge base, so you can see what the tool will draw on."
-    },
-    {
-     "file": "assets/tools/alignment-room/s04-plan-survey.jpg",
-     "title": "Plan survey",
-     "what": "Type the research goal, pick the audience and the quality of AI model, and list the topics that must be covered."
-    },
-    {
-     "file": "assets/tools/alignment-room/s05-validate.jpg",
-     "title": "Validate",
-     "what": "Lists what gets checked before a survey is released: clarity, leading questions, length and respondent fatigue, and privacy rules."
-    },
-    {
-     "file": "assets/tools/alignment-room/s06-export.jpg",
-     "title": "Export",
-     "what": "The final step downloads the finished survey as a data file, a spreadsheet or a readable document."
-    },
-    {
-     "file": "assets/tools/alignment-room/s07-classic-planner.jpg",
-     "title": "Classic view: survey planner",
-     "what": "The tabbed expert view gives each stage its own screen; the planner takes a goal, an audience and required topics."
-    },
-    {
-     "file": "assets/tools/alignment-room/s08-question-author.jpg",
-     "title": "Question author",
-     "what": "Ask for a set of questions of one type, such as a rating scale, on a single topic."
-    },
-    {
-     "file": "assets/tools/alignment-room/s09-model-registry.jpg",
-     "title": "Model registry",
-     "what": "Browse the AI models available to the tool, with provider, whether it is paid or open source, and a quality score."
+     "file": "assets/tools/alignment-room/s04-planning-agent.jpg",
+     "title": "Planning agent",
+     "what": "After the goal is submitted the planning step shows its working and the exact instructions it sends to the AI model, with buttons to regenerate or approve the plan."
     }
    ],
    "built_in": "Pulse"
