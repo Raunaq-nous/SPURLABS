@@ -102,7 +102,11 @@
     "cockpit",
     "asset-potential",
     "stage-gate",
-    "alignment-room"
+    "alignment-room",
+    "driving-path",
+    "supply-line",
+    "change-ledger",
+    "project-answers"
    ],
    "pain": [
     "Most projects reach execution under-defined: IPA finds only 13% start execution with Good or Best Practical front-end loading, and only those earn a positive IRR.",
@@ -123,7 +127,11 @@
     "cost-line": "Traces the board figure to a single quote, and tests every bid against should-cost",
     "generative-scheduling": "Computes the schedule from scope and crews, with utilities, permits and equipment makers modelled as dependencies",
     "risk-analysis": "Sets contingency on quantified exposure at P50 and P80",
-    "precedent": "Tests the estimate against comparable plants, and finds the scope it leaves out, in 48 hours"
+    "precedent": "Tests the estimate against comparable plants, and finds the scope it leaves out, in 48 hours",
+    "driving-path": "Explains every movement in the finish the week it happens",
+    "supply-line": "Orders long-lead equipment in time and expedites where delay costs most",
+    "change-ledger": "Agrees changes on entitlement and evidence",
+    "project-answers": "Answers the board’s questions with the working shown"
    }
   },
   {
@@ -138,7 +146,11 @@
     "risk-analysis",
     "generative-twin",
     "forensic",
-    "alignment-room"
+    "alignment-room",
+    "bid-desk",
+    "driving-path",
+    "supply-line",
+    "change-ledger"
    ],
    "pain": [
     "Bids are priced from spreadsheets and optimistic durations, and margins disappear in execution.",
@@ -155,7 +167,11 @@
     "hindsight": "Brings lessons from past bids and claims into the next bid",
     "alignment-room": "Surfaces owner and supplier issues before they become disputes",
     "forensic": "Quantifies delay and disruption for claims",
-    "cockpit": "Proves progress and delay from site imagery, element by element"
+    "cockpit": "Proves progress and delay from site imagery, element by element",
+    "bid-desk": "Bids on the right tenders at a price that carries the risk",
+    "driving-path": "Shows which recovery gets the weeks back",
+    "supply-line": "Tracks every long-lead order against the date the schedule needs it",
+    "change-ledger": "Keeps entitlement and notices on one ledger"
    }
   },
   {
@@ -170,7 +186,10 @@
     "investment-case",
     "cockpit",
     "forensic",
-    "alignment-room"
+    "alignment-room",
+    "project-answers",
+    "driving-path",
+    "supply-line"
    ],
    "pain": [
     "Due diligence relies on the sponsor’s numbers and a consultant’s opinion.",
@@ -185,7 +204,10 @@
     "outturn": "Gives an independent P50 and P80 before funding",
     "alignment-room": "Hears from every party, not just the sponsor",
     "cockpit": "Monitors every funded project against its case",
-    "forensic": "Tests the business case before investment committee"
+    "forensic": "Tests the business case before investment committee",
+    "project-answers": "Answers lenders’ questions with the evidence behind them",
+    "driving-path": "Shows whether a moved date is explained and recoverable",
+    "supply-line": "Shows whether equipment will arrive in time for the revenue date"
    }
   },
   {
@@ -225,7 +247,10 @@
     "precedent",
     "cockpit",
     "stage-gate",
-    "alignment-room"
+    "alignment-room",
+    "driving-path",
+    "change-ledger",
+    "project-answers"
    ],
    "pain": [
     "Programmes are approved on optimistic cases and become public overruns.",
@@ -240,7 +265,10 @@
     "hindsight": "Carries lessons from one programme into the next",
     "stage-gate": "Runs gate reviews on complete evidence",
     "alignment-room": "Hears from every agency and contractor in one view",
-    "cockpit": "Shows every programme against its approved case"
+    "cockpit": "Shows every programme against its approved case",
+    "driving-path": "Explains why a programme’s dates moved",
+    "change-ledger": "Holds every change to account before it is agreed",
+    "project-answers": "Answers ministers’ and auditors’ questions with sources"
    }
   },
   {
@@ -491,7 +519,9 @@
    "connects": [
     "generative-concepts",
     "generative-scheduling",
-    "precedent"
+    "precedent",
+    "bid-desk",
+    "supply-line"
    ],
    "value": "Effort goes to projects that can be won and delivered.",
    "problem": "Pursuit teams find projects late, from tenders, after the best positions are taken.",
@@ -638,6 +668,10 @@
     [
      "Benchmark position",
      "Cost per kilowatt against comparable plants"
+    ],
+    [
+     "Change and contingency",
+     "Approved and pending changes against the remaining contingency, from Change Ledger"
     ]
    ],
    "stages": {
@@ -671,6 +705,72 @@
     "Escalation and currency by published cost indices",
     "Contingency drawn from the quantified risk distribution, not a percentage",
     "Estimate classification by design maturity, against AACE International 18R-97"
+   ]
+  },
+  {
+   "id": "bid-desk",
+   "name": "Bid Desk",
+   "layer": "frontline",
+   "vis": 2,
+   "status": "Pilot-ready",
+   "line": "For contractors: whether to bid, and a price and programme that carry the risk they actually take on.",
+   "desc": [
+    "Bid Desk reads the tender documents and builds the bid case in the time a tender allows. The contract is reviewed for the risks it transfers, a tender schedule is generated from the scope, and a quantified risk analysis is run on the bid, so the margin and the contingency reflect the terms rather than a standard percentage.",
+    "Each bid goes to the bid-no-bid decision with its probability of making the target margin, the clarifications and qualifications to raise, and comparable projects where the same terms went wrong. Every lost or won bid is kept, so the next tender starts with what the last one learned."
+   ],
+   "features": [
+    [
+     "Bid-no-bid",
+     "Fit, capacity, terms and the probability of the target margin, on one page"
+    ],
+    [
+     "Contract risk review",
+     "Liability caps, liquidated damages, ground and design risk, read clause by clause"
+    ],
+    [
+     "Tender schedule",
+     "A programme generated from the tender scope, with the key dates tested"
+    ],
+    [
+     "Risk-priced bid",
+     "Contingency and margin from a quantified analysis of the terms"
+    ],
+    [
+     "Clarifications and qualifications",
+     "Questions and qualifications drafted for the tender return"
+    ],
+    [
+     "Bid record",
+     "Every bid, its price, its outcome and the winning price where known"
+    ]
+   ],
+   "stages": {
+    "opp": "Decides which tenders to pursue",
+    "pro": "Prices the bid and the risk it carries"
+   },
+   "customers": [
+    "contractors"
+   ],
+   "connects": [
+    "opportunity-map",
+    "cost-line",
+    "generative-scheduling",
+    "risk-analysis"
+   ],
+   "value": "Contractors bid on the projects they can win and deliver, at a price that carries the risk.",
+   "problem": "Bids are prepared in weeks, risk is priced as a percentage, and the terms that cause losses are read too late.",
+   "flow": [
+    "Tender documents, the contract, the scope and the bid record",
+    "Reviews the terms, generates a tender schedule, quantifies the risk and tests the margin",
+    "A bid-no-bid recommendation, a risk-priced bid and its qualifications"
+   ],
+   "step": "Decide",
+   "how": [
+    "Contract terms classified against a library of risk-transfer clauses",
+    "Tender schedule generated by Generative Scheduling from the scope",
+    "Quantified risk analysis run on the bid by Risk Analysis",
+    "Margin probability from the combined cost and schedule simulation",
+    "Bid outcomes kept as a private record for each contractor"
    ]
   },
   {
@@ -793,6 +893,14 @@
     [
      "Schedule quality",
      "Logic and quality checked before optimization"
+    ],
+    [
+     "Round trip",
+     "Imported from and returned to Primavera P6, Microsoft Project and Asta Powerproject without losing codes, calendars or resources"
+    ],
+    [
+     "Start from what worked",
+     "A new schedule seeded from the best-performing comparable project in the owner’s own record"
     ]
    ],
    "stages": {
@@ -808,7 +916,9 @@
    "connects": [
     "generative-twin",
     "risk-analysis",
-    "investment-case"
+    "investment-case",
+    "driving-path",
+    "supply-line"
    ],
    "value": "A schedule the team can stand behind, from the first day of definition.",
    "problem": "Schedules are built by hand from linear templates, assume people are fully available to one project, and miss the third-party dependencies that cascade through engineering into construction.",
@@ -824,6 +934,84 @@
     "Parametric durations and resources from quantities, productivity and crews",
     "Schedule-network Monte Carlo for P50 and P80 dates",
     "Multi-objective genetic algorithm over non-linear, resource-constrained sequences, each option tested by Monte Carlo simulation"
+   ]
+  },
+  {
+   "id": "driving-path",
+   "name": "Driving Path",
+   "layer": "frontline",
+   "vis": 3,
+   "status": "Pilot-ready",
+   "line": "Every schedule update read the day it arrives: what changed, what now drives the finish, and which recovery gets the weeks back.",
+   "desc": [
+    "Driving Path reads each schedule update from Primavera P6, Microsoft Project or Asta Powerproject and compares it with the baseline and the last update, activity by activity. Every change is logged: durations, logic, constraints, calendars, progress and activities added or deleted. The driving path to each milestone is traced, and every day of movement in the finish is attributed to its cause, whether a duration grew, a start slipped with no predecessor to blame, or the logic, a constraint or a calendar was edited.",
+    "The same update is checked for quality before anyone relies on it, and progress is shown against early and late envelopes at any level of the work breakdown. When the finish moves, recovery options are generated as what-if scenarios, each with its new P50 and P80 dates and its cost, so the team chooses the option that buys back the most time for the money."
+   ],
+   "features": [
+    [
+     "Update comparison",
+     "Each update against the baseline and the last, with every changed duration, link, constraint, calendar and activity listed"
+    ],
+    [
+     "Delay attribution",
+     "Days of finish movement split by cause: duration growth, unexplained start slip, or a logic, constraint or calendar edit"
+    ],
+    [
+     "Driving path trace",
+     "The chain of activities driving each milestone, walked back from the late activity to its source"
+    ],
+    [
+     "Update quality check",
+     "The DCMA checks and logic tests on every update, with the activities that fail them"
+    ],
+    [
+     "Progress envelopes",
+     "Planned, early and late S-curves against actual, with the schedule performance index at any level"
+    ],
+    [
+     "What-if recovery",
+     "Resequencing, added crews and overtime tested as scenarios, each with its P50 and P80 dates and its cost"
+    ],
+    [
+     "Look-ahead",
+     "A three- and six-week window of work that is ready to start, with the permits, materials and predecessors still open"
+    ],
+    [
+     "Change log",
+     "A permanent record of who changed what in the schedule, and when"
+    ]
+   ],
+   "stages": {
+    "pro": "Sets the update and reporting rules in the contract",
+    "exe": "Reads every update and explains each movement in the finish",
+    "com": "Tracks the driving path to commercial operation"
+   },
+   "customers": [
+    "owners",
+    "contractors",
+    "investors",
+    "government"
+   ],
+   "connects": [
+    "generative-scheduling",
+    "risk-analysis",
+    "cockpit",
+    "forensic"
+   ],
+   "value": "Every movement in the finish explained the week it happens, while it can still be recovered.",
+   "problem": "Monthly updates arrive as thousands of activities, and the reason the finish moved is found months later, in a claim.",
+   "flow": [
+    "Baseline, updates from P6, Microsoft Project and Asta Powerproject",
+    "Compares each update, traces the driving path, attributes every day of movement and tests recovery scenarios",
+    "An explained update, a quality verdict and priced recovery options"
+   ],
+   "step": "Deliver",
+   "how": [
+    "Activity-level comparison of schedule versions, matched by identifier and by description when identifiers change",
+    "Critical path method recalculation on each version, so attribution does not depend on the scheduler’s own settings",
+    "Attribution walked backward from each late milestone through its predecessors, against the baseline",
+    "Monte Carlo simulation of each recovery scenario on the updated network",
+    "Every attribution reproducible step by step without the model"
    ]
   },
   {
@@ -902,6 +1090,81 @@
    ]
   },
   {
+   "id": "supply-line",
+   "name": "Supply Line",
+   "layer": "integrated",
+   "vis": 6,
+   "status": "Pilot-ready",
+   "line": "Long-lead equipment tracked from order to site, against the date the schedule actually needs it.",
+   "desc": [
+    "Transformers, switchgear, turbines, chillers and generators now set the finish date of many projects. Supply Line takes the need-by date for each long-lead item from the live schedule, not the procurement plan, and tracks each order through design approval, fabrication, factory testing, shipping and delivery. Each milestone the supplier reports is checked against the factory’s typical durations for that equipment.",
+    "When a delivery date moves, Supply Line shows whether it touches the driving path and what it costs per day, so expediting goes to the orders that matter. For items not yet ordered, it compares suppliers on current lead times and track record, and shows the latest date an order can be placed without moving the finish."
+   ],
+   "features": [
+    [
+     "Need-by dates",
+     "The date each item is needed, taken from the live schedule and updated with it"
+    ],
+    [
+     "Order tracking",
+     "Design approval, fabrication, factory test, shipping and delivery for every long-lead order"
+    ],
+    [
+     "Float to the finish",
+     "Whether a late delivery touches the driving path, and by how many days"
+    ],
+    [
+     "Latest order date",
+     "The last day each item can be ordered without moving the finish"
+    ],
+    [
+     "Supplier comparison",
+     "Current lead times, factory loading and delivery record for each supplier"
+    ],
+    [
+     "Expediting priority",
+     "Orders ranked by the cost of a day of delay they could cause"
+    ],
+    [
+     "Reservation and framework orders",
+     "Slots reserved across a portfolio, assigned to the projects that need them first"
+    ]
+   ],
+   "stages": {
+    "def": "Identifies the long-lead items and their latest order dates",
+    "fid": "Shows which orders must be placed at sanction",
+    "pro": "Compares suppliers on lead time and record",
+    "exe": "Tracks every order against the date the schedule needs it",
+    "com": "Tracks the last deliveries to start-up"
+   },
+   "customers": [
+    "owners",
+    "contractors",
+    "investors"
+   ],
+   "connects": [
+    "generative-scheduling",
+    "driving-path",
+    "cockpit",
+    "opportunity-map"
+   ],
+   "value": "Long-lead items ordered in time and expedited where a day of delay costs most.",
+   "problem": "Equipment lead times now exceed the schedule’s assumptions, and a late transformer is often found only when the site is waiting for it.",
+   "flow": [
+    "Purchase orders, supplier progress reports and the live schedule",
+    "Sets need-by dates from the schedule, tracks every order and checks supplier milestones against typical factory durations",
+    "Latest order dates, at-risk deliveries and an expediting list ranked by cost"
+   ],
+   "step": "Deliver",
+   "how": [
+    "Need-by dates derived from the successor activities of each delivery in the schedule network",
+    "Typical design, fabrication and test durations by equipment class, from completed orders",
+    "Supplier milestone reports parsed from the documents suppliers already send",
+    "Float calculated from each delivery to every downstream milestone",
+    "Lead-time and factory-load signals shared with Opportunity Map"
+   ]
+  },
+  {
    "id": "risk-analysis",
    "name": "Risk Analysis",
    "layer": "integrated",
@@ -944,6 +1207,18 @@
     [
      "Drafted register",
      "Risks and mitigation options drafted from project documents and comparable histories, for people to approve"
+    ],
+    [
+     "Three ways to run it",
+     "The risk manager’s own ranges, ranges learned from this project’s performance and comparables, or a blend, shown side by side"
+    ],
+    [
+     "Risk drivers",
+     "The activities and risks that move the P80 date most, ranked"
+    ],
+    [
+     "Mitigation tested",
+     "Each mitigation simulated before it is funded, with its effect on P50 and P80"
     ]
    ],
    "stages": {
@@ -960,7 +1235,8 @@
    "connects": [
     "outturn",
     "generative-scheduling",
-    "cockpit"
+    "cockpit",
+    "bid-desk"
    ],
    "value": "Contingency set on quantified exposure rather than a percentage.",
    "problem": "Risk registers list risks without pricing them, so contingency is a guess.",
@@ -1076,6 +1352,10 @@
     [
      "Calibration",
      "Every forecast scored against what happened, so confidence is earned"
+    ],
+    [
+     "Forecast record",
+     "Every forecast kept with its date, so drift in the forecast itself is visible"
     ]
    ],
    "stages": {
@@ -1156,6 +1436,10 @@
     [
      "Readiness and safety",
      "Readiness thresholds and safety performance in the same view"
+    ],
+    [
+     "Progress envelopes",
+     "Early and late S-curves against actual, for a package, a project or the portfolio"
     ]
    ],
    "stages": {
@@ -1174,7 +1458,9 @@
     "generative-twin",
     "risk-analysis",
     "investment-case",
-    "forensic"
+    "forensic",
+    "driving-path",
+    "project-answers"
    ],
    "value": "Problems seen weeks earlier, and recovery funded on its value.",
    "problem": "Boards see status reports weeks after problems begin.",
@@ -1190,6 +1476,76 @@
     "Capital, commitment and approved-change aggregation across the portfolio",
     "Risk exposure aggregated only from eligible, quantified risks",
     "Readiness thresholds and safety aggregated to the portfolio"
+   ]
+  },
+  {
+   "id": "project-answers",
+   "name": "Project Answers",
+   "layer": "integrated",
+   "vis": 7,
+   "status": "Pilot-ready",
+   "line": "Ask any question of a project or a portfolio in plain language, and see the working behind every answer.",
+   "desc": [
+    "Project Answers is the way into the platform for people who do not run the models themselves: executives, project directors, lenders and board members. A question such as which option gets the weeks back, or why the forecast moved this month, is answered from the same models the specialists use, with the figure, the calculation and the source documents behind it.",
+    "Every answer can be opened to its working and checked by hand, and the same question can be put to the specialist workspace with the AI switched off. Answers work on a phone. The changes that matter are sent to the person who decides as they happen, without anyone asking, and every answer is recorded, so the board can see what it was told and when."
+   ],
+   "features": [
+    [
+     "Plain-language questions",
+     "About one project or the whole portfolio, from any page or a phone"
+    ],
+    [
+     "The working behind each answer",
+     "The figure, the model that computed it and the documents it came from"
+    ],
+    [
+     "Check by hand",
+     "Any answer reproduced in the specialist workspace with the AI switched off"
+    ],
+    [
+     "Sent without asking",
+     "A moved finish, a breached threshold or a late order sent to the person who decides as it happens, and a weekly brief for the rest"
+    ],
+    [
+     "Answer record",
+     "Every question and answer kept, with the data as it stood at the time"
+    ],
+    [
+     "Permissions",
+     "Each person sees only the projects and figures their role allows"
+    ]
+   ],
+   "stages": {
+    "fid": "Answers the board’s questions before sanction",
+    "exe": "Answers why the forecast moved and what recovers it",
+    "ops": "Answers whether the asset is earning what was approved"
+   },
+   "customers": [
+    "owners",
+    "investors",
+    "government",
+    "contractors"
+   ],
+   "connects": [
+    "cockpit",
+    "investment-case",
+    "driving-path",
+    "hindsight"
+   ],
+   "value": "Leaders get answers they can rely on in minutes, and specialists stop rebuilding the same report.",
+   "problem": "Leaders wait for reports to answer simple questions, and cannot see how the figures they are given were produced.",
+   "flow": [
+    "A question in plain language, and the project record behind it",
+    "Routes the question to the models that answer it and assembles the evidence",
+    "An answer with its working, its sources and a record of when it was given"
+   ],
+   "step": "Decide",
+   "how": [
+    "Questions routed to the models of the relevant product rather than answered by a general language model",
+    "Each answer assembled with the figures, the calculation and citations to the page",
+    "A refusal, with the missing input named, when the evidence to answer does not exist",
+    "Role-based access applied to every answer",
+    "A full record of questions, answers and the data at the time"
    ]
   },
   {
@@ -1219,6 +1575,14 @@
     [
      "Project reset",
      "An independent baseline generated at a declared confidence, with decision rights that hold it"
+    ],
+    [
+     "Recognized delay methods",
+     "As-planned versus as-built, windows, time impact and collapsed as-built analysis, chosen to suit the contract"
+    ],
+    [
+     "Concurrency",
+     "Overlapping owner and contractor delay separated, day by day"
     ]
    ],
    "stages": {
@@ -1234,7 +1598,9 @@
    "connects": [
     "cockpit",
     "outturn",
-    "hindsight"
+    "hindsight",
+    "driving-path",
+    "change-ledger"
    ],
    "value": "Disputes settled on evidence, and troubled projects reset on a baseline that holds.",
    "problem": "When projects fail, the causes and the cost are argued rather than established.",
@@ -1248,6 +1614,79 @@
     "Windows analysis of delay to AACE International 29R-03 and the Society of Construction Law Delay and Disruption Protocol",
     "Earned value and disruption quantification",
     "Business-case tests on the risk arithmetic"
+   ]
+  },
+  {
+   "id": "change-ledger",
+   "name": "Change Ledger",
+   "layer": "frontline",
+   "vis": 5,
+   "status": "Pilot-ready",
+   "line": "Every change request assessed for entitlement, cost and time before it is agreed, and kept on one ledger.",
+   "desc": [
+    "Change Ledger reads each change request with the contract it falls under and drafts the entitlement position, clause by clause, with the notices and time bars that apply. The cost is checked against what the work should cost and the time effect is tested by inserting the change into the current schedule, so the owner and the contractor negotiate from the same numbers.",
+    "Every request, instruction, early warning and agreed change sits on one ledger, with its status, its owner and its effect on the forecast and the contingency drawdown. Patterns across changes, such as repeated design changes in one package, are flagged while there is still time to address the cause."
+   ],
+   "features": [
+    [
+     "Entitlement review",
+     "Each request read against the contract, with the clauses, notices and time bars that apply"
+    ],
+    [
+     "Cost check",
+     "The quoted cost compared with should-cost, line by line"
+    ],
+    [
+     "Time effect",
+     "The change inserted into the current schedule, with its effect on each milestone"
+    ],
+    [
+     "One ledger",
+     "Requests, instructions, early warnings and agreed changes, with status and owner"
+    ],
+    [
+     "Contingency drawdown",
+     "Approved and pending changes against the remaining contingency"
+    ],
+    [
+     "Notice tracking",
+     "Notice periods and time bars counted down for both parties"
+    ],
+    [
+     "Cause patterns",
+     "Repeated causes across changes, by package and by party"
+    ]
+   ],
+   "stages": {
+    "pro": "Tests the change clauses before award",
+    "exe": "Assesses every change and keeps the ledger",
+    "com": "Closes out the changes at handover"
+   },
+   "customers": [
+    "owners",
+    "contractors",
+    "government"
+   ],
+   "connects": [
+    "cost-line",
+    "driving-path",
+    "forensic",
+    "cockpit"
+   ],
+   "value": "Changes agreed on entitlement and evidence, and fewer of them turn into disputes.",
+   "problem": "Changes are priced and agreed under time pressure, notices are missed, and the cumulative effect is seen only at close-out.",
+   "flow": [
+    "Change requests, the contract, the estimate and the current schedule",
+    "Reads entitlement, checks cost against should-cost, inserts the change into the schedule and logs it",
+    "A recommended position, a priced time effect and one ledger of every change"
+   ],
+   "step": "Deliver",
+   "how": [
+    "Contract clauses and change requests read together, each finding cited to the clause",
+    "Should-cost from the Costline database for the work described",
+    "Time effect from a fragment network inserted into the current schedule",
+    "A ledger shared by owner and contractor, with each figure traced to its source",
+    "Notice and time-bar rules configured to each standard form of contract"
    ]
   },
   {
@@ -1295,6 +1734,10 @@
     [
      "Lesson brief",
      "A brief of the lessons that apply, generated for each stage and gate"
+    ],
+    [
+     "Patterns across the portfolio",
+     "Delay causes, change causes and supplier performance compared across every project in the record"
     ]
    ],
    "stages": {
