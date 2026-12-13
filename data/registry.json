@@ -5,70 +5,140 @@
    "name": "Opportunity",
    "phase": "Develop",
    "q": "Which opportunity is worth pursuing?",
-   "alias": "FEL 1 / identify"
+   "alias": "FEL 1 / identify",
+   "lead": [
+    "opportunity-map",
+    "permit-path",
+    "capital-plan",
+    "precedent",
+    "bid-desk"
+   ]
   },
   {
    "id": "con",
    "name": "Concept",
    "phase": "Develop",
    "q": "What should we build?",
-   "alias": "FEL 1 to 2 / assess"
+   "alias": "FEL 1 to 2 / assess",
+   "lead": [
+    "generative-concepts",
+    "cost-line",
+    "investment-case",
+    "permit-path",
+    "precedent"
+   ]
   },
   {
    "id": "sel",
    "name": "Selection",
    "phase": "Develop",
    "q": "Which concept goes forward, and at what risk?",
-   "alias": "FEL 2 / select"
+   "alias": "FEL 2 / select",
+   "lead": [
+    "generative-concepts",
+    "cost-line",
+    "risk-analysis",
+    "precedent",
+    "outturn"
+   ]
   },
   {
    "id": "def",
    "name": "Definition",
    "phase": "Develop",
    "q": "Is it defined well enough to commit?",
-   "alias": "FEL 3 / define, FEED"
+   "alias": "FEL 3 / define, FEED",
+   "lead": [
+    "generative-scheduling",
+    "cost-line",
+    "risk-analysis",
+    "permit-path",
+    "stage-gate"
+   ]
   },
   {
    "id": "fid",
    "name": "FID",
    "phase": "Develop",
    "q": "Final investment decision: at what number do we commit?",
-   "alias": "Gate / sanction"
+   "alias": "Gate / sanction",
+   "lead": [
+    "outturn",
+    "investment-case",
+    "risk-analysis",
+    "stage-gate",
+    "capital-plan"
+   ]
   },
   {
    "id": "pro",
    "name": "Contracting",
    "phase": "Deliver",
    "q": "How do we contract it, and with whom?",
-   "alias": "EPC award"
+   "alias": "EPC award",
+   "lead": [
+    "bid-desk",
+    "cost-line",
+    "risk-analysis",
+    "supply-line",
+    "change-ledger"
+   ]
   },
   {
    "id": "exe",
    "name": "Execution",
    "phase": "Deliver",
    "q": "Are we on track to the approved case?",
-   "alias": "Engineering, procurement, construction"
+   "alias": "Engineering, procurement, construction",
+   "lead": [
+    "cockpit",
+    "driving-path",
+    "supply-line",
+    "change-ledger",
+    "generative-twin"
+   ]
   },
   {
    "id": "com",
    "name": "Commissioning",
    "phase": "Deliver",
    "q": "Is it ready to start up?",
-   "alias": "Mechanical completion to COD"
+   "alias": "Mechanical completion to COD",
+   "lead": [
+    "handover",
+    "generative-twin",
+    "driving-path",
+    "cockpit",
+    "alignment-room"
+   ]
   },
   {
    "id": "ops",
    "name": "Operations",
    "phase": "Operate",
    "q": "Is it earning what we approved?",
-   "alias": "Operate"
+   "alias": "Operate",
+   "lead": [
+    "asset-potential",
+    "generative-twin",
+    "investment-case",
+    "capital-plan",
+    "hindsight"
+   ]
   },
   {
    "id": "eol",
    "name": "End of life",
    "phase": "Operate",
    "q": "Extend, repower or retire?",
-   "alias": "Life extension, decommission"
+   "alias": "Life extension, decommission",
+   "lead": [
+    "investment-case",
+    "asset-potential",
+    "cost-line",
+    "generative-twin",
+    "hindsight"
+   ]
   }
  ],
  "layers": [
@@ -106,7 +176,10 @@
     "driving-path",
     "supply-line",
     "change-ledger",
-    "project-answers"
+    "project-answers",
+    "permit-path",
+    "handover",
+    "capital-plan"
    ],
    "pain": [
     "Most projects reach execution under-defined: IPA finds only 13% start execution with Good or Best Practical front-end loading, and only those earn a positive IRR.",
@@ -131,7 +204,10 @@
     "driving-path": "Explains every movement in the finish the week it happens",
     "supply-line": "Orders long-lead equipment in time and expedites where delay costs most",
     "change-ledger": "Agrees changes on entitlement and evidence",
-    "project-answers": "Answers the board’s questions with the working shown"
+    "project-answers": "Answers the board’s questions with the working shown",
+    "permit-path": "Puts every approval on the schedule with a dated forecast",
+    "handover": "Starts up on the planned date with a complete asset record",
+    "capital-plan": "Funds the projects the portfolio can deliver, in the right order"
    }
   },
   {
@@ -150,7 +226,9 @@
     "bid-desk",
     "driving-path",
     "supply-line",
-    "change-ledger"
+    "change-ledger",
+    "project-answers",
+    "handover"
    ],
    "pain": [
     "Bids are priced from spreadsheets and optimistic durations, and margins disappear in execution.",
@@ -171,7 +249,9 @@
     "bid-desk": "Bids on the right tenders at a price that carries the risk",
     "driving-path": "Shows which recovery gets the weeks back",
     "supply-line": "Tracks every long-lead order against the date the schedule needs it",
-    "change-ledger": "Keeps entitlement and notices on one ledger"
+    "change-ledger": "Keeps entitlement and notices on one ledger",
+    "project-answers": "Answers directors’ questions on margin and dates with the working shown",
+    "handover": "Hands over each system with its records complete"
    }
   },
   {
@@ -189,7 +269,9 @@
     "alignment-room",
     "project-answers",
     "driving-path",
-    "supply-line"
+    "supply-line",
+    "permit-path",
+    "capital-plan"
    ],
    "pain": [
     "Due diligence relies on the sponsor’s numbers and a consultant’s opinion.",
@@ -207,7 +289,9 @@
     "forensic": "Tests the business case before investment committee",
     "project-answers": "Answers lenders’ questions with the evidence behind them",
     "driving-path": "Shows whether a moved date is explained and recoverable",
-    "supply-line": "Shows whether equipment will arrive in time for the revenue date"
+    "supply-line": "Shows whether equipment will arrive in time for the revenue date",
+    "permit-path": "Shows whether the approvals are secured before lending",
+    "capital-plan": "Shows whether the sponsor can fund and deliver its pipeline"
    }
   },
   {
@@ -220,7 +304,10 @@
     "risk-analysis",
     "precedent",
     "generative-twin",
-    "forensic"
+    "forensic",
+    "driving-path",
+    "supply-line",
+    "handover"
    ],
    "pain": [
     "Construction and delay-in-start-up risk is priced on the sponsor’s narrative.",
@@ -233,7 +320,10 @@
     "precedent": "Shows how comparable projects actually performed",
     "risk-analysis": "Quantifies the exposure being insured",
     "forensic": "Reconstructs events and quantifies the claim",
-    "cockpit": "Verifies progress and start-up readiness from site imagery"
+    "cockpit": "Verifies progress and start-up readiness from site imagery",
+    "driving-path": "Shows the delay to start-up behind delay-in-start-up cover",
+    "supply-line": "Shows equipment delays before they become a start-up claim",
+    "handover": "Shows each system is complete before cover moves to operations"
    }
   },
   {
@@ -250,7 +340,9 @@
     "alignment-room",
     "driving-path",
     "change-ledger",
-    "project-answers"
+    "project-answers",
+    "permit-path",
+    "capital-plan"
    ],
    "pain": [
     "Programmes are approved on optimistic cases and become public overruns.",
@@ -268,7 +360,9 @@
     "cockpit": "Shows every programme against its approved case",
     "driving-path": "Explains why a programme’s dates moved",
     "change-ledger": "Holds every change to account before it is agreed",
-    "project-answers": "Answers ministers’ and auditors’ questions with sources"
+    "project-answers": "Answers ministers’ and auditors’ questions with sources",
+    "permit-path": "Shows where approvals hold up the programme",
+    "capital-plan": "Sequences the capital programme within its budget"
    }
   },
   {
@@ -280,7 +374,9 @@
     "opportunity-map",
     "asset-potential",
     "generative-twin",
-    "investment-case"
+    "investment-case",
+    "handover",
+    "capital-plan"
    ],
    "pain": [
     "Performance gaps become normal once an asset is running.",
@@ -292,7 +388,43 @@
     "opportunity-map": "Repowering, expansion and acquisition opportunities near existing assets",
     "investment-case": "Compares extending, repowering and retiring",
     "generative-twin": "Keeps the as-built model for outages and modifications",
-    "asset-potential": "Values every gap to design and peers"
+    "asset-potential": "Values every gap to design and peers",
+    "handover": "Inherits a complete asset record at handover",
+    "capital-plan": "Ranks sustaining and new capital in one plan"
+   }
+  },
+  {
+   "id": "advisers",
+   "name": "Project managers and advisers",
+   "who": "Owner’s engineers, project management firms, cost consultants and independent engineers",
+   "need": "Give clients an independent view they can defend, in days instead of months.",
+   "tools": [
+    "precedent",
+    "driving-path",
+    "risk-analysis",
+    "outturn",
+    "stage-gate",
+    "forensic",
+    "change-ledger",
+    "permit-path",
+    "project-answers"
+   ],
+   "pain": [
+    "Assurance reviews are rebuilt by hand for every client, from documents that arrive late and in every format.",
+    "An independent view depends on the experience of whoever is available, not on a calibrated record.",
+    "Findings are hard to trace back to the evidence once the report is issued."
+   ],
+   "value": "Independent reviews delivered faster, every finding cited, with benchmarks the client cannot get elsewhere.",
+   "how": {
+    "precedent": "Benchmarks the client’s estimate and schedule against comparable projects in two days",
+    "driving-path": "Reviews each schedule update for the owner, with every movement explained",
+    "risk-analysis": "Runs the quantified risk analysis with every input shown",
+    "outturn": "Gives the independent outturn view at FID",
+    "stage-gate": "Runs the gate review with cited findings",
+    "forensic": "Quantifies delay and disruption with recognized methods",
+    "change-ledger": "Assesses changes on the owner’s behalf",
+    "permit-path": "Plans the approvals path for the client",
+    "project-answers": "Answers the client’s questions with the working shown"
    }
   }
  ],
@@ -521,7 +653,8 @@
     "generative-scheduling",
     "precedent",
     "bid-desk",
-    "supply-line"
+    "supply-line",
+    "permit-path"
    ],
    "value": "Effort goes to projects that can be won and delivered.",
    "problem": "Pursuit teams find projects late, from tenders, after the best positions are taken.",
@@ -535,6 +668,92 @@
     "Signal ingestion from plans, queues, permits and filings, with entity resolution across sources",
     "Fit scoring against the customer’s criteria, with the evidence behind each score",
     "Build Advisor: a deliverability model across turbine slots, transformer lead times, contractor backlog, craft labor, interconnection and gas supply, each verdict linked to its source"
+   ],
+   "roles": [
+    "Business development",
+    "Strategy",
+    "Origination"
+   ]
+  },
+  {
+   "id": "permit-path",
+   "name": "Permit Path",
+   "layer": "integrated",
+   "vis": 0,
+   "status": "Pilot-ready",
+   "line": "Every permit, consent and grid connection the project needs, with the date each is likely to arrive and the evidence it still lacks.",
+   "desc": [
+    "Permit Path builds the register of approvals a project needs from its location, technology and size: environmental and planning consents, water and air permits, land rights, and the grid connection with its studies and agreements. Each approval is mapped to the studies and documents it requires and to the activities in the schedule that cannot start without it.",
+    "Typical durations come from comparable applications to the same authority, so the date each approval is likely to arrive is a forecast, not a hope. Where an approval sits on the driving path, Permit Path shows the cost of a month’s delay and the studies to start now to protect the date. Conditions attached to each approval are carried into execution as obligations with owners."
+   ],
+   "features": [
+    [
+     "Approvals register",
+     "Every permit, consent, land right and connection agreement the project needs, from its location and technology"
+    ],
+    [
+     "Requirements map",
+     "The studies, surveys and documents each application needs, and which are complete"
+    ],
+    [
+     "Likely decision dates",
+     "Durations from comparable applications to the same authority"
+    ],
+    [
+     "Schedule link",
+     "The activities that cannot start until each approval arrives"
+    ],
+    [
+     "Grid connection path",
+     "Queue position, study stages, upgrade costs and the connection date, tracked as one path"
+    ],
+    [
+     "Conditions to obligations",
+     "Every condition attached to an approval carried into execution with an owner"
+    ],
+    [
+     "Consultation log",
+     "Comments from consultation logged against the issue they raise, with the response"
+    ]
+   ],
+   "stages": {
+    "opp": "Screens the approvals a site will need before it is pursued",
+    "con": "Shows how each concept changes the approvals",
+    "def": "Prepares the applications and the studies behind them",
+    "fid": "Confirms the approvals on the driving path are secured or dated",
+    "exe": "Tracks approval conditions as obligations"
+   },
+   "customers": [
+    "owners",
+    "investors",
+    "government",
+    "advisers"
+   ],
+   "connects": [
+    "opportunity-map",
+    "generative-scheduling",
+    "driving-path",
+    "stage-gate"
+   ],
+   "value": "Approvals planned as work on the schedule, and no project waits on a permit nobody saw coming.",
+   "problem": "Permits and grid connections now set the date of many projects, and they are tracked in spreadsheets outside the schedule.",
+   "flow": [
+    "Site, technology, application documents and authority records",
+    "Builds the approvals register, forecasts decision dates from comparable applications and links each approval to the schedule",
+    "A dated approvals path, the studies to start now and conditions with owners"
+   ],
+   "step": "Find",
+   "how": [
+    "Approval requirements by jurisdiction and technology, kept as rules that can be checked",
+    "Decision durations from comparable applications to the same authority",
+    "Approvals inserted into the schedule network as constraints on the activities they release",
+    "Queue and study data for grid connections read from public filings",
+    "Every condition traced to the approval and the page that imposed it"
+   ],
+   "roles": [
+    "Permitting managers",
+    "Development managers",
+    "Grid connection leads"
    ]
   },
   {
@@ -580,6 +799,10 @@
     [
      "Rejection ledger",
      "Every rejected option, with the check it failed"
+    ],
+    [
+     "Embodied carbon",
+     "Embodied and operating carbon for each concept, beside its cost"
     ]
    ],
    "stages": {
@@ -607,6 +830,11 @@
     "Constraint-based enumeration of layouts, screened against hard engineering checks, with Pareto comparison of the survivors",
     "Large option spaces explored, not three hand-drawn concepts",
     "Each option costed by Costline and valued by Investment Case on one basis"
+   ],
+   "roles": [
+    "Concept engineers",
+    "Engineering managers",
+    "Development managers"
    ]
   },
   {
@@ -705,6 +933,11 @@
     "Escalation and currency by published cost indices",
     "Contingency drawn from the quantified risk distribution, not a percentage",
     "Estimate classification by design maturity, against AACE International 18R-97"
+   ],
+   "roles": [
+    "Cost engineers",
+    "Estimators",
+    "Quantity surveyors"
    ]
   },
   {
@@ -771,6 +1004,11 @@
     "Quantified risk analysis run on the bid by Risk Analysis",
     "Margin probability from the combined cost and schedule simulation",
     "Bid outcomes kept as a private record for each contractor"
+   ],
+   "roles": [
+    "Bid managers",
+    "Commercial directors",
+    "Estimators"
    ]
   },
   {
@@ -826,7 +1064,8 @@
     "cost-line",
     "generative-scheduling",
     "risk-analysis",
-    "cockpit"
+    "cockpit",
+    "capital-plan"
    ],
    "value": "Capital is committed on a case that reflects the real project.",
    "problem": "The investment case is a separate model that drifts from the real project.",
@@ -840,6 +1079,11 @@
     "Discounted cash flow with financing, debt sizing and coverage ratios",
     "Stochastic returns from the P50 and P80 cost and date distributions",
     "Scenario and sensitivity analysis on every driver"
+   ],
+   "roles": [
+    "Investment managers",
+    "Finance directors",
+    "Lenders’ advisers"
    ]
   },
   {
@@ -901,6 +1145,10 @@
     [
      "Start from what worked",
      "A new schedule seeded from the best-performing comparable project in the owner’s own record"
+    ],
+    [
+     "Workforce plan",
+     "Crews by trade over time, tested against the labor the region can supply"
     ]
    ],
    "stages": {
@@ -918,7 +1166,8 @@
     "risk-analysis",
     "investment-case",
     "driving-path",
-    "supply-line"
+    "supply-line",
+    "permit-path"
    ],
    "value": "A schedule the team can stand behind, from the first day of definition.",
    "problem": "Schedules are built by hand from linear templates, assume people are fully available to one project, and miss the third-party dependencies that cascade through engineering into construction.",
@@ -934,6 +1183,11 @@
     "Parametric durations and resources from quantities, productivity and crews",
     "Schedule-network Monte Carlo for P50 and P80 dates",
     "Multi-objective genetic algorithm over non-linear, resource-constrained sequences, each option tested by Monte Carlo simulation"
+   ],
+   "roles": [
+    "Planners",
+    "Schedulers",
+    "Project controls leads"
    ]
   },
   {
@@ -990,13 +1244,17 @@
     "owners",
     "contractors",
     "investors",
-    "government"
+    "government",
+    "insurers",
+    "advisers"
    ],
    "connects": [
     "generative-scheduling",
     "risk-analysis",
     "cockpit",
-    "forensic"
+    "forensic",
+    "permit-path",
+    "handover"
    ],
    "value": "Every movement in the finish explained the week it happens, while it can still be recovered.",
    "problem": "Monthly updates arrive as thousands of activities, and the reason the finish moved is found months later, in a claim.",
@@ -1012,6 +1270,11 @@
     "Attribution walked backward from each late milestone through its predecessors, against the baseline",
     "Monte Carlo simulation of each recovery scenario on the updated network",
     "Every attribution reproducible step by step without the model"
+   ],
+   "roles": [
+    "Planners",
+    "Project controls leads",
+    "Project directors"
    ]
   },
   {
@@ -1071,7 +1334,8 @@
    "connects": [
     "generative-scheduling",
     "cockpit",
-    "asset-potential"
+    "asset-potential",
+    "handover"
    ],
    "value": "Everyone works from the same picture of the project, and slippage is visible weeks earlier.",
    "problem": "Progress is reported, not measured, and the design data is lost at handover.",
@@ -1087,6 +1351,11 @@
     "Rule-based schematic layout for each industry family",
     "Component model with separate provenance for geometry, position and timing, and render checks before display",
     "IFC4 export of the generated model, with provenance kept for every element"
+   ],
+   "roles": [
+    "Digital engineering leads",
+    "Construction managers",
+    "Asset managers"
    ]
   },
   {
@@ -1140,7 +1409,8 @@
    "customers": [
     "owners",
     "contractors",
-    "investors"
+    "investors",
+    "insurers"
    ],
    "connects": [
     "generative-scheduling",
@@ -1162,6 +1432,11 @@
     "Supplier milestone reports parsed from the documents suppliers already send",
     "Float calculated from each delivery to every downstream milestone",
     "Lead-time and factory-load signals shared with Opportunity Map"
+   ],
+   "roles": [
+    "Procurement leads",
+    "Expediters",
+    "Package managers"
    ]
   },
   {
@@ -1230,7 +1505,8 @@
    },
    "customers": [
     "contractors",
-    "insurers"
+    "insurers",
+    "advisers"
    ],
    "connects": [
     "outturn",
@@ -1252,6 +1528,11 @@
     "Analytic PERT and AACE estimate-class comparison as a cross-check",
     "Earned value and momentum forecasts once the project is live",
     "Integrated cost and schedule risk analysis to AACE International 57R-09"
+   ],
+   "roles": [
+    "Risk managers",
+    "Planners",
+    "Cost engineers"
    ]
   },
   {
@@ -1304,7 +1585,8 @@
    "customers": [
     "investors",
     "insurers",
-    "government"
+    "government",
+    "advisers"
    ],
    "connects": [
     "outturn",
@@ -1323,6 +1605,11 @@
     "Similarity matching on project attributes to assemble comparables",
     "Percentile benchmarking of cost, schedule and performance",
     "Root-cause classification across the reference class"
+   ],
+   "roles": [
+    "Estimators",
+    "Assurance leads",
+    "Investment analysts"
    ]
   },
   {
@@ -1367,13 +1654,15 @@
    "customers": [
     "owners",
     "investors",
-    "government"
+    "government",
+    "advisers"
    ],
    "connects": [
     "precedent",
     "cost-line",
     "risk-analysis",
-    "stage-gate"
+    "stage-gate",
+    "capital-plan"
    ],
    "value": "Capital committed at a number that holds, with contingency where it belongs.",
    "problem": "Projects are approved on the inside view, and the outside view arrives as overruns.",
@@ -1387,6 +1676,11 @@
     "Reference class forecasting from the empirical distribution of comparable outcomes",
     "Adjustment only for structural traits supported by evidence",
     "Calibration: forecasts scored against actual outcomes over time"
+   ],
+   "roles": [
+    "Project sponsors",
+    "Investment committees",
+    "Assurance leads"
    ]
   },
   {
@@ -1440,6 +1734,14 @@
     [
      "Progress envelopes",
      "Early and late S-curves against actual, for a package, a project or the portfolio"
+    ],
+    [
+     "Payment check",
+     "Each payment application checked against measured progress before it is paid"
+    ],
+    [
+     "Quality trends",
+     "Nonconformance reports and rework tracked by package and contractor"
     ]
    ],
    "stages": {
@@ -1476,6 +1778,11 @@
     "Capital, commitment and approved-change aggregation across the portfolio",
     "Risk exposure aggregated only from eligible, quantified risks",
     "Readiness thresholds and safety aggregated to the portfolio"
+   ],
+   "roles": [
+    "Project directors",
+    "Portfolio managers",
+    "Executives"
    ]
   },
   {
@@ -1524,7 +1831,8 @@
     "owners",
     "investors",
     "government",
-    "contractors"
+    "contractors",
+    "advisers"
    ],
    "connects": [
     "cockpit",
@@ -1546,6 +1854,11 @@
     "A refusal, with the missing input named, when the evidence to answer does not exist",
     "Role-based access applied to every answer",
     "A full record of questions, answers and the data at the time"
+   ],
+   "roles": [
+    "Executives",
+    "Board members",
+    "Lenders"
    ]
   },
   {
@@ -1593,7 +1906,8 @@
    "customers": [
     "contractors",
     "investors",
-    "insurers"
+    "insurers",
+    "advisers"
    ],
    "connects": [
     "cockpit",
@@ -1614,6 +1928,11 @@
     "Windows analysis of delay to AACE International 29R-03 and the Society of Construction Law Delay and Disruption Protocol",
     "Earned value and disruption quantification",
     "Business-case tests on the risk arithmetic"
+   ],
+   "roles": [
+    "Commercial directors",
+    "Delay analysts",
+    "Legal counsel"
    ]
   },
   {
@@ -1655,6 +1974,10 @@
     [
      "Cause patterns",
      "Repeated causes across changes, by package and by party"
+    ],
+    [
+     "Obligations register",
+     "Notices, submittals, deliverables and warranties owed by each party under the contract"
     ]
    ],
    "stages": {
@@ -1665,7 +1988,8 @@
    "customers": [
     "owners",
     "contractors",
-    "government"
+    "government",
+    "advisers"
    ],
    "connects": [
     "cost-line",
@@ -1687,6 +2011,91 @@
     "Time effect from a fragment network inserted into the current schedule",
     "A ledger shared by owner and contractor, with each figure traced to its source",
     "Notice and time-bar rules configured to each standard form of contract"
+   ],
+   "roles": [
+    "Commercial managers",
+    "Contract administrators",
+    "Quantity surveyors"
+   ]
+  },
+  {
+   "id": "handover",
+   "name": "Handover",
+   "layer": "frontline",
+   "vis": 7,
+   "status": "Pilot-ready",
+   "line": "Systems completed, tested and handed over with every record in place, and nothing left on the punch list that stops start-up.",
+   "desc": [
+    "Handover splits the plant into systems and subsystems and tracks each through mechanical completion, pre-commissioning, commissioning and acceptance. Inspection and test records, certificates and punch items are read from the completions system or from the documents themselves, and checked against what each system needs before it can be energized or handed over.",
+    "The turnover package for each system is assembled as the work closes, not in the final weeks, and the operator receives an asset record it can maintain from the first day. Punch items are ranked by whether they stop start-up, so the team clears the ones that matter first."
+   ],
+   "features": [
+    [
+     "System breakdown",
+     "The plant split into systems and subsystems, each with its completion criteria"
+    ],
+    [
+     "Completion status",
+     "Mechanical completion, pre-commissioning, commissioning and acceptance, system by system"
+    ],
+    [
+     "Record check",
+     "Inspection and test records and certificates checked against what each system needs"
+    ],
+    [
+     "Punch list priority",
+     "Items ranked by whether they stop energization, start-up or handover"
+    ],
+    [
+     "Turnover packages",
+     "Assembled as each system closes, with every record cited"
+    ],
+    [
+     "Operations readiness",
+     "Spares, procedures, training and maintenance plans ready before handover"
+    ],
+    [
+     "Asset record",
+     "Equipment data handed to the operator in a form its maintenance system can load"
+    ]
+   ],
+   "stages": {
+    "def": "Sets the system breakdown and completion criteria",
+    "exe": "Checks completion records as the work closes",
+    "com": "Runs completion, punch and turnover to handover",
+    "ops": "Hands the operator a complete asset record"
+   },
+   "customers": [
+    "owners",
+    "contractors",
+    "operators",
+    "insurers"
+   ],
+   "connects": [
+    "generative-twin",
+    "driving-path",
+    "cockpit",
+    "asset-potential"
+   ],
+   "value": "Start-up on the planned date, and an operator that inherits a complete record.",
+   "problem": "Commissioning is run from spreadsheets, turnover packages are assembled in the last weeks, and start-up waits on paperwork.",
+   "flow": [
+    "Completion records, inspection and test records, punch lists and the system breakdown",
+    "Tracks every system to handover, checks each record against its criteria and ranks punch items by what they block",
+    "System readiness, turnover packages and a complete asset record"
+   ],
+   "step": "Operate",
+   "how": [
+    "Completion criteria by system type, kept as rules that can be checked",
+    "Inspection and test records read from completions systems or scanned documents",
+    "Punch items classified by the start-up step they block",
+    "Turnover packages assembled from the record, with a citation to each document",
+    "Asset data mapped to common maintenance system formats"
+   ],
+   "roles": [
+    "Completions managers",
+    "Commissioning managers",
+    "Operations readiness leads"
    ]
   },
   {
@@ -1767,6 +2176,87 @@
     "Hybrid vector and keyword retrieval with page-level citations",
     "Language models that read and extract; numbers are never generated by them",
     "Statistical test of which practices predicted outcomes"
+   ],
+   "roles": [
+    "Project directors",
+    "Assurance leads",
+    "Knowledge managers"
+   ]
+  },
+  {
+   "id": "capital-plan",
+   "name": "Capital Plan",
+   "layer": "portfolio",
+   "vis": 4,
+   "status": "Pilot-ready",
+   "line": "Which projects to fund, in what order, within the capital, equipment slots and people the portfolio actually has.",
+   "desc": [
+    "Capital Plan holds every project in the portfolio, from early opportunity to execution, with its cost, dates, returns and risk at P50 and P80 from the rest of the platform. It sequences the portfolio against its real limits: the capital available each year, long-lead equipment slots, construction crews, the owner’s team and grid connection dates.",
+    "Scenarios show what happens when a project slips, a price moves or a budget is cut, and which projects to defer, accelerate or stop. Because every completed project is scored against what was approved, the plan learns which kinds of project, region and contract tend to overrun, and holds contingency across the portfolio, where it is most efficient."
+   ],
+   "features": [
+    [
+     "Portfolio register",
+     "Every project with its cost, dates, returns and risk at P50 and P80"
+    ],
+    [
+     "Constrained sequencing",
+     "Projects ordered within capital, equipment slots, crews, the owner’s team and connection dates"
+    ],
+    [
+     "Scenarios",
+     "A slip, a price change or a budget cut, with what to defer, accelerate or stop"
+    ],
+    [
+     "Portfolio contingency",
+     "Contingency held across projects at a stated confidence, rather than in every project"
+    ],
+    [
+     "Approved against actual",
+     "Each completed project scored against its approval, by type, region and contract"
+    ],
+    [
+     "Board plan",
+     "The capital plan and its risk drafted for the board from the same numbers"
+    ]
+   ],
+   "stages": {
+    "opp": "Ranks pursuits against the portfolio’s limits",
+    "fid": "Shows what sanction does to the rest of the portfolio",
+    "exe": "Re-sequences the portfolio as projects move",
+    "ops": "Scores completed projects against their approval"
+   },
+   "customers": [
+    "owners",
+    "investors",
+    "government",
+    "operators"
+   ],
+   "connects": [
+    "investment-case",
+    "outturn",
+    "supply-line",
+    "cockpit"
+   ],
+   "value": "Capital goes to the projects the portfolio can deliver, in an order that holds.",
+   "problem": "Portfolios are planned as if every project will finish on time and on budget, so the plan breaks with the first slip.",
+   "flow": [
+    "Each project’s cost, dates, returns and risk, the capital budget and shared limits",
+    "Sequences the portfolio within its limits, tests scenarios and sets contingency across projects",
+    "A funded, sequenced plan, with what to defer, accelerate or stop"
+   ],
+   "step": "Find",
+   "how": [
+    "Project figures taken from Investment Case, Outturn Forecast and Cockpit, never typed in again",
+    "Sequencing under capital, equipment slot, crew and connection-date limits",
+    "Portfolio Monte Carlo with cost and schedule risk correlated across projects",
+    "Approved-against-actual records by project type, region and contract",
+    "Every recommendation traced to the projects and limits behind it"
+   ],
+   "roles": [
+    "Capital planning leads",
+    "Portfolio managers",
+    "Chief financial officers"
    ]
   },
   {
@@ -1826,7 +2316,8 @@
    },
    "customers": [
     "owners",
-    "government"
+    "government",
+    "advisers"
    ],
    "connects": [
     "outturn",
@@ -1840,6 +2331,11 @@
     "Gate criteria encoded as rubrics and checked against each deliverable",
     "Language-model review with cited findings, approved by people",
     "Readiness scoring weighted by the gaps that predicted outcomes"
+   ],
+   "roles": [
+    "Project sponsors",
+    "Gatekeepers",
+    "Assurance leads"
    ]
   },
   {
@@ -1914,6 +2410,11 @@
     "Retrieval-assisted questionnaire authoring, with each question referenced to its source evidence",
     "Attention flags on missing, low-confidence and divergent answers",
     "Deterministic scenario simulation of follow-up cycles before a gate"
+   ],
+   "roles": [
+    "Project directors",
+    "Owner’s representatives",
+    "Stakeholder managers"
    ]
   },
   {
@@ -1957,7 +2458,9 @@
     "generative-twin",
     "investment-case",
     "precedent",
-    "hindsight"
+    "hindsight",
+    "handover",
+    "capital-plan"
    ],
    "value": "More output from assets already built, and sustaining capital where it earns most.",
    "problem": "Performance gaps become normal once an asset is running.",
@@ -1971,6 +2474,11 @@
     "Performance curves against design and peers on the operating twin",
     "Value-at-stake model for each gap",
     "Sustaining capital ranked by return under a budget constraint"
+   ],
+   "roles": [
+    "Asset managers",
+    "Plant managers",
+    "Reliability engineers"
    ]
   }
  ],
@@ -1984,7 +2492,8 @@
    "deliver": [
     "Opportunity screen",
     "Market and delivery-capacity view",
-    "Pursuit decision"
+    "Pursuit decision",
+    "Approvals and grid connection screen"
    ],
    "fail": [
     "Pursuits chosen on enthusiasm, not fit",
@@ -2022,7 +2531,8 @@
     "Class 3 estimate",
     "Resource-loaded baseline schedule",
     "Execution and contracting plan",
-    "Readiness assessment"
+    "Readiness assessment",
+    "Approvals path and applications"
    ],
    "fail": [
     "Estimate class claimed beyond design maturity",
@@ -2046,7 +2556,8 @@
    "deliver": [
     "Contract strategy",
     "Bid evaluation against should-cost",
-    "Award recommendation"
+    "Award recommendation",
+    "Long-lead orders placed against need-by dates"
    ],
    "fail": [
     "Risk allocated to parties that cannot control it",
@@ -2058,11 +2569,15 @@
    "deliver": [
     "Measured progress",
     "Forecast at completion",
-    "Exception reports and recovery plans"
+    "Exception reports and recovery plans",
+    "Every schedule update explained",
+    "One ledger of changes"
    ],
    "fail": [
     "Progress reported rather than measured",
-    "Drift seen only in the monthly report"
+    "Drift seen only in the monthly report",
+    "Long-lead equipment found late",
+    "Changes agreed under time pressure, without the contract read"
    ]
   },
   "com": {
@@ -2070,11 +2585,13 @@
    "deliver": [
     "System readiness",
     "Start-up sequence",
-    "Handover pack and as-built twin"
+    "Handover pack and as-built twin",
+    "Punch list cleared for start-up"
    ],
    "fail": [
     "Readiness tracked on paper",
-    "Design data lost at handover"
+    "Design data lost at handover",
+    "Start-up waits on paperwork"
    ]
   },
   "ops": {
