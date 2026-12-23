@@ -673,7 +673,10 @@
     "Business development",
     "Strategy",
     "Origination"
-   ]
+   ],
+   "hue": "#0f7b6c",
+   "does": "See projects forming before anyone asks for bids.",
+   "screen": "map"
   },
   {
    "id": "permit-path",
@@ -754,7 +757,10 @@
     "Permitting managers",
     "Development managers",
     "Grid connection leads"
-   ]
+   ],
+   "hue": "#7a4fd0",
+   "does": "Every approval, and the date it will arrive.",
+   "screen": "path"
   },
   {
    "id": "generative-concepts",
@@ -835,7 +841,10 @@
     "Concept engineers",
     "Engineering managers",
     "Development managers"
-   ]
+   ],
+   "hue": "#c2571a",
+   "does": "Draws and prices every way to build it.",
+   "screen": "layouts"
   },
   {
    "id": "cost-line",
@@ -938,7 +947,10 @@
     "Cost engineers",
     "Estimators",
     "Quantity surveyors"
-   ]
+   ],
+   "hue": "#1f5eff",
+   "does": "Every dollar on one line you can open.",
+   "screen": "line"
   },
   {
    "id": "bid-desk",
@@ -1009,7 +1021,10 @@
     "Bid managers",
     "Commercial directors",
     "Estimators"
-   ]
+   ],
+   "hue": "#a3264f",
+   "does": "Should you bid, and at what price?",
+   "screen": "terms"
   },
   {
    "id": "investment-case",
@@ -1084,7 +1099,10 @@
     "Investment managers",
     "Finance directors",
     "Lenders’ advisers"
-   ]
+   ],
+   "hue": "#0b7a4b",
+   "does": "Is it still worth building?",
+   "screen": "case"
   },
   {
    "id": "generative-scheduling",
@@ -1188,7 +1206,10 @@
     "Planners",
     "Schedulers",
     "Project controls leads"
-   ]
+   ],
+   "hue": "#5b45d6",
+   "does": "Builds the schedule from the project itself.",
+   "screen": "scope"
   },
   {
    "id": "driving-path",
@@ -1275,7 +1296,10 @@
     "Planners",
     "Project controls leads",
     "Project directors"
-   ]
+   ],
+   "hue": "#c23a6b",
+   "does": "What moved the finish, and how to win it back.",
+   "screen": "path"
   },
   {
    "id": "generative-twin",
@@ -1356,7 +1380,10 @@
     "Digital engineering leads",
     "Construction managers",
     "Asset managers"
-   ]
+   ],
+   "hue": "#1a73a8",
+   "does": "The whole project in 3D, on any day.",
+   "screen": "build"
   },
   {
    "id": "supply-line",
@@ -1437,7 +1464,10 @@
     "Procurement leads",
     "Expediters",
     "Package managers"
-   ]
+   ],
+   "hue": "#0a7d86",
+   "does": "Every long order, against the day you need it.",
+   "screen": "orders"
   },
   {
    "id": "risk-analysis",
@@ -1533,7 +1563,10 @@
     "Risk managers",
     "Planners",
     "Cost engineers"
-   ]
+   ],
+   "hue": "#b8431f",
+   "does": "Every risk, with a price and an owner.",
+   "screen": "risks"
   },
   {
    "id": "precedent",
@@ -1610,7 +1643,10 @@
     "Estimators",
     "Assurance leads",
     "Investment analysts"
-   ]
+   ],
+   "hue": "#1c5fa8",
+   "does": "What really happened to projects like yours.",
+   "screen": "stand"
   },
   {
    "id": "outturn",
@@ -1681,7 +1717,10 @@
     "Project sponsors",
     "Investment committees",
     "Assurance leads"
-   ]
+   ],
+   "hue": "#2257c9",
+   "does": "Where projects like yours really end.",
+   "screen": "others"
   },
   {
    "id": "cockpit",
@@ -1783,7 +1822,10 @@
     "Project directors",
     "Portfolio managers",
     "Executives"
-   ]
+   ],
+   "hue": "#26437c",
+   "does": "Every project on one screen.",
+   "screen": "all"
   },
   {
    "id": "project-answers",
@@ -1859,7 +1901,10 @@
     "Executives",
     "Board members",
     "Lenders"
-   ]
+   ],
+   "hue": "#2b59d9",
+   "does": "Ask in plain words. See the working.",
+   "screen": "ask"
   },
   {
    "id": "forensic",
@@ -1933,7 +1978,10 @@
     "Commercial directors",
     "Delay analysts",
     "Legal counsel"
-   ]
+   ],
+   "hue": "#8f2f2f",
+   "does": "What happened, why, and what it is worth.",
+   "screen": "case"
   },
   {
    "id": "change-ledger",
@@ -2016,7 +2064,10 @@
     "Commercial managers",
     "Contract administrators",
     "Quantity surveyors"
-   ]
+   ],
+   "hue": "#7b5a12",
+   "does": "Every change, checked before you agree.",
+   "screen": "owed"
   },
   {
    "id": "handover",
@@ -2096,7 +2147,10 @@
     "Completions managers",
     "Commissioning managers",
     "Operations readiness leads"
-   ]
+   ],
+   "hue": "#23754e",
+   "does": "Every system tested, with every record.",
+   "screen": "systems"
   },
   {
    "id": "hindsight",
@@ -2181,7 +2235,10 @@
     "Project directors",
     "Assurance leads",
     "Knowledge managers"
-   ]
+   ],
+   "hue": "#a0461c",
+   "does": "The next project knows what the last one learned.",
+   "screen": "lessons"
   },
   {
    "id": "capital-plan",
@@ -2257,7 +2314,10 @@
     "Capital planning leads",
     "Portfolio managers",
     "Chief financial officers"
-   ]
+   ],
+   "hue": "#93591b",
+   "does": "Which projects, and in what order.",
+   "screen": "projects"
   },
   {
    "id": "stage-gate",
@@ -2336,7 +2396,10 @@
     "Project sponsors",
     "Gatekeepers",
     "Assurance leads"
-   ]
+   ],
+   "hue": "#0f6d8a",
+   "does": "No gate opens on opinion.",
+   "screen": "gates"
   },
   {
    "id": "alignment-room",
@@ -2415,7 +2478,10 @@
     "Project directors",
     "Owner’s representatives",
     "Stakeholder managers"
-   ]
+   ],
+   "hue": "#8a3fb0",
+   "does": "Finds where people quietly disagree.",
+   "screen": "table"
   },
   {
    "id": "asset-potential",
@@ -2479,7 +2545,10 @@
     "Asset managers",
     "Plant managers",
     "Reliability engineers"
-   ]
+   ],
+   "hue": "#0d7f5f",
+   "does": "What your plant could earn, and does not.",
+   "screen": "gap"
   }
  ],
  "evidence": {

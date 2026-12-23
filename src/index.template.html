@@ -17,7 +17,7 @@
 <header class="nav">
 <a class="brand" href="#" aria-label="SPURLABS home"><svg class="wm" viewBox="0 0 150 22" role="img" aria-hidden="true"><text x="0" y="17.5"><tspan class="w1">SPUR</tspan><tspan class="w2">LABS</tspan></text></svg></a>
 <nav class="menu" id="main-menu" aria-label="Main">
-<a href="#" data-go="platform">Platform</a><div class="tm"><button type="button" aria-expanded="false">Lifecycle</button><div class="tm-panel one" id="m-life" hidden></div></div><div class="tm"><button type="button" aria-expanded="false">Industries</button><div class="tm-panel two" id="m-ind" hidden></div></div><div class="tm"><button type="button" aria-expanded="false">Customers</button><div class="tm-panel one" id="m-cust" hidden></div></div>
+<a href="#" data-go="films">Films</a><a href="#" data-go="platform">Platform</a><div class="tm"><button type="button" aria-expanded="false">Lifecycle</button><div class="tm-panel one" id="m-life" hidden></div></div><div class="tm"><button type="button" aria-expanded="false">Industries</button><div class="tm-panel two" id="m-ind" hidden></div></div><div class="tm"><button type="button" aria-expanded="false">Customers</button><div class="tm-panel one" id="m-cust" hidden></div></div>
 <div class="tm"><button type="button" id="tools-btn" aria-expanded="false" aria-controls="tools-menu">Tools</button><div class="tm-panel" id="tools-menu" hidden></div></div>
 <a href="#spurs">Spurs</a>
 <button type="button" class="theme-t" id="theme-t" aria-label="Switch to light mode" aria-pressed="false"><svg class="moon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1Z"/></svg><svg class="sun" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg></button>
@@ -27,14 +27,23 @@
 </header>
 <main id="home">
 <section class="sec hero" data-scene="hero">
-<div class="vis hero-vis" data-vis></div>
-<p class="now" id="hero-now"></p>
 <div class="hero-txt">
 <p class="eyebrow">Enterprise AI for capital projects</p>
 <h1 class="h1">AI for <span class="dd" id="dd-stage"></span> of <span class="dd" id="dd-ind"></span></h1>
 <p class="hint">Choose a stage and an industry to see the tools at work.</p>
 <div id="hd" class="hd" aria-live="polite"></div>
 </div>
+<div class="hero-r"><div class="vis hero-vis" data-vis></div>
+<p class="now" id="hero-now"></p></div>
+</section>
+<section class="sec" id="see" data-scene="none">
+<h2 class="h2"><span class="mute">One power plant.</span> From the first idea to the last day.</h2>
+<div id="main-film"></div>
+</section>
+<section class="sec" id="films" data-scene="none">
+<div class="row-h"><h2 class="h2"><span class="mute">Twenty-three tools.</span> Watch each one do its job.</h2><div class="arrows"><button type="button" data-roll="-1" aria-label="Earlier films">←</button><button type="button" data-roll="1" aria-label="More films">→</button></div></div>
+<div class="steps" id="steps" aria-label="Jump to a step"></div>
+<div class="roll" id="roll" tabindex="0" aria-label="Films of every tool"></div>
 </section>
 <section class="sec" id="platform" data-scene="platform">
 <div class="split">
@@ -109,6 +118,7 @@
 <main id="stage" hidden></main>
 <main id="insights" hidden></main>
 <main id="logo" hidden></main>
+<dialog id="player" aria-label="Film"></dialog>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>{{JS}}</script>
 </body>

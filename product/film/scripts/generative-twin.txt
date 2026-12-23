@@ -23,6 +23,7 @@ At the end, you see which system wakes up first, and which one is not ready.
 And nothing is lost. Click a turbine in ten years, and its tests and dates are still there.
 > @0.02 go #/generative-twin/life
 > @0.35 click css:svg [aria-label="Air-cooled condenser"]
-> @0.7 point First service
+> @0.6 click css:svg [aria-label="Gas turbine 1"]
+> @0.85 point First service
 Everyone sees the same project, from the first plan to the last day. That is the Generative Digital Twin.
 ~ Digital Twin = digital twin
