@@ -1,0 +1,22 @@
+Permit Path | Every approval, and the day it will arrive. | No project waits for a permit nobody saw coming. | #/permit-path/path
+One missing permit can stop a two billion dollar project. Permit Path shows which one, while there is still time.
+= Every approval, on one path
+Here is every approval that Mesa Ridge needs. The circle is when it will likely arrive. The black mark is when the work needs it.
+> @0.45 point css:svg [aria-label="Grid connection"]
+> @0.85 click css:svg [aria-label="Air permit"]
+The air permit comes one month too late, and then the foundations cannot start. Begin four months sooner, and it fits.
+> @0.6 click Start air permit
+= What is missing
+It reads the rules, and checks your file against them. The night noise survey is missing, and it takes six weeks.
+> @0.02 go #/permit-path/needs
+> @0.2 point css:mark
+> @0.55 point Noise survey, night
+= Grid connection
+The grid is a queue. When projects ahead of you leave, your cost and your date change.
+> @0.02 go #/permit-path/grid
+> @0.5 slide Projects that stay ahead = 0.1
+= Keep the promises
+Every permit comes with conditions. Each one gets a person and a date. This one has nobody yet.
+> @0.02 go #/permit-path/conditions
+> @0.65 point No owner yet
+You know what will arrive, when, and what to start today. That is Permit Path.

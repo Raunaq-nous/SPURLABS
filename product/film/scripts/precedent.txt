@@ -1,0 +1,24 @@
+Precedent | What really happened to projects like yours. | Know in two days if your number is believable. | #/precedent/stand
+Is your number believable? Precedent compares it with projects that are already finished, and it takes two days, not two months.
+= Where you stand
+Each dot is a finished plant like Mesa Ridge. On cost, you sit right in the middle. So far, so good.
+> @0.7 point Mesa Ridge $1,967
+But look at time. You promise forty two months. Only two of sixteen plants were built that fast.
+> @0.12 click Months to build
+= Is the money in the right place?
+Now each part of the budget. Grey is normal. Your contingency is half of what the others held.
+> @0.02 go #/precedent/split
+> @0.65 point Contingency
+= What did you forget?
+Then it finds what is missing. Eleven of sixteen plants paid for a gas line. Yours has none.
+> @0.02 go #/precedent/gaps
+> @0.4 point Gas lateral
+Add the missing pieces, and your estimate grows to its honest size.
+> @0.05 click Add #1
+> @0.3 click Add #1
+> @0.55 click Add #1
+= What the best ones did
+And it shows what worked. Plants that froze the design early ended five percent over. The others, eighteen.
+> @0.02 go #/precedent/best
+> @0.4 point Froze the design
+You find the weak number before your money follows it. That is Precedent.

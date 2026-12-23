@@ -1,0 +1,29 @@
+Generative Scheduling | The schedule, built from the project itself. | A plan you can stand behind from day one. | #/generative-scheduling/scope
+Most schedules are copied from the last project, and then corrected for years. Generative Scheduling builds yours from the plant itself.
+= It reads the model
+Pick any part of Mesa Ridge. It knows how much there is, who builds it, how long it takes, and what must come first.
+> @0.15 click Boilers
+> @0.6 click Condenser
+= Every possible plan
+Then it makes hundreds of plans that can really be built. Left is faster. Down is cheaper. You choose the balance.
+> @0.02 go #/generative-scheduling/options
+> @0.5 slide Faster or cheaper = 0.05
+> @0.8 slide Faster or cheaper = 0.6
+= Your plan
+Here is your choice, with dates. The purple work decides the finish, so you know what to protect.
+> @0.02 go #/generative-scheduling/plan
+> @0.6 point Piping
+= Enough people?
+But are there enough people? You need six hundred and ten pipefitters. The region has five hundred and twenty.
+> @0.02 go #/generative-scheduling/people
+> @0.6 point The region has
+Spread the work, and it fits.
+> @0.1 click Spread the work
+= Check and send
+It also checks your planner's own work. Write a task, and it sees that the pressure test is missing.
+> @0.02 go #/generative-scheduling/check
+> @0.25 type New activity = Weld pipe rack, zone 3
+> @0.85 point Something is missing
+Then it goes back to Primavera, with every code still in place.
+> @0.2 click Send to Primavera
+You start with a plan that people can really build. That is Generative Scheduling.

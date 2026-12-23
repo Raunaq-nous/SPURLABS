@@ -1,0 +1,24 @@
+Asset Potential | What your plant could earn, and does not. | Get what you already paid for. | #/asset-potential/gap
+Your plant runs, so everyone is happy. But is it earning what it should? Asset Potential shows the money you are missing.
+= The gap
+The grey line is what this plant was designed to make. The green line is what it makes. The space between is twenty two million dollars a year.
+> @0.25 point As designed
+> @0.55 point As it runs
+> @0.85 point $21.8M
+Clean the fans, and the hot summer months come back. Each fix closes a part of the gap.
+> @0.12 click Clean and re-tip
+> @0.6 click New warm-up settings
+= Where it is lost
+Here is where the money is lost. The fans, the boilers, one of the turbines. And how you compare with nine similar plants.
+> @0.02 go #/asset-potential/where
+> @0.35 click css:svg [aria-label="Heat-recovery unit 1"]
+> @0.8 point Best one
+= Fix this first
+You cannot fix everything. So the best use of the next dollar comes first. This one pays back in a month.
+> @0.02 go #/asset-potential/spend
+> @0.65 point New warm-up settings
+= Run it longer?
+And how long should the plant run? Add years, and you see when repairs cost more than they give.
+> @0.02 go #/asset-potential/longer
+> @0.45 slide Extra years = 0.9
+You earn more from what you already own. That is Asset Potential.

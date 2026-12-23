@@ -1,0 +1,27 @@
+Cockpit | Every project on one screen. | See trouble weeks earlier. | #/cockpit/all
+The monthly report says green. Then one day, it says red. Cockpit shows you the trouble in between.
+= Every project
+Three projects, measured with the same ruler. The black line is the plan. Mesa Ridge has three warnings.
+> @0.45 point Mesa Ridge
+> @0.85 point Warnings
+= One project
+Open it. Cost, finish and crew output are drifting. Safety is fine. Press one, and see why.
+> @0.02 go #/cockpit/one
+> @0.4 click Crew output
+> @0.8 click Finish
+= See the site
+You do not wait for a report. Drones photograph the site, and Cockpit compares it with the plan. Red is behind.
+> @0.02 go #/cockpit/site
+> @0.5 click What the drone saw
+= Early signs
+The contractor asks to be paid for thirty three percent. The cameras measured thirty one. So you hold twenty one million back.
+> @0.02 go #/cockpit/early
+> @0.25 scroll end
+> @0.55 point We measured
+> @0.85 point Hold back
+= Act on it
+And you see what is worth doing. One day of delay costs six hundred and seventy thousand dollars. This fix costs less than that. This one costs more.
+> @0.02 go #/cockpit/act
+> @0.55 click Try #1
+> @0.88 point A dedicated crane
+You see it early, and you act while it is still cheap. That is Cockpit.

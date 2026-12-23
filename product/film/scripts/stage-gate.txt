@@ -1,0 +1,26 @@
+Stage Gate Assistant | No gate opens on opinion. | Pass on proof. | #/stage-gate/gates
+Projects often move forward because everyone is tired of waiting. Stage Gate Assistant opens the next door only when the proof is there.
+= Where are you?
+There are six gates, and each one asks a simple question. Mesa Ridge is at the fourth. Do we commit?
+> @0.65 point css:svg [aria-label="Do we commit?"]
+= What is missing?
+It checks every document against your own rules. Four are ready. The grid agreement has an unsigned page.
+> @0.02 go #/stage-gate/proof
+> @0.6 click Grid agreement
+Pass with this gap, and it could cost nineteen million later. So it gets an owner and a date.
+> @0.2 point If we pass
+> @0.65 click Give it an owner
+The second gap is a missing person. That gets an owner too.
+> @0.1 click Owner’s team
+> @0.55 click Give it an owner
+= Are you ready?
+Now readiness is above the line. And you see another problem. Big decisions take thirty one days here.
+> @0.02 go #/stage-gate/ready
+> @0.25 point 86
+> @0.75 point Above $10M
+= The board pack
+The pack for the board is already written, and outside experts have asked their questions. Now you can send it.
+> @0.02 go #/stage-gate/pack
+> @0.5 point Three outside experts
+> @0.8 click Send to the board
+Strong projects move faster, and weak ones stop in time. That is Stage Gate Assistant.

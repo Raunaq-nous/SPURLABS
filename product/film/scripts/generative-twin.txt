@@ -1,0 +1,28 @@
+Generative Digital Twin | The whole project in 3D, on any day. | One picture that everyone can trust. | #/generative-twin/build
+A schedule is thousands of lines that few people can read. The Digital Twin turns it into a picture that anyone can.
+= Watch it being built
+This is Mesa Ridge, made from its own schedule. Press play. Tanks first. Then the switchyard, the turbines, the big fans.
+> @0.35 click Play the build
+= Find the best order
+Should you build the fans first, or the turbines? Fans first blocks the crane road for nine weeks.
+> @0.02 go #/generative-twin/order
+> @0.65 point The crane blocks
+Turbines first, and you save forty nine days.
+> @0.1 click Turbines first
+= Compare with the real site
+Then drones photograph the site, and the twin compares. Red parts are behind. This boiler should be thirty percent built. It is eighteen.
+> @0.02 go #/generative-twin/site
+> @0.22 click What the drone saw
+> @0.6 point Is built
+= Start it up
+At the end, you see which system wakes up first, and which one is not ready.
+> @0.02 go #/generative-twin/start
+> @0.4 click Controls
+> @0.7 click Gas turbine 1
+= Give it to the operator
+And nothing is lost. Click a turbine in ten years, and its tests and dates are still there.
+> @0.02 go #/generative-twin/life
+> @0.35 click css:svg [aria-label="Air-cooled condenser"]
+> @0.7 point First service
+Everyone sees the same project, from the first plan to the last day. That is the Generative Digital Twin.
+~ Digital Twin = digital twin

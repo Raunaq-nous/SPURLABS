@@ -1,0 +1,24 @@
+Hindsight | The next project knows what the last one learned. | Pay for each lesson only once. | #/hindsight/lessons
+Every project writes down its lessons. Then the next team makes the same mistakes. Hindsight ends that.
+= Lessons that fit
+It reads old reports, audits and claims, and keeps the lessons that fit Mesa Ridge.
+> @0.5 point Four lessons
+Each one shows the page it came from. So you can check it.
+> @0.1 click Never assume
+> @0.5 zoom css:.wash = 1.3
+> @0.97 wide
+= Does it really work?
+Good advice is not always true, so it tests it. Plants that froze their design ended five percent over. The others, eighteen.
+> @0.02 go #/hindsight/worked
+> @0.3 click Freeze
+> @0.8 point 18.1% over
+= At the right moment
+And you hear it when you need it. Nobody reads a hundred lessons. At this gate, you need only two.
+> @0.02 go #/hindsight/when
+> @0.45 click css:svg [aria-label="Build"]
+> @0.75 click css:svg [aria-label="Commit"]
+= Make it stick
+A lesson closes only when something changes. Change the template, and the next project cannot forget it.
+> @0.02 go #/hindsight/close
+> @0.45 click Change the template
+Your next project starts with everything the last one paid for. That is Hindsight.

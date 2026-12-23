@@ -1,0 +1,28 @@
+Outturn Forecast | Where projects like yours really end. | Commit to a number that holds. | #/outturn/others
+Every team believes its own estimate. Outturn Forecast looks at sixty finished plants, and shows how it usually ends.
+= How the others ended
+All sixty started here, at their own first estimate. Now watch where they finished. Most of them cost more.
+> @0.6 click Show how they ended
+= Where yours will end
+So this is your forecast. The estimate says two point three six billion. The even chance is two point six four.
+> @0.02 go #/outturn/forecast
+> @0.75 point $2,641M
+Want to be more sure? Move the slider. Cost and finish date move together.
+> @0.3 slide Confidence = 0.83
+= Are you different?
+Every team says, but we are different. So prove it. A fixed price contract counts. Our team is better does not.
+> @0.02 go #/outturn/different
+> @0.6 point Fixed-price contract
+> @0.88 point Refused
+= Who holds the money
+It also decides who holds the reserve. Some for the project director, more for the owner, the rest for the lenders.
+> @0.02 go #/outturn/reserve
+> @0.4 click css:svg [aria-label="Project director"]
+> @0.62 click css:svg [aria-label="Owner"]
+> @0.85 click css:svg [aria-label="Lenders"]
+= Why believe it?
+And it checks itself. When it said eighty percent sure, it was right eighty percent of the time.
+> @0.02 go #/outturn/proof
+> @0.6 point When we say 80%
+You promise a number that you can keep. That is Outturn Forecast.
+~ Outturn = Out-turn
