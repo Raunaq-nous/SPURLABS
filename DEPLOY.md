@@ -1,6 +1,6 @@
 # Deploying spurlabs
 
-The site is one static file, `index.html`, built from `src/` and `data/` by `python3 build.py`. It loads three.js from cdnjs and its fonts from Google Fonts, so it needs no server or build step to host.
+The site is one static file, `index.html`, built from `src/` and `data/` by `python3 build.py`. three.js and the Geist font are in `lib/`, so it needs no server, build step or other site to run.
 
 ## GitHub Pages (recommended)
 1. Push this folder to a public GitHub repository, for example `Raunaq-nous/spurlabs`.
