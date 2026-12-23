@@ -7,9 +7,9 @@ This clause says you pay three hundred and fifty thousand dollars for each late 
 > @0.75 point Likely cost to us
 Bid Desk tells you what to ask for instead. A limit. A shared risk for the ground. A fair price for steel.
 > @0.12 click Add to our terms
-> @0.35 click The Contractor accepts all
+> @0.35 click css:.doc p:nth-child(2)
 > @0.5 click Add to our terms
-> @0.72 click Prices are fixed
+> @0.72 click css:.doc p:nth-child(4)
 > @0.86 click Add to our terms
 = Test the dates
 It builds your own schedule from the tender. Two of their dates do not hold, so the questions are already written.
@@ -23,5 +23,6 @@ Now it runs the job fourteen hundred times. Grey is a thin profit. Red is a loss
 = Decide
 And you get one page. Bid, or not yet, with the reasons, and how your last bids ended.
 > @0.02 go #/bid-desk/decision
-> @0.7 point Our last bids
+> @0.55 scroll end
+> @0.75 point Our last bids
 You bid on work you can win, build and earn from. That is Bid Desk.
