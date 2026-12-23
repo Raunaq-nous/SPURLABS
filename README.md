@@ -1,6 +1,6 @@
 # SPURLABS website
 
-The SPURLABS website: an enterprise AI platform for capital projects. Builds are rendered as solid 3D models converted into characters, inside a frame beside the text.
+The SPURLABS website: an enterprise AI platform for capital projects. Every project is shown as a white scale model, with the part that matters in blue.
 
 ## Run and build
 - Open `index.html`, or `python3 -m http.server 8000`.
@@ -9,9 +9,10 @@ The SPURLABS website: an enterprise AI platform for capital projects. Builds are
 
 ## Structure
 - `data/registry.json`: the tools (value proposition, description, features, lifecycle roles, customers, connections), stages, value layers, customers and industries. Single source for the site.
-- `src/ascii.js`: the industry models as solid three.js geometry, by component.
-- `src/engine.js`: the renderer (scene at cell resolution, then characters by luminance with edge tracing), lifecycle stage compositions, platform and process views.
+- `pictures/`: one picture for every stage, industry, customer, layer and tool.
+- `src/ascii.js`, `src/engine.js`: the earlier character drawings, kept but no longer built.
 - `src/site.js`: hero dropdowns, sections, tool pages (`#tool/<id>`), logo study (`#logo`), routing.
-- `src/styles.css`, `src/index.template.html`: Geist and Geist Mono only.
+- `src/styles.css`, `src/index.template.html`: Geist only.
+- `product/`: the working demo of every tool, and in `product/film/` the scripts that film them.
 
-three.js r128 loads from cdnjs. Fonts: Geist and Geist Mono (SIL Open Font License).
+Nothing loads from another server. Font: Geist (SIL Open Font License).

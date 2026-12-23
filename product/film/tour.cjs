@@ -24,15 +24,16 @@ const clock = () => {
   };
 };
 
+const GROUND = process.env.GROUND || '#bedcf6';
 const stage = `<!doctype html><meta charset=utf8><style>
 @font-face{font-family:F;src:url(/__font.woff2);font-weight:100 900}
-*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;width:1600px;height:900px;overflow:clip;background:#0a0a0b;font-family:F,sans-serif;color:#ece6da;letter-spacing:-.03em}
-#win{position:absolute;left:64px;top:26px;width:1472px;height:828px;overflow:clip;border-radius:20px;background:#fff;box-shadow:0 0 0 1px #ffffff14}
+*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;width:1600px;height:900px;overflow:clip;background:${GROUND};font-family:F,sans-serif;color:#10151f;letter-spacing:-.03em}
+#win{position:absolute;left:64px;top:26px;width:1472px;height:828px;overflow:clip;border-radius:20px;background:#fff;box-shadow:0 24px 60px -20px #10151f55}
 #z{width:1360px;height:765px;transform-origin:0 0}iframe{width:1360px;height:765px;border:0;display:block}
-#bar{position:absolute;left:64px;right:64px;bottom:0;height:46px;display:flex;align-items:center;gap:12px;font-size:22px}#bar b{font-weight:500}#bar i{font-style:normal;color:#ece6da80}
-#dots{margin-left:auto;display:flex;gap:5px}#dots u{width:26px;height:4px;border-radius:4px;background:#ece6da26;overflow:hidden}#dots s{display:block;height:4px;width:0;background:#ece6da}
-.card{position:absolute;inset:0;background:#0a0a0b;display:grid;grid-template-columns:.95fr 1.05fr;align-items:center;gap:50px;padding:0 80px}.card img{width:100%;max-height:700px;object-fit:contain}.card em{font-style:normal;font-size:27px;font-weight:600;letter-spacing:-.02em;display:block;margin-bottom:46px}.card em span{font-weight:400;opacity:.6}
-.card h1{font-size:92px;line-height:.98;font-weight:500;margin:0 0 28px;letter-spacing:-.06em}.card p{font-size:34px;line-height:1.25;margin:0;color:#b3ada3;max-width:15.5em}
+#bar{position:absolute;left:64px;right:64px;bottom:0;height:46px;display:flex;align-items:center;gap:12px;font-size:22px}#bar b{font-weight:500}#bar i{font-style:normal;color:#10151fb3}
+#dots{margin-left:auto;display:flex;gap:5px}#dots u{width:26px;height:4px;border-radius:4px;background:#10151f2e;overflow:hidden}#dots s{display:block;height:4px;width:0;background:#10151f}
+.card{position:absolute;inset:0;background:${GROUND}}.card img{position:absolute;right:-50px;top:66px;height:767px;width:1150px;object-fit:cover}.card.wide img{right:0;top:0;width:1600px;height:1067px}.card.low img{right:0;top:130px;width:1500px;height:1000px}.card.all img{right:0;top:0;width:1600px;height:900px}.card div{position:absolute;left:80px;top:80px;bottom:80px;width:520px;display:flex;flex-direction:column;justify-content:center;z-index:1}.card em{font-style:normal;font-size:27px;font-weight:650;letter-spacing:-.02em;position:absolute;top:0}.card em span{font-weight:300}
+.card h1{font-size:84px;line-height:.98;font-weight:500;margin:0 0 26px;letter-spacing:-.055em}.card p{font-size:33px;line-height:1.25;margin:0;color:#10151f;max-width:14em}.card.wide div,.card.low div,.card.all div{justify-content:flex-start;padding-top:90px;width:1200px}
 #cur{position:absolute;left:0;top:0;width:34px;height:34px;pointer-events:none;filter:drop-shadow(0 3px 5px #0005)}#rip{position:absolute;width:64px;height:64px;margin:-32px;border-radius:50%;border:3px solid #0c0f1d;opacity:0;pointer-events:none}
 </style><div id=win><div id=z><iframe id=f></iframe></div></div><div id=bar><i></i><b></b><i style="font-size:18px;margin-left:14px">Illustrative case</i><span id=dots></span></div><div id=rip></div><svg id=cur viewBox="0 0 24 24"><path d="M5 2.5l14 9.8-6.4 1.1 3.5 6.6-2.7 1.4-3.5-6.7L5 19.3z" fill="#0c0f1d" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
 <div class=card id=open></div><div class=card id=end></div>`;
@@ -68,9 +69,9 @@ const inPage = () => {
   const b = await chromium.launch(), ctx = await b.newContext({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: still ? .6 : 1.2, reducedMotion: 'no-preference' }), p = await ctx.newPage(), bad = [];
   p.on('pageerror', (e) => bad.push('page: ' + e.message)); await ctx.addInitScript(`if (self !== top) (${clock})();`);
   await p.route('**/__stage', (r) => r.fulfill({ contentType: 'text/html', body: stage })); await p.route('**/__font.woff2', (r) => r.fulfill({ contentType: 'font/woff2', body: fs.readFileSync(process.env.FONT) }));
-  await p.route('**/__art.webp', (r) => r.fulfill({ contentType: 'image/png', body: fs.readFileSync(process.env.ART) }));
+  await p.route('**/__art.webp', (r) => r.fulfill({ contentType: 'image/webp', body: fs.readFileSync(process.env.ART) }));
   await p.goto(BASE + '/__stage'); await p.evaluate(inPage); const main = voice.scenes.length - 2;
-  await p.evaluate(({ plan, main, src }) => { const c = (id, h, t) => { document.getElementById(id).innerHTML = '<div><em>SPUR<span>LABS</span></em><h1></h1><p></p></div><img src="/__art.webp">'; document.querySelector(`#${id} h1`).textContent = h; document.querySelector(`#${id} p`).textContent = t; }; c('open', plan.name, plan.open); c('end', plan.name, plan.end); document.getElementById('dots').innerHTML = '<u><s></s></u>'.repeat(main); document.getElementById('f').src = src; }, { plan, main, src: `/product/index.html${plan.start}` });
+  await p.evaluate(({ plan, main, src, wideArt }) => { const c = (id, h, t) => { document.getElementById(id).innerHTML = '<div><em>SPUR<span>LABS</span></em><h1></h1><p></p></div><img src="/__art.webp">'; document.querySelector(`#${id} h1`).textContent = h; document.querySelector(`#${id} p`).textContent = t; }; c('open', plan.name, plan.open); c('end', plan.name, plan.end); if (wideArt) document.querySelectorAll('.card').forEach((e) => e.classList.add(wideArt)); document.getElementById('dots').innerHTML = '<u><s></s></u>'.repeat(main); document.getElementById('f').src = src; }, { plan, main, src: `/product/index.html${plan.start}`, wideArt: slug === 'spurlabs' ? 'all' : slug === 'supply-line' ? 'low' : ['cost-line', 'driving-path', 'precedent', 'permit-path'].includes(slug) ? 'wide' : '' });
   await p.waitForFunction(() => { const w = document.getElementById('f').contentWindow; if (w.document.readyState !== 'complete' || !w.__tick) return false; if (w.document.body.innerText.length > 20) return true; w.__tick(16); return false; }); await p.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map((i) => i.decode())]));
   const css = () => p.evaluate(() => { const d = document.getElementById('f').contentWindow.document; if (!d.getElementById('__s')) { const s = d.createElement('style'); s.id = '__s'; d.documentElement.classList.add('filmed'); s.textContent = 'html{scroll-behavior:auto!important}::-webkit-scrollbar{display:none}'; d.head.append(s); } }); await css();
 

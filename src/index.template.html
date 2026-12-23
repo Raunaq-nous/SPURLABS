@@ -5,71 +5,81 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SPURLABS | Enterprise AI for capital projects</title>
 <meta name="description" content="SPURLABS is the enterprise AI platform for capital projects: tools for every stage, from first concept to final day.">
+<meta name="theme-color" content="#BEDCF6">
 <link rel="preload" href="lib/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="pictures/hero.webp" as="image">
 <script>try{if(localStorage.getItem('spur-theme')==='dark')document.documentElement.removeAttribute('data-theme')}catch(e){}</script>
-<meta name="theme-color" content="#F4F2EE">
 <style>{{CSS}}</style>
 </head>
 <body>
-<canvas id="scene" aria-hidden="true"></canvas>
-<div id="cap" aria-hidden="true"></div>
 <header class="nav">
 <a class="brand" href="#" aria-label="SPURLABS home"><svg class="wm" viewBox="0 0 150 22" role="img" aria-hidden="true"><text x="0" y="17.5"><tspan class="w1">SPUR</tspan><tspan class="w2">LABS</tspan></text></svg></a>
 <nav class="menu" id="main-menu" aria-label="Main">
-<a href="#" data-go="films">Films</a><a href="#" data-go="platform">Platform</a><div class="tm"><button type="button" aria-expanded="false">Lifecycle</button><div class="tm-panel one" id="m-life" hidden></div></div><div class="tm"><button type="button" aria-expanded="false">Industries</button><div class="tm-panel two" id="m-ind" hidden></div></div><div class="tm"><button type="button" aria-expanded="false">Customers</button><div class="tm-panel one" id="m-cust" hidden></div></div>
 <div class="tm"><button type="button" id="tools-btn" aria-expanded="false" aria-controls="tools-menu">Tools</button><div class="tm-panel" id="tools-menu" hidden></div></div>
-<a href="#spurs">Spurs</a>
-<button type="button" class="theme-t" id="theme-t" aria-label="Switch to light mode" aria-pressed="false"><svg class="moon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1Z"/></svg><svg class="sun" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg></button>
+<div class="tm"><button type="button" aria-expanded="false">Lifecycle</button><div class="tm-panel one" id="m-life" hidden></div></div>
+<div class="tm"><button type="button" aria-expanded="false">Industries</button><div class="tm-panel pics" id="m-ind" hidden></div></div>
+<div class="tm"><button type="button" aria-expanded="false">Customers</button><div class="tm-panel one" id="m-cust" hidden></div></div>
+<a href="#" data-go="platform">Platform</a><a href="#" data-go="films">Films</a><a href="#spurs">Spurs</a>
+<button type="button" class="theme-t" aria-label="Switch to dark mode"><svg class="moon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1Z"/></svg><svg class="sun" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg></button>
 <a class="cta-nav" href="mailto:spurlabs@gmail.com?subject=SPURLABS%20briefing">Request a briefing</a>
 </nav>
-<div class="bar-m"><button type="button" class="theme-t theme-m" aria-label="Switch to light mode" aria-pressed="false"><svg class="moon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1Z"/></svg><svg class="sun" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg></button><button type="button" class="menu-t" aria-expanded="false" aria-controls="main-menu" aria-label="Open menu"><span></span><span></span></button></div>
+<div class="bar-m"><button type="button" class="theme-t" aria-label="Switch to dark mode"><svg class="moon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1Z"/></svg><svg class="sun" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg></button><button type="button" class="menu-t" aria-expanded="false" aria-controls="main-menu" aria-label="Open menu"><span></span><span></span></button></div>
 </header>
 <main id="home">
-<section class="sec hero" id="hero" data-scene="none">
+<section class="hero" id="hero">
+<div class="hero-in">
 <div class="hero-txt">
 <p class="eyebrow">Enterprise AI for capital projects</p>
-<h1 class="h1">AI for <span class="dd" id="dd-stage"></span> of <span class="dd" id="dd-ind"></span></h1>
-</div>
-<div class="hero-l">
-<p class="hint">Choose a stage and an industry to see the tools at work.</p>
+<h1>AI for <span class="dd" id="dd-stage"></span> of <span class="dd" id="dd-ind"></span></h1>
 <div id="hd" class="hd" aria-live="polite"></div>
 </div>
-<div class="hero-r">
+<div class="hero-one" id="hero-one"></div>
+</div>
+<img class="hero-bg" src="pictures/hero.webp" width="1536" height="864" alt="A white scale model of one power plant, from an empty site at the left to a working plant at the right. The turbine hall is blue.">
+</section>
+
+<section class="sec" id="work">
+<h2>See the tools at work.</h2>
+<p class="lead" id="work-lead">Choose a stage and an industry to see the tools at work.</p>
 <div class="tabs" id="tabs" role="group" aria-label="See the tool for each step"></div>
-<div class="win"><img id="still" alt=""><video id="show" muted playsinline preload="metadata" aria-hidden="true"></video><button type="button" class="win-b" id="show-b"></button></div>
+<div class="win" id="win"><img id="still" alt=""><video id="show" muted playsinline preload="metadata" aria-hidden="true"></video><button type="button" id="show-b"></button></div>
 <p class="now" id="hero-now"></p>
+</section>
+
+<section class="sec" id="lifecycle">
+<div class="row-h"><h2>The capital project lifecycle. Develop, decide, deliver, operate.</h2><label class="pick">Kind of build <select id="lc-ind"></select></label></div>
+<div class="lc">
+<div class="lc-sel" id="lc-sel" role="tablist" aria-label="Lifecycle stages"></div>
+<div class="lc-detail" id="lc-detail"></div>
 </div>
 </section>
-<section class="sec" id="see" data-scene="none">
-<h2 class="h2"><span class="mute">One power plant.</span> From the first idea to the last day.</h2>
+
+<section class="sec" id="films">
+<h2>Twenty-three tools. Watch each one do its job.</h2>
+<div class="steps" id="steps" aria-label="Show the tools for a step"></div>
+<div class="cards" id="roll"></div>
+</section>
+
+<section class="sec field" id="see" style="--g:var(--sky)">
+<h2>One power plant. From the first idea to the last day.</h2>
 <div id="main-film"></div>
 </section>
-<section class="sec" id="films" data-scene="none">
-<div class="row-h"><h2 class="h2"><span class="mute">Twenty-three tools.</span> Watch each one do its job.</h2><div class="arrows"><button type="button" data-roll="-1" aria-label="Earlier films">←</button><button type="button" data-roll="1" aria-label="More films">→</button></div></div>
-<div class="steps" id="steps" aria-label="Jump to a step"></div>
-<div class="roll" id="roll" tabindex="0" aria-label="Films of every tool"></div>
-</section>
-<section class="sec" id="platform" data-scene="platform">
-<div class="split">
-<div class="txt">
-<h2 class="h2"><span class="mute">One enterprise AI platform.</span> Three layers of value.</h2>
-<p class="body">Select a layer to see it on the build.</p>
+
+<section class="sec" id="platform">
+<h2>One enterprise AI platform. Three layers of value.</h2>
 <ol class="layers" id="layers"></ol>
-<p class="body">One project record across every tool and every stakeholder. Every figure traceable to its source, and people approve every output.</p>
-</div>
-<div class="vis" data-vis></div>
-</div>
+<p class="lead">One project record across every tool and every stakeholder. Every figure traceable to its source, and people approve every output.</p>
 </section>
-<section class="sec" id="process" data-scene="process">
-<h2 class="h2 center"><span class="mute">From documents</span> to decisions.</h2>
-<div class="tri">
-<div class="io"><p class="io-h">In</p><p class="it">Market signals<span>Resource plans, interconnection queues, permits, filings</span></p><p class="it">Engineering<span>Briefs, layouts, IFC models, equipment lists</span></p><p class="it">Estimates and bids<span>Quantities, rates, vendor quotes</span></p><p class="it">Schedules<span>P6, Microsoft Project and Asta Powerproject, every update, crews, productivity</span></p><p class="it">Supply and change<span>Purchase orders, supplier reports, change requests</span></p><p class="it">Contracts and documents<span>EPC, interconnection, supply, studies, correspondence</span></p><p class="it">Site truth<span>Drone, 360° and fixed-camera imagery</span></p><p class="it">Approvals and completions<span>Permit applications, connection studies, inspection and test records</span></p><p class="it">Stakeholders<span>Pulse and readiness responses from every party</span></p><p class="it">Operating data<span>Availability, efficiency, output, maintenance</span></p><p class="it">Evidence<span>20,000+ completed projects, audits, lessons</span></p></div>
-<div class="vis" data-vis></div>
-<div class="io out"><p class="io-h">Out</p><p class="it">Projects worth pursuing<span>Ranked by fit and deliverability</span></p><p class="it">The concept to build<span>Generated, costed, compared on one basis</span></p><p class="it">A cost line and an investment case<span>Capital to end of life, returns at P50 and P80</span></p><p class="it">A generated, resource-loaded schedule<span>Linked to the 3D model, P50 and P80 dates</span></p><p class="it">A number that holds<span>Outturn and contingency from comparables</span></p><p class="it">Approvals on the schedule<span>Every permit and connection dated</span></p><p class="it">Gate-ready decisions<span>Complete gate packs, every gap owned</span></p><p class="it">Aligned stakeholders<span>Divergence flagged before it costs money</span></p><p class="it">Every update explained<span>What moved the finish, and why</span></p><p class="it">Early warning and recovery<span>Drift seen, recovery priced</span></p><p class="it">Systems handed over complete<span>Punch list cleared, asset record delivered</span></p><p class="it">Assets at full potential<span>The value gap, and where to spend</span></p></div>
-</div>
+
+<section class="sec field" id="process" style="--g:var(--stone)">
+<h2>From documents to decisions.</h2>
+<img class="wide" loading="lazy" src="pictures/process.webp" width="1536" height="864" alt="Loose papers and drawings travel into a blue gateway and come out as one finished power plant model.">
+<div class="io2"><div class="io"><p class="io-h">In</p><p class="it">Market signals<span>Resource plans, interconnection queues, permits, filings</span></p><p class="it">Engineering<span>Briefs, layouts, IFC models, equipment lists</span></p><p class="it">Estimates and bids<span>Quantities, rates, vendor quotes</span></p><p class="it">Schedules<span>P6, Microsoft Project and Asta Powerproject, every update, crews, productivity</span></p><p class="it">Supply and change<span>Purchase orders, supplier reports, change requests</span></p><p class="it">Contracts and documents<span>EPC, interconnection, supply, studies, correspondence</span></p><p class="it">Site truth<span>Drone, 360° and fixed-camera imagery</span></p><p class="it">Approvals and completions<span>Permit applications, connection studies, inspection and test records</span></p><p class="it">Stakeholders<span>Pulse and readiness responses from every party</span></p><p class="it">Operating data<span>Availability, efficiency, output, maintenance</span></p><p class="it">Evidence<span>20,000+ completed projects, audits, lessons</span></p></div>
+<div class="io out"><p class="io-h">Out</p><p class="it">Projects worth pursuing<span>Ranked by fit and deliverability</span></p><p class="it">The concept to build<span>Generated, costed, compared on one basis</span></p><p class="it">A cost line and an investment case<span>Capital to end of life, returns at P50 and P80</span></p><p class="it">A generated, resource-loaded schedule<span>Linked to the 3D model, P50 and P80 dates</span></p><p class="it">A number that holds<span>Outturn and contingency from comparables</span></p><p class="it">Approvals on the schedule<span>Every permit and connection dated</span></p><p class="it">Gate-ready decisions<span>Complete gate packs, every gap owned</span></p><p class="it">Aligned stakeholders<span>Divergence flagged before it costs money</span></p><p class="it">Every update explained<span>What moved the finish, and why</span></p><p class="it">Early warning and recovery<span>Drift seen, recovery priced</span></p><p class="it">Systems handed over complete<span>Punch list cleared, asset record delivered</span></p><p class="it">Assets at full potential<span>The value gap, and where to spend</span></p></div></div>
 </section>
-<section class="sec" id="principles" data-scene="none">
-<h2 class="h2"><span class="mute">Every answer</span> shows its working.</h2>
+
+<section class="sec" id="principles">
+<h2>Every answer shows its working.</h2>
 <ol class="prin">
 <li><b>Works on the systems you have</b><span>Reads Primavera P6, Microsoft Project, Asta Powerproject, cost and ERP exports, document stores and site imagery. Nothing is replaced; results go back where teams already work.</span></li>
 <li><b>Every figure opens to its source</b><span>Each number links to the calculation, the inputs and the page it came from. Switch the AI off and the same analysis runs by hand.</span></li>
@@ -79,30 +89,25 @@
 <li><b>Each portfolio learns from itself</b><span>Every completed project sharpens the next estimate, schedule and contract, and stays inside the organization that owns it.</span></li>
 </ol>
 </section>
-<section class="sec" id="lifecycle" data-scene="lifecycle">
-<h2 class="h2"><span class="mute">The capital project lifecycle.</span> Develop, decide, deliver, operate.</h2>
-<div class="lc-ind" id="lc-ind" aria-label="Industry"></div>
-<div class="vis wide" data-vis></div>
-<div class="lc-sel" id="lc-sel" role="tablist" aria-label="Lifecycle stages"></div>
-<div class="lc-detail" id="lc-detail"></div>
+
+<section class="sec" id="industries">
+<h2>One platform. Every kind of build.</h2>
+<div class="tiles" id="ind-tiles"></div>
 </section>
-<section class="sec" id="industries" data-scene="industries">
-<h2 class="h2 center"><span class="mute">One platform.</span> Every kind of build.</h2>
-<div class="ind-sel" id="ind-sel" role="tablist" aria-label="Kind of build"></div>
-<div class="vis wide" data-vis></div>
-<p class="ind-now" id="ind-now" aria-live="polite"></p>
-</section>
-<section class="sec" id="customers" data-scene="none">
-<h2 class="h2"><span class="mute">Built for everyone</span> who carries the risk of a capital project.</h2>
+
+<section class="sec" id="customers">
+<h2>Built for everyone who carries the risk of a capital project.</h2>
 <div class="cust" id="cust"></div>
 </section>
-<section class="sec" id="voices" data-scene="none">
-<h2 class="h2"><span class="mute">What project teams</span> tell us.</h2>
-<p class="body vlead">Paraphrased from conversations with owner and utility teams, anonymized.</p>
+
+<section class="sec" id="voices">
+<h2>What project teams tell us.</h2>
+<p class="lead">Paraphrased from conversations with owner and utility teams, anonymized.</p>
 <div class="marq" id="voices-list" tabindex="0" aria-label="What project teams tell us, scrolling"></div>
 </section>
-<section class="sec" id="start" data-scene="none">
-<h2 class="h2"><span class="mute">Start with</span> one live decision.</h2>
+
+<section class="sec field" id="start" style="--g:var(--sun)">
+<h2>Start with one live decision.</h2>
 <ol class="prin">
 <li><b>A briefing on the decision in front of you</b><span>A gate, a bid, a schedule update or an investment case: the decision that matters most this quarter.</span></li>
 <li><b>A pilot on one project</b><span>Run on the project’s existing schedule, estimate and documents, read-only, beside the team’s own work.</span></li>
@@ -110,11 +115,11 @@
 </ol>
 <div class="cta"><a class="btn" href="mailto:spurlabs@gmail.com?subject=SPURLABS%20pilot">Request a briefing</a></div>
 </section>
-<section class="sec final" data-scene="none">
-<h2 class="h2 center"><span class="mute">The future isn’t guessed.</span> It’s built.</h2>
-<div class="cta center"><a class="btn" href="mailto:spurlabs@gmail.com?subject=SPURLABS%20briefing">Request a briefing</a></div>
+<section class="final">
+<div class="final-t"><h2>The future isn’t guessed. It’s built.</h2>
+<a class="btn sun" href="mailto:spurlabs@gmail.com?subject=SPURLABS%20briefing">Request a briefing</a></div>
+<img loading="lazy" src="pictures/final.webp" width="1536" height="864" alt="A white landscape of finished projects: wind turbines, a dam, a bridge, a power plant, a tower and a port. The one still being built is yellow.">
 </section>
-<footer class="ft"><span>SPURLABS</span><span>Builds are modelled on real asset types. Figures shown are illustrative.</span><span>© 2026</span></footer>
 </main>
 <main id="tool" hidden></main>
 <main id="customer" hidden></main>
@@ -122,8 +127,8 @@
 <main id="stage" hidden></main>
 <main id="insights" hidden></main>
 <main id="logo" hidden></main>
+<footer class="ft"><div class="ft-map" id="ft-map"></div><div class="ft-b"><span>SPURLABS</span><span>Builds are modelled on real asset types. Figures shown are illustrative.</span><span>© 2026</span></div></footer>
 <dialog id="player" aria-label="Film"></dialog>
-<script src="lib/three.min.js"></script>
 <script>{{JS}}</script>
 </body>
 </html>
