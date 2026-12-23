@@ -12,6 +12,24 @@
     "capital-plan",
     "precedent",
     "bid-desk"
+   ],
+   "example": [
+    [
+     "Site A, fit 8.1",
+     "Ranked on gas, grid, water, permits"
+    ],
+    [
+     "Site B, fit 7.2",
+     ""
+    ],
+    [
+     "Site C, fit 6.8",
+     ""
+    ],
+    [
+     "Site D, fit 5.9",
+     ""
+    ]
    ]
   },
   {
@@ -26,6 +44,24 @@
     "investment-case",
     "permit-path",
     "precedent"
+   ],
+   "example": [
+    [
+     "Option A",
+     ""
+    ],
+    [
+     "Option B, recommended",
+     "Lowest lifetime cost"
+    ],
+    [
+     "Option C",
+     ""
+    ],
+    [
+     "Capex, opex, levelized cost",
+     "per option, from Costline"
+    ]
    ]
   },
   {
@@ -40,6 +76,16 @@
     "risk-analysis",
     "precedent",
     "outturn"
+   ],
+   "example": [
+    [
+     "41 comparable plants",
+     "cost per kW"
+    ],
+    [
+     "This project",
+     "P46"
+    ]
    ]
   },
   {
@@ -54,6 +100,16 @@
     "risk-analysis",
     "permit-path",
     "stage-gate"
+   ],
+   "example": [
+    [
+     "Schedule",
+     "1,840 activities"
+    ],
+    [
+     "Critical path",
+     "gas turbines"
+    ]
    ]
   },
   {
@@ -68,6 +124,16 @@
     "risk-analysis",
     "stage-gate",
     "capital-plan"
+   ],
+   "example": [
+    [
+     "P50",
+     "$2.36B"
+    ],
+    [
+     "P80",
+     "$2.52B"
+    ]
    ]
   },
   {
@@ -82,6 +148,20 @@
     "risk-analysis",
     "supply-line",
     "change-ledger"
+   ],
+   "example": [
+    [
+     "Contractor B",
+     "power island"
+    ],
+    [
+     "Contractor A",
+     "air-cooled condenser"
+    ],
+    [
+     "Contractor C",
+     "switchyard"
+    ]
    ]
   },
   {
@@ -96,6 +176,16 @@
     "supply-line",
     "change-ledger",
     "generative-twin"
+   ],
+   "example": [
+    [
+     "Crane C-1",
+     ""
+    ],
+    [
+     "Crane C-2",
+     ""
+    ]
    ]
   },
   {
@@ -145,17 +235,49 @@
   {
    "id": "frontline",
    "name": "Frontline productivity",
-   "line": "The work itself, done in hours: designs, estimates, schedules, documents and site measurement."
+   "line": "The work itself, done in hours: designs, estimates, schedules, documents and site measurement.",
+   "shows": [
+    "Concepts generated",
+    "Schedule generated",
+    "Estimate built",
+    "Documents read and cited",
+    "Progress measured from imagery"
+   ]
   },
   {
    "id": "integrated",
    "name": "Integrated intelligence",
-   "line": "Every decision connected across cost, schedule, risk, contract and delivery, and traceable to its source."
+   "line": "Every decision connected across cost, schedule, risk, contract and delivery, and traceable to its source.",
+   "shows": [
+    "Cost",
+    "Schedule",
+    "Risk",
+    "Contract",
+    "Stakeholders",
+    "Stage gates"
+   ]
   },
   {
    "id": "portfolio",
    "name": "Portfolio learning",
-   "line": "Evidence that compounds: every completed project sharpens the next forecast, design and contract."
+   "line": "Evidence that compounds: every completed project sharpens the next forecast, design and contract.",
+   "shows": [
+    "Data centers",
+    "Power",
+    "Nuclear",
+    "Offshore wind",
+    "Solar and storage",
+    "Transmission",
+    "LNG",
+    "Oil and gas",
+    "Semiconductors",
+    "Mining",
+    "Water",
+    "Hydropower",
+    "Transport",
+    "Real estate",
+    "20,000+ completed projects, with their documents and lessons"
+   ]
   }
  ],
  "customers": [
@@ -438,7 +560,37 @@
     "Cost per MW rising fast: shell-and-core averages $11.3M per MW globally in 2026, up 47% since 2020 (JLL)",
     "Region and cooling move the number: $10 to $15 per watt across major markets, with liquid cooling 7 to 10% above air-cooled (Turner & Townsend)"
    ],
-   "base_note": "All-in greenfield cost in the US and Canada runs $8.9M to $23.3M per MW excluding IT, up 21% per MW since late 2024 (Cushman & Wakefield, 2026)."
+   "base_note": "All-in greenfield cost in the US and Canada runs $8.9M to $23.3M per MW excluding IT, up 21% per MW since late 2024 (Cushman & Wakefield, 2026).",
+   "parts": [
+    [
+     "Data halls",
+     "Site Vision: hall 2 at 58%"
+    ],
+    [
+     "Rooftop cooling",
+     "Generative Concepts: direct-to-chip cooling"
+    ],
+    [
+     "On-site power",
+     "Opportunity Map: turbine slots 2027"
+    ],
+    [
+     "Battery storage",
+     "Costline: storage per kWh"
+    ],
+    [
+     "Substation",
+     "Risk Analysis: energization P80 April"
+    ],
+    [
+     "Transmission",
+     "Cockpit: interconnection drift"
+    ],
+    [
+     "Site",
+     "Precedent: 64 comparable campuses"
+    ]
+   ]
   },
   {
    "id": "ccgt",
@@ -449,7 +601,37 @@
     "Interconnection upgrades",
     "Craft labor"
    ],
-   "base": "Fossil thermal power plants overrun by 16% on average."
+   "base": "Fossil thermal power plants overrun by 16% on average.",
+   "parts": [
+    [
+     "Gas turbines",
+     "Generative Concepts: 2x1 H-class chosen"
+    ],
+    [
+     "Heat-recovery steam generators",
+     "Generative Digital Twin: HRSG 1 modules set"
+    ],
+    [
+     "Stacks",
+     "Outturn Forecast: stack within P50"
+    ],
+    [
+     "Steam turbine hall",
+     "Site Vision: turbine hall 62% verified"
+    ],
+    [
+     "Air-cooled condenser",
+     "Generative Scheduling: ACC fan deck critical"
+    ],
+    [
+     "Switchyard",
+     "Opportunity Map: transformer 30 months"
+    ],
+    [
+     "Site",
+     "Precedent: 41 comparable plants"
+    ]
+   ]
   },
   {
    "id": "nuclear",
@@ -460,7 +642,33 @@
     "Regulatory change during construction",
     "Supply-chain qualification"
    ],
-   "base": "Nuclear power projects overrun their budgets by 120% on average."
+   "base": "Nuclear power projects overrun their budgets by 120% on average.",
+   "parts": [
+    [
+     "Shield building",
+     ""
+    ],
+    [
+     "Passive cooling tank",
+     ""
+    ],
+    [
+     "Turbine hall",
+     ""
+    ],
+    [
+     "Auxiliary building",
+     ""
+    ],
+    [
+     "Cooling tower",
+     ""
+    ],
+    [
+     "Switchyard",
+     ""
+    ]
+   ]
   },
   {
    "id": "wind",
@@ -471,7 +679,29 @@
     "Vessel and turbine slots",
     "Export cable and grid connection"
    ],
-   "base": "Wind power projects overrun by 13% on average."
+   "base": "Wind power projects overrun by 13% on average.",
+   "parts": [
+    [
+     "Rotor",
+     ""
+    ],
+    [
+     "Nacelle",
+     ""
+    ],
+    [
+     "Tower",
+     ""
+    ],
+    [
+     "Foundation",
+     ""
+    ],
+    [
+     "Offshore substation",
+     ""
+    ]
+   ]
   },
   {
    "id": "solar",
@@ -482,7 +712,29 @@
     "Module and transformer supply",
     "Curtailment risk"
    ],
-   "base": "Solar power projects overrun by 1% on average, the best of any project type."
+   "base": "Solar power projects overrun by 1% on average, the best of any project type.",
+   "parts": [
+    [
+     "PV arrays",
+     ""
+    ],
+    [
+     "Inverter stations",
+     ""
+    ],
+    [
+     "Battery storage",
+     ""
+    ],
+    [
+     "Substation",
+     ""
+    ],
+    [
+     "Transmission",
+     ""
+    ]
+   ]
   },
   {
    "id": "hvdc",
@@ -493,7 +745,29 @@
     "Land and permitting across many parcels",
     "Outage windows"
    ],
-   "base": "Electricity transmission projects overrun by 8% on average."
+   "base": "Electricity transmission projects overrun by 8% on average.",
+   "parts": [
+    [
+     "Valve halls",
+     ""
+    ],
+    [
+     "Converter transformers",
+     ""
+    ],
+    [
+     "DC yard",
+     ""
+    ],
+    [
+     "AC switchyard",
+     ""
+    ],
+    [
+     "Overhead line",
+     ""
+    ]
+   ]
   },
   {
    "id": "lng",
@@ -503,6 +777,36 @@
     "Module fabrication and transport",
     "Cryogenic commissioning",
     "Marine works"
+   ],
+   "parts": [
+    [
+     "Storage tanks",
+     ""
+    ],
+    [
+     "Liquefaction trains",
+     ""
+    ],
+    [
+     "Pipe racks",
+     ""
+    ],
+    [
+     "Air coolers",
+     ""
+    ],
+    [
+     "Flare",
+     ""
+    ],
+    [
+     "Marine jetty",
+     ""
+    ],
+    [
+     "LNG carrier",
+     ""
+    ]
    ]
   },
   {
@@ -513,6 +817,36 @@
     "Topsides weight growth",
     "Hook-up and commissioning offshore",
     "Late design changes"
+   ],
+   "parts": [
+    [
+     "Living quarters",
+     ""
+    ],
+    [
+     "Processing",
+     ""
+    ],
+    [
+     "Drilling platform",
+     ""
+    ],
+    [
+     "Riser platform",
+     ""
+    ],
+    [
+     "Bridges",
+     ""
+    ],
+    [
+     "Flare boom",
+     ""
+    ],
+    [
+     "Jackets",
+     ""
+    ]
    ]
   },
   {
@@ -523,6 +857,32 @@
     "Tool install sequence",
     "Cleanroom certification",
     "Utility capacity"
+   ],
+   "parts": [
+    [
+     "Cleanroom fab",
+     ""
+    ],
+    [
+     "Rooftop air handling",
+     ""
+    ],
+    [
+     "Central utility building",
+     ""
+    ],
+    [
+     "Cooling towers",
+     ""
+    ],
+    [
+     "Bulk gas yard",
+     ""
+    ],
+    [
+     "Wastewater treatment",
+     ""
+    ]
    ]
   },
   {
@@ -533,6 +893,32 @@
     "Ore body and geotechnics",
     "Remote logistics",
     "Ramp-up to nameplate"
+   ],
+   "parts": [
+    [
+     "Open pit",
+     ""
+    ],
+    [
+     "Shaft headframe",
+     ""
+    ],
+    [
+     "Concentrator",
+     ""
+    ],
+    [
+     "Conveyors",
+     ""
+    ],
+    [
+     "Stockpile dome",
+     ""
+    ],
+    [
+     "Thickeners",
+     ""
+    ]
    ]
   },
   {
@@ -543,6 +929,24 @@
     "Marine intake and outfall works",
     "Permitting",
     "Membrane performance"
+   ],
+   "parts": [
+    [
+     "Pretreatment",
+     ""
+    ],
+    [
+     "Reverse osmosis",
+     ""
+    ],
+    [
+     "Product water tanks",
+     ""
+    ],
+    [
+     "Brine outfall",
+     ""
+    ]
    ]
   },
   {
@@ -554,7 +958,33 @@
     "River diversion and flood risk",
     "Long construction periods"
    ],
-   "base": "Hydroelectric dams overrun their budgets by 75% on average."
+   "base": "Hydroelectric dams overrun their budgets by 75% on average.",
+   "parts": [
+    [
+     "Dam",
+     ""
+    ],
+    [
+     "Spillway",
+     ""
+    ],
+    [
+     "Reservoir",
+     ""
+    ],
+    [
+     "Powerhouse",
+     ""
+    ],
+    [
+     "Penstocks",
+     ""
+    ],
+    [
+     "Switchyard",
+     ""
+    ]
+   ]
   },
   {
    "id": "bridge",
@@ -564,6 +994,24 @@
     "Ground and marine conditions",
     "Traffic management",
     "Programme interfaces"
+   ],
+   "parts": [
+    [
+     "Towers",
+     ""
+    ],
+    [
+     "Stay cables",
+     ""
+    ],
+    [
+     "Deck",
+     ""
+    ],
+    [
+     "Piers",
+     ""
+    ]
    ]
   },
   {
@@ -574,6 +1022,28 @@
     "Floor-cycle productivity",
     "Vertical logistics",
     "Facade supply"
+   ],
+   "parts": [
+    [
+     "Tower",
+     ""
+    ],
+    [
+     "Sky terrace",
+     ""
+    ],
+    [
+     "Spire",
+     ""
+    ],
+    [
+     "Tower crane",
+     ""
+    ],
+    [
+     "Podium",
+     ""
+    ]
    ]
   },
   {
@@ -584,6 +1054,28 @@
     "Equipment lead times",
     "Process validation",
     "Brownfield interfaces"
+   ],
+   "parts": [
+    [
+     "Production halls",
+     ""
+    ],
+    [
+     "Sawtooth roof",
+     ""
+    ],
+    [
+     "Production lines",
+     ""
+    ],
+    [
+     "Warehouse and docks",
+     ""
+    ],
+    [
+     "Utilities",
+     ""
+    ]
    ]
   },
   {
@@ -594,6 +1086,28 @@
     "Cleanroom qualification",
     "Validation of processes and utilities",
     "Regulatory inspection readiness"
+   ],
+   "parts": [
+    [
+     "Cleanroom suites",
+     ""
+    ],
+    [
+     "Process modules",
+     ""
+    ],
+    [
+     "Clean utilities",
+     ""
+    ],
+    [
+     "Air handling",
+     ""
+    ],
+    [
+     "Warehouse and QC labs",
+     ""
+    ]
    ]
   }
  ],
@@ -674,7 +1188,7 @@
     "Strategy",
     "Origination"
    ],
-   "hue": "#0f7b6c",
+   "hue": "#1546d6",
    "does": "See projects forming before anyone asks for bids.",
    "screen": "map"
   },
@@ -758,7 +1272,7 @@
     "Development managers",
     "Grid connection leads"
    ],
-   "hue": "#7a4fd0",
+   "hue": "#1546d6",
    "does": "Every approval, and the date it will arrive.",
    "screen": "path"
   },
@@ -842,7 +1356,7 @@
     "Engineering managers",
     "Development managers"
    ],
-   "hue": "#c2571a",
+   "hue": "#1546d6",
    "does": "Draws and prices every way to build it.",
    "screen": "layouts"
   },
@@ -948,7 +1462,7 @@
     "Estimators",
     "Quantity surveyors"
    ],
-   "hue": "#1f5eff",
+   "hue": "#1546d6",
    "does": "Every dollar on one line you can open.",
    "screen": "line"
   },
@@ -1022,7 +1536,7 @@
     "Commercial directors",
     "Estimators"
    ],
-   "hue": "#a3264f",
+   "hue": "#1546d6",
    "does": "Should you bid, and at what price?",
    "screen": "terms"
   },
@@ -1100,7 +1614,7 @@
     "Finance directors",
     "Lenders’ advisers"
    ],
-   "hue": "#0b7a4b",
+   "hue": "#1546d6",
    "does": "Is it still worth building?",
    "screen": "case"
   },
@@ -1207,7 +1721,7 @@
     "Schedulers",
     "Project controls leads"
    ],
-   "hue": "#5b45d6",
+   "hue": "#1546d6",
    "does": "Builds the schedule from the project itself.",
    "screen": "scope"
   },
@@ -1297,7 +1811,7 @@
     "Project controls leads",
     "Project directors"
    ],
-   "hue": "#c23a6b",
+   "hue": "#1546d6",
    "does": "What moved the finish, and how to win it back.",
    "screen": "path"
   },
@@ -1381,7 +1895,7 @@
     "Construction managers",
     "Asset managers"
    ],
-   "hue": "#1a73a8",
+   "hue": "#1546d6",
    "does": "The whole project in 3D, on any day.",
    "screen": "build"
   },
@@ -1465,7 +1979,7 @@
     "Expediters",
     "Package managers"
    ],
-   "hue": "#0a7d86",
+   "hue": "#1546d6",
    "does": "Every long order, against the day you need it.",
    "screen": "orders"
   },
@@ -1564,7 +2078,7 @@
     "Planners",
     "Cost engineers"
    ],
-   "hue": "#b8431f",
+   "hue": "#1546d6",
    "does": "Every risk, with a price and an owner.",
    "screen": "risks"
   },
@@ -1644,7 +2158,7 @@
     "Assurance leads",
     "Investment analysts"
    ],
-   "hue": "#1c5fa8",
+   "hue": "#1546d6",
    "does": "What really happened to projects like yours.",
    "screen": "stand"
   },
@@ -1718,7 +2232,7 @@
     "Investment committees",
     "Assurance leads"
    ],
-   "hue": "#2257c9",
+   "hue": "#1546d6",
    "does": "Where projects like yours really end.",
    "screen": "others"
   },
@@ -1823,7 +2337,7 @@
     "Portfolio managers",
     "Executives"
    ],
-   "hue": "#26437c",
+   "hue": "#1546d6",
    "does": "Every project on one screen.",
    "screen": "all"
   },
@@ -1902,7 +2416,7 @@
     "Board members",
     "Lenders"
    ],
-   "hue": "#2b59d9",
+   "hue": "#1546d6",
    "does": "Ask in plain words. See the working.",
    "screen": "ask"
   },
@@ -1979,7 +2493,7 @@
     "Delay analysts",
     "Legal counsel"
    ],
-   "hue": "#8f2f2f",
+   "hue": "#1546d6",
    "does": "What happened, why, and what it is worth.",
    "screen": "case"
   },
@@ -2065,7 +2579,7 @@
     "Contract administrators",
     "Quantity surveyors"
    ],
-   "hue": "#7b5a12",
+   "hue": "#1546d6",
    "does": "Every change, checked before you agree.",
    "screen": "owed"
   },
@@ -2148,7 +2662,7 @@
     "Commissioning managers",
     "Operations readiness leads"
    ],
-   "hue": "#23754e",
+   "hue": "#1546d6",
    "does": "Every system tested, with every record.",
    "screen": "systems"
   },
@@ -2236,7 +2750,7 @@
     "Assurance leads",
     "Knowledge managers"
    ],
-   "hue": "#a0461c",
+   "hue": "#1546d6",
    "does": "The next project knows what the last one learned.",
    "screen": "lessons"
   },
@@ -2315,7 +2829,7 @@
     "Portfolio managers",
     "Chief financial officers"
    ],
-   "hue": "#93591b",
+   "hue": "#1546d6",
    "does": "Which projects, and in what order.",
    "screen": "projects"
   },
@@ -2397,7 +2911,7 @@
     "Gatekeepers",
     "Assurance leads"
    ],
-   "hue": "#0f6d8a",
+   "hue": "#1546d6",
    "does": "No gate opens on opinion.",
    "screen": "gates"
   },
@@ -2479,7 +2993,7 @@
     "Owner’s representatives",
     "Stakeholder managers"
    ],
-   "hue": "#8a3fb0",
+   "hue": "#1546d6",
    "does": "Finds where people quietly disagree.",
    "screen": "table"
   },
@@ -2546,7 +3060,7 @@
     "Plant managers",
     "Reliability engineers"
    ],
-   "hue": "#0d7f5f",
+   "hue": "#1546d6",
    "does": "What your plant could earn, and does not.",
    "screen": "gap"
   }

@@ -1,8 +1,10 @@
 # Working in this repository
 - Rebuild with `python3 build.py` before committing; never edit `index.html` directly.
-- One type family: Geist, bundled in `lib/`. Nothing on the page loads from another server (three.js is in `lib/` too). No serif anywhere. Headings use two shades of the same colour (`.mute` for the first part).
-- Visuals render only inside `.vis` frames and never under text.
+- One type family: Geist, bundled in `lib/`. Nothing on the page loads from another server. No serif anywhere.
+- The brand idea: every project is a white scale model, and the blue part is what SPURLABS is working on. One blue. The ground colour says the phase: sky for Develop, sun for Deliver, leaf for Operate, stone for industries and customers. The colours are the variables at the top of `src/styles.css`; do not add others.
+- Pictures live in `pictures/` (small copies in `pictures/s/`), named `s-` stage, `i-` industry, `c-` customer, `l-` layer, `n-` article, and the plain tool id for a tool. Their grounds are exactly the page colours, so they need no frame. They were made in the Figma file "SPUR Labs: brand and website".
 - Tool content lives in `data/registry.json`. Each tool must keep a distinct value proposition; new capabilities become features of an existing tool unless they serve a different decision.
-- Add an industry: a model in `DEF` in `src/ascii.js` (components as regions), a camera entry in `CAM` in `src/engine.js`, and an entry in `industries` in the registry.
-- Light is the default. The opening section and every tool page sit on that tool's `hue`; sections with drawings stay on paper, because the drawings are painted behind the page in the paper colour.
-- The opening plays the working screen of the lead tool for each stage from its film. When a film changes, remake its still in `films/screen/`.
+- Add an industry: a picture `pictures/i-<id>.webp` and `pictures/s/i-<id>.webp`, an entry in `industries` in the registry (with `parts`, what gets built), and lines in `PHRASE` and `IND_TOOLS` in `src/site.js`.
+- Light is the default. Text on a coloured ground is dark in both themes.
+- Films, posters and the stills in `films/screen/` all come from `product/film/run.sh` and `publish.sh`; remake them when a demo changes.
+- `src/ascii.js` and `src/engine.js` drew the old character pictures. They are kept for reference and are not built into the page.
