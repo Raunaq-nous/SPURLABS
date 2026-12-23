@@ -1,8 +1,10 @@
 /* SPURLABS site: sections drive the character renderer inside each visual frame. */
 (function () {
   const S = window.Spur, D = S.DATA, $ = (s, el) => (el || document).querySelector(s), $$ = (s, el) => [...(el || document).querySelectorAll(s)];
-  const eng = new S.Engine($('#scene')); S.engine = eng;
-  /* light and dark: dark is the default; the choice is remembered on this device */
+  /* the drawings need WebGL; films, demos and every word work without them */
+  let eng; try { eng = new S.Engine($('#scene')); } catch (_) { document.documentElement.classList.add('no3d'); eng = { setTheme() {}, refreshGlyphs() {}, set() {}, project() { return null; }, regionAnchors: () => [], hover: -1, get t() { return performance.now() / 1000; } }; }
+  S.engine = eng;
+  /* light and dark: light is the default; the choice is remembered on this device */
   const themeBtns = $$('.theme-t'), root = document.documentElement;
   const applyTheme = (light) => { if (light) root.setAttribute('data-theme', 'light'); else root.removeAttribute('data-theme'); eng.setTheme(light);
     themeBtns.forEach((b) => { b.setAttribute('aria-pressed', String(light)); b.setAttribute('aria-label', light ? 'Switch to dark mode' : 'Switch to light mode'); });
@@ -39,7 +41,7 @@
   const frow = (ids) => '<div class="roll in">' + ids.map((id) => fcard(TOOL[id])).join('') + '</div>';
   const player = $('#player');
   const watch = (id) => { const t = TOOL[id]; if (!FL[id]) { location.hash = '#tool/' + id; return; }
-    player.innerHTML = '<div class="pl-h"><b>' + t.name + '</b><span>' + t.does + '</span><button type="button" class="pl-x" aria-label="Close">×</button></div>' + video(id, t.name) + '<div class="cta"><a class="btn" href="#tool/' + id + '">See the whole tool</a><a class="lnk" href="' + demo(t) + '" target="_blank" rel="noopener">Try it yourself</a></div>'; player.showModal(); const v = $('video', player); v.play().catch(() => {}); };
+    player.innerHTML = '<div class="pl-h"><b>' + t.name + '</b><span>' + t.does + '</span><button type="button" class="pl-x" aria-label="Close">×</button></div>' + video(id, t.name) + '<div class="cta"><a class="btn" href="#tool/' + id + '">See the whole tool</a><a class="lnk" href="' + demo(t) + '" target="_blank" rel="noopener">Try it yourself</a></div>'; player.showModal(); $('#show').pause(); const v = $('video', player); v.play().catch(() => {}); };
   const shut = () => { player.innerHTML = ''; if (player.open) player.close(); };
   player.addEventListener('click', (e) => { if (e.target === player || e.target.closest('.pl-x,a')) shut(); }); player.addEventListener('close', () => (player.innerHTML = '')); window.addEventListener('hashchange', shut);
   document.addEventListener('click', (e) => { const f = e.target.closest('[data-film]'); if (f) watch(f.dataset.film); const o = e.target.closest('[data-roll]'); if (o) { const w = $('#roll'); w.scrollBy({ left: +o.dataset.roll * w.clientWidth * 0.8, behavior: 'smooth' }); } });
@@ -59,9 +61,7 @@
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeTools(); $$('.dd ul').forEach((u) => (u.hidden = true)); } });
 
   /* hero: inline dropdowns for stage and industry */
-  const H = { stage: -1, ind: -1, cyc: 0, at: 0, auto: 0 };
-  function fit() { const h1 = $('.hero .h1'), box = $('.hero-txt'); if (!h1 || !box) return; if (true) { h1.style.fontSize = ''; return; } let fs = Math.min(62, innerWidth * 0.037); h1.style.fontSize = fs + 'px'; while (h1.scrollWidth > box.clientWidth && fs > 24) { fs -= 1; h1.style.fontSize = fs + 'px'; } }
-  window.addEventListener('resize', fit);
+  const H = { stage: -1, ind: -1 };
   function dd(el, opts, get, set) {
     const draw = () => { el.innerHTML = '<button type="button" aria-haspopup="listbox" aria-expanded="false">' + opts[get() + 1][1] + '</button><ul role="listbox" hidden>' + opts.map((o, i) => '<li><button type="button" role="option" data-i="' + (i - 1) + '" aria-selected="' + (i - 1 === get()) + '">' + o[0] + '</button></li>').join('') + '</ul>'; const b = el.firstChild, u = el.lastChild; b.onclick = (e) => { e.stopPropagation(); const o = u.hidden; $$('.dd ul').forEach((x) => (x.hidden = true)); u.hidden = !o; b.setAttribute('aria-expanded', String(o)); }; u.onclick = (e) => { const q = e.target.closest('[data-i]'); if (!q) return; set(+q.dataset.i); draw(); hero(); }; };
     draw();
@@ -76,8 +76,28 @@
       const use = list.length ? list : atStage(st).slice(0, 5).map((t) => [t.id, t.stages[st.id]]);
       h = '<p class="q">' + q + (st && ind ? ' <span style="color:var(--mute)">' + ind.line + '</span>' : '') + '</p><ul>' + use.map(([id, w]) => '<li>' + tl(id) + '<span>' + w + '</span></li>').join('') + '</ul>';
     }
-    $('#hd').innerHTML = h; H.at = (window.Spur.engine || { t: 0 }).t; fit();
+    $('#hd').innerHTML = h; tabs();
   }
+  /* the product on show: the working screen of the tool for each stage, taken from its film, on that tool's colour */
+  const LEADS = []; STG.forEach((st) => LEADS.push(atStage(st).find((t) => FL[t.id] && !LEADS.includes(t))));
+  const box = $('#hero'), show = $('#show'), calm = matchMedia('(prefers-reduced-motion: reduce)').matches; let on = [], at = 0, from = 12, inView = true;
+  function tabs() {
+    const st = H.stage >= 0 ? STG[H.stage] : null, ind = H.ind >= 0 ? IND[H.ind] : null;
+    on = !st && !ind ? STG.map((s, i) => [LEADS[i], s.name, 0, s]) : (st ? atStage(st) : IND_TOOLS[ind.id].map((id) => TOOL[id])).filter((t) => FL[t.id]).filter((t) => !st || !ind || IND_TOOLS[ind.id].includes(t.id) || atStage(st).length <= 4).slice(0, 7).map((t) => [t, t.name]);
+    $('#tabs').innerHTML = on.map((x, i) => '<button type="button" data-t="' + i + '">' + x[1] + '</button>').join(''); at = 0; put();
+  }
+  function put() {
+    const [t, , , st] = on[at]; box.style.setProperty('--h', t.hue);
+    $$('#tabs button').forEach((b, i) => { b.setAttribute('aria-pressed', String(i === at)); b.style.setProperty('--p', 0); });
+    const cur = $('#tabs [aria-pressed="true"]'), bar = $('#tabs'); if (cur && bar.scrollWidth > bar.clientWidth) bar.scrollTo({ left: cur.offsetLeft - bar.offsetLeft - 16, behavior: calm ? 'auto' : 'smooth' });
+    show.classList.remove('live'); $('#still').src = 'films/screen/' + t.id + '.webp'; $('#still').alt = t.name + ', the working screen'; root.style.setProperty('--top', t.hue); show.src = 'films/' + t.id + '.mp4#t=' + from; if (!calm && inView) show.play().catch(() => {});
+    $('#show-b').innerHTML = '<span class="play"><i></i>Watch ' + t.name + ', ' + clock(FL[t.id]) + '</span>'; $('#show-b').dataset.film = t.id;
+    $('#hero-now').innerHTML = '<b>' + t.name + '</b> ' + (st ? t.stages[st.id] || t.line : t.line) + ' <a href="#tool/' + t.id + '">Open the tool</a>';
+  }
+  $('#tabs').addEventListener('click', (e) => { const b = e.target.closest('[data-t]'); if (b) { at = +b.dataset.t; put(); } });
+  show.addEventListener('timeupdate', () => { if ($('#home').hidden) { show.pause(); return; } if (show.currentTime < from - .5) return; show.classList.add('live'); const p = (show.currentTime - from) / 9; const b = $('#tabs [aria-pressed="true"]'); if (b) b.style.setProperty('--p', Math.max(0, Math.min(1, p)).toFixed(3)); if (p >= 1 && !player.open) { at = (at + 1) % on.length; put(); } });
+  new IntersectionObserver((en) => { inView = en[0].isIntersecting; if (!inView) show.pause(); else if (!calm && !player.open) show.play().catch(() => {}); }, { threshold: .15 }).observe(show);
+  player.addEventListener('close', () => { if (inView && !calm) show.play().catch(() => {}); });
   hero();
 
   /* menus to every page */
@@ -155,7 +175,7 @@
       + sec('Who uses it', '<div class="chips">' + t.customers.map((c) => '<a href="#customer/' + c + '">' + CUST[c] + '</a>').join('') + '</div>' + (t.roles ? '<h2 class="tp-h sub">Who in the team</h2><p class="prob">' + t.roles.join(', ') + '</p>' : '')) + '</div>'
       + '<div class="works"><h2 class="h2"><span class="mute">Works with</span> the rest of the platform.</h2>' + frow(t.connects) + '</div></div>';
     const gf = $('#go-film'); if (gf) gf.onclick = () => { const v = $('#tool video'); v.scrollIntoView({ block: 'center', behavior: 'smooth' }); v.play().catch(() => {}); }; $('#go-try').onclick = () => $('#try').scrollIntoView({ behavior: 'smooth' });
-    window.scrollTo(0, 0);
+    root.style.setProperty('--top', t.hue); window.scrollTo(0, 0);
   }
   function indPage(id) { const x = IX[id]; if (!x) { location.hash = ''; return; } const ts = IND_TOOLS[id] || [];
     $('#industry').innerHTML = '<div class="page"><a class="back" href="#">← SPURLABS</a><div class="top"><div>' + head('Industries', x.name, x.line) + '</div></div><div class="vis" data-vis></div><div class="cds">' + (x.base_note ? sec('The benchmark', '<p class="big">' + x.base_note + '</p>', x.base ? 'half tint' : 'tint') : '') + (x.base ? sec('The base rate', '<p class="big">' + x.base + '</p><p class="src">Flyvbjerg and Gardner, How Big Things Get Done, 2023, from a database of 16,000 projects.</p>', x.base_note ? 'half' : 'tint') : '') + sec('What goes wrong', list(x.issues)) + '</div><div class="works"><h2 class="h2"><span class="mute">The tools</span> that lead here.</h2>' + frow(ts) + '<p class="note">The films show one illustrative power plant. Walkthroughs of the ' + x.name.toLowerCase() + ' workflow across the lifecycle are given on request.</p></div><div class="cds">' + sec('The tools that lead here', '<ul class="how">' + ts.map((tid) => '<li>' + tl(tid) + '<span>' + TOOL[tid].line + '</span></li>').join('') + '</ul>') + sec('Across the lifecycle', life((st) => ts.filter((tid) => TOOL[tid].stages[st.id]).map((tid) => TOOL[tid].name).join(', '))) + '</div></div>'; window.scrollTo(0, 0); }
@@ -210,18 +230,11 @@
     if (!cur) { eng.set(null); clearCaps(); return; }
     const name = cur.dataset.scene, rc = rectOf(cur.querySelector('.lc-sticky .vis') || cur.querySelector('.vis'));
     let v = null, list = [];
-    if (name === 'hero') {
-      const auto = H.stage < 0 && H.ind < 0;
-      if (auto && t - H.at > 3.6) { H.at = t; H.auto = (H.auto + 1) % 10; if (H.auto === 0) H.cyc = (H.cyc + 1) % ORDER.length; }
-      const id = H.ind >= 0 ? ORDER[H.ind] : ORDER[H.cyc], stg = H.stage >= 0 ? H.stage : H.ind >= 0 ? -1 : H.auto;
-      v = stg >= 0 ? { kind: 'stage', stage: stg, model: id, rect: rc, completion: stg === 6 ? 0.7 : stg === 9 ? 0.55 : 1 } : { kind: 'model', model: id, rect: rc, hover: true };
-      list = anchors(); const nw = $('#hero-now'); if (nw) nw.textContent = (stg >= 0 ? String(stg + 1).padStart(2, '0') + ' ' + STG[stg].name + ' / ' : '') + IX[id].name + (auto ? ' / touring the lifecycle' : '');
-    } else if (name === 'platform') { stepAuto('layer', t, 3.4, 3, layerSel, (n) => { layerSel = n; $$('#layers li').forEach((x, i) => x.classList.toggle('on', i === layerSel)); }, () => $('#layers li.on'));  v = { kind: 'layer', layer: layerSel, stage: layerSel, model: 'ccgt', rect: rc, spin: true }; list = anchors(); }
+    if (name === 'platform') { stepAuto('layer', t, 3.4, 3, layerSel, (n) => { layerSel = n; $$('#layers li').forEach((x, i) => x.classList.toggle('on', i === layerSel)); }, () => $('#layers li.on'));  v = { kind: 'layer', layer: layerSel, stage: layerSel, model: 'ccgt', rect: rc, spin: true }; list = anchors(); }
     else if (name === 'process') v = { kind: 'process', rect: rc, spin: false, yaw: -0.15, pitch: 0.28, dist: 5.6 };
     else if (name === 'lifecycle') { stepAuto('life', t, 3.2, 10, lcSel, (n) => { lcSel = n; lcDetail(); }, () => $('#lc-sel [aria-selected="true"]')); v = { kind: 'stage', stage: lcSel, model: ORDER[lcInd], rect: rc, spin: true, completion: lcSel === 6 ? 0.7 : lcSel === 9 ? 0.55 : 1 }; list = anchors(); }
     else if (name === 'industries') { stepAuto('ind', t, 3, ORDER.length, indSel, (n) => { indSel = n; indNow(); }, () => $('#ind-sel [aria-selected="true"]'));  v = { kind: 'model', model: ORDER[indSel], rect: rc, hover: true }; list = eng.regionAnchors().filter(Boolean).slice(0, 6).map((r) => ({ p: r.p, a: r.name, b: (r.note || '').split(' / ')[0] === r.name ? '' : r.note })); }
     eng.set(v);
-    if (name === 'hero' && v && v.kind === 'model' && eng.hover >= 0) { const ra = eng.regionAnchors()[eng.hover]; if (ra) list = [{ p: ra.p, a: ra.name, b: '' }]; }
     if (rc && list.length) caps(list, rc, name === 'industries'); else clearCaps();
   }
   requestAnimationFrame(tick);
@@ -232,4 +245,8 @@
   const MOVED = { '#tool/realityscan': '#tool/precedent', '#tool/lessons-learned': '#tool/hindsight' };
   function route() { if (MOVED[location.hash]) history.replaceState(null, '', MOVED[location.hash]); closeTools(); const h = location.hash; const isT = h.startsWith('#tool/'), isC = h.startsWith('#customer/'), isI = h.startsWith('#industry/'), isS = h.startsWith('#stage/'), isL = h === '#logo', isN = h === '#insights' || h.startsWith('#spurs'); $('#insights').hidden = !isN; if (isN) insightsPage(h); $('#home').hidden = isT || isL || isC || isI || isS || isN; $('#tool').hidden = !isT; $('#customer').hidden = !isC; $('#industry').hidden = !isI; $('#stage').hidden = !isS; $('#logo').hidden = !isL; const k = h.split('/')[1]; if (isT) toolPage(k); if (isC) custPage(k); if (isI) indPage(k); if (isS) stagePage(k); if (isL) logoPage(); }
   window.addEventListener('hashchange', route); route();
+  /* the bar is clear over the opening colour, and paper after it */
+  let fieldH = 640; const field = () => { const f = $('#tool .screen'); if (!f || $('#tool').hidden) return; const a = f.getBoundingClientRect(); fieldH = Math.round(a.top + scrollY + a.height * .55); root.style.setProperty('--fh', fieldH + 'px'); };
+  field(); addEventListener('resize', field); addEventListener('hashchange', field); if (document.fonts) document.fonts.ready.then(field);
+  const over = () => root.classList.toggle('over', (!$('#home').hidden && scrollY < $('#hero').offsetHeight - 70) || (!$('#tool').hidden && scrollY < fieldH - 70)); over(); addEventListener('scroll', over, { passive: true }); addEventListener('resize', over); addEventListener('hashchange', () => { if (!$('#home').hidden && on[at]) root.style.setProperty('--top', on[at][0].hue); over(); });
 })();
