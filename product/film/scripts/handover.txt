@@ -1,0 +1,25 @@
+Handover | Every system tested, with every record. | Start on the day you promised. | #/handover/systems
+The plant is built, but it cannot start. One certificate is missing. Handover finds it before start-up day.
+= What is ready?
+This is Mesa Ridge near the end. Dark green is finished. Red is behind. Click any part to see what is left.
+> @0.6 click css:svg [aria-label="345 kV switchyard"]
+> @0.85 click css:svg [aria-label="Heat-recovery unit 2"]
+= Is the paperwork good?
+It does not only count the papers. It reads them. This certificate is in the folder, but it ended in June.
+> @0.02 go #/handover/records
+> @0.55 zoom css:.doc = 1.45
+> @0.97 wide
+= Which job stops you?
+Seven small jobs are left, and they all look the same. Sort them by what they stop.
+> @0.02 go #/handover/jobs
+> @0.6 click Sort by what they stop
+Paint can wait. The relief valve cannot. Without it, there is no first fire.
+> @0.12 point Paint missing
+> @0.45 point Relief valve
+= Hand it over
+Then it makes the package, one hundred and ninety six pages, for the people who will run the plant.
+> @0.02 go #/handover/give
+> @0.2 click Make the package
+And you see if they are ready. Not enough people are trained yet.
+> @0.45 point People trained
+You start on time, and nothing gets lost. That is Handover.

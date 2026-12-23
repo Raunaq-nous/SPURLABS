@@ -1,0 +1,27 @@
+Opportunity Map | See the next project before anyone asks for bids. | Be early. Be ready. | #/opportunity-map/map
+By the time a project asks for bids, the best places are taken. Opportunity Map finds it months before.
+= Find it early
+Here are six projects forming in one market. Not one has asked for bids yet.
+> @0.2 point css:svg [aria-label="Mesa Ridge"]
+> @0.7 click css:svg [aria-label="Harbor Point"]
+The number shows how well each one fits you. Say what matters more, and the ranking moves.
+> @0.45 slide Can it be delivered = 1
+= Real evidence
+Every sign has a source. This plant appeared on page forty one of a utility plan.
+> @0.02 go #/opportunity-map/evidence
+> @0.35 click Mesa Ridge
+> @0.65 zoom css:.doc = 1.5
+= Can it be built?
+Then the hard question. Can it be ready in time? Six things decide that, and turbines are eight months late.
+> @0.01 wide
+> @0.05 go #/opportunity-map/limits
+> @0.6 point Gas turbine slots
+Reserve them now, order transformers, and fix the gas. The delay almost disappears.
+> @0.05 click Reserve turbine slots
+> @0.33 click Order transformers early
+> @0.66 click Fix the gas agreement
+= Your next step
+For each project, you see why you can win, what changed, and what to do this week.
+> @0.02 go #/opportunity-map/next
+> @0.5 point What changed this week
+You spend your effort on projects you can win and build. That is Opportunity Map.

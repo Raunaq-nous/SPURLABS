@@ -1,0 +1,24 @@
+Supply Line | Every long order, against the day you need it. | Order in time. Chase what matters. | #/supply-line/orders
+A transformer can take more than two years to make. If you order late, nothing on site can save you. Supply Line watches every order.
+= Where is everything?
+Six big orders, from six cities, to one site. Red ones will arrive late.
+> @0.3 point css:svg [aria-label="Boiler modules"]
+> @0.7 click css:svg [aria-label="Transformers"]
+= Which one hurts?
+Late is not always a problem. The transformers are fourteen weeks late, and the finish does not move.
+> @0.02 go #/supply-line/matter
+> @0.45 point Transformers
+The boiler parts are only six weeks late, and they cost you twenty eight million dollars. So you chase those.
+> @0.35 point css:.wash
+> @0.75 slide Weeks we win back = 0.95
+= The last day to order
+For everything you have not ordered, you see the last safe day. If factories get busier, that day moves closer.
+> @0.02 go #/supply-line/last
+> @0.6 slide Factories get busier by = 0.7
+= Choose the factory
+Compare the factories. This one promises to be fast, but it is late half of the time.
+> @0.02 go #/supply-line/factories
+> @0.45 click Changwon
+And if two projects want the same place in line, you see who needs it more.
+> @0.45 click Harbor Point
+Everything arrives when the work needs it. That is Supply Line.

@@ -1,0 +1,30 @@
+Costline | Every dollar on one line you can open. | A number you can defend. | #/cost-line/line
+Someone asks where a number came from, and nobody knows. Costline puts every dollar on one line, and you can open all of it.
+= The whole project
+This is Mesa Ridge. Two point three six billion dollars, from the turbines to the last permit.
+> @0.3 point css:svg [aria-label^="Gas turbine"]
+> @0.75 click css:svg [aria-label^="Piping"]
+If equipment prices rise by twenty percent, the whole line moves at once.
+> @0.2 slide Equipment prices = 0.78
+= Open any number
+Piping costs two hundred million. Here is how. The pipe, the labor, the material, and the page the wage came from.
+> @0.02 go #/cost-line/trace
+> @0.4 point Labor for each
+> @0.8 point css:mark
+= Test the offers
+Three companies offer turbines. Bidder C looks cheapest. Compare with what it should cost.
+> @0.02 go #/cost-line/offers
+> @0.7 click Compare with what
+Now you see it. The service costs almost double, and the spare parts are missing.
+> @0.3 zoom css:tbody tr:nth-child(5) = 1.35
+> @0.95 wide
+= The whole life
+Building the plant is only a quarter of the story. For thirty years, gas costs twice as much as the plant.
+> @0.02 go #/cost-line/life
+> @0.6 point Gas
+= What changed
+When the estimate changes, you see each line that moved, before it counts. And how much reserve is still free.
+> @0.02 go #/cost-line/changes
+> @0.4 click Accept these changes
+> @0.8 point Still free
+Your number holds up, whoever asks. That is Costline.

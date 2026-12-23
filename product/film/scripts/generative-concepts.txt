@@ -1,0 +1,24 @@
+Generative Concepts | Every way to build it, drawn and priced. | The best plan, not the first plan. | #/generative-concepts/layouts
+Most projects build the first idea that works. Generative Concepts draws every idea, and finds the best one.
+= Draw every layout
+Give it the site and the brief. For Mesa Ridge, it draws one hundred and ninety two different plants.
+> @0.3 point The brief
+Then it tests each one. Can the crane reach? Is the fire road clear? Thirty six pass.
+> @0.08 click Test against the rules
+= Nothing is hidden
+You can see why the others failed. Here the power line crosses the site. If a rule changes, they come back.
+> @0.02 go #/generative-concepts/rejected
+> @0.35 click Power line crosses
+= Compare for life
+Now compare what is left, over the whole life of the plant. When gas gets expensive, another layout can win.
+> @0.02 go #/generative-concepts/compare
+> @0.5 slide Price of gas = 0.95
+You also see the carbon, both to build it and to run it.
+> @0.3 point Carbon to build
+= Other ideas
+And bigger choices. Water cooling is eighty eight million cheaper, but there is no water here.
+> @0.02 go #/generative-concepts/alternatives
+> @0.35 click Wet-cooled
+One big turbine saves more. But when it stops, half your plant stops.
+> @0.1 click One big turbine
+You choose the best plant for its whole life, and you can prove why. That is Generative Concepts.

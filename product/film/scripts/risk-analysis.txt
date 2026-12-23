@@ -1,0 +1,27 @@
+Risk Analysis | Every risk, with a price and an owner. | Set money aside for real reasons. | #/risk-analysis/risks
+Most teams add ten percent, and hope. Risk Analysis shows what could really happen, and what it would cost.
+= What could go wrong?
+Mesa Ridge has fifteen risks. Right means more likely. Up means more money. The biggest one is finding enough workers.
+> @0.7 point css:svg [aria-label="Craft labor shortage"]
+Each risk has a price, a number of days, a person, and a plan.
+> @0.1 click css:svg [aria-label^="Condenser fabricator"]
+> @0.6 point Who holds it
+= Risks nobody wrote down
+It reads your documents too. The ground report says soft clay, and nobody had made that a risk. You approve it.
+> @0.02 go #/risk-analysis/found
+> @0.3 point css:mark
+> @0.8 click Approve this risk
+= Build it 4,000 times
+Then it builds your project four thousand times. How sure do you want to be? For eight in ten, you need this much.
+> @0.02 go #/risk-analysis/range
+> @0.55 slide Confidence = 0.82
+= What matters most
+Only a few risks do most of the damage. You see which ones, and who can do something about them.
+> @0.02 go #/risk-analysis/drivers
+> @0.6 click Days
+= Test the fix first
+Before you pay for a fix, try it. A labor agreement costs three million, and takes many more off the risk.
+> @0.02 go #/risk-analysis/fix
+> @0.35 click Try #1
+> @0.8 point less money at risk
+Your reserve has a reason, and every risk has an owner. That is Risk Analysis.

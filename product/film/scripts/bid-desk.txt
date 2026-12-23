@@ -1,0 +1,27 @@
+Bid Desk | Should you bid, and at what price? | Win the work you can make money on. | #/bid-desk/terms
+Contractors do not lose money because they cannot build. They lose it in the contract. Bid Desk reads it before you sign.
+= Read the terms
+This clause says you pay three hundred and fifty thousand dollars for each late day, with no limit. That could cost you thirty one million.
+> @0.05 zoom css:.doc = 1.3
+> @0.6 wide
+> @0.75 point Likely cost to us
+Bid Desk tells you what to ask for instead. A limit. A shared risk for the ground. A fair price for steel.
+> @0.12 click Add to our terms
+> @0.35 click The Contractor accepts all
+> @0.5 click Add to our terms
+> @0.72 click Prices are fixed
+> @0.86 click Add to our terms
+= Test the dates
+It builds your own schedule from the tender. Two of their dates do not hold, so the questions are already written.
+> @0.02 go #/bid-desk/dates
+> @0.45 point Does not hold
+> @0.85 point Can piping finish
+= Set the price
+Now it runs the job fourteen hundred times. Grey is a thin profit. Red is a loss. Move your price, and see your chance.
+> @0.02 go #/bid-desk/price
+> @0.7 slide Bid = 0.42
+= Decide
+And you get one page. Bid, or not yet, with the reasons, and how your last bids ended.
+> @0.02 go #/bid-desk/decision
+> @0.7 point Our last bids
+You bid on work you can win, build and earn from. That is Bid Desk.

@@ -1,0 +1,28 @@
+Change Ledger | Every change, checked before you agree. | Pay for what you owe. Nothing more. | #/change-ledger/owed
+Extra work is where budgets quietly disappear. Change Ledger checks every request before you say yes.
+= Do you owe it?
+The contractor asks for four point nine million, for extra pipe supports. The contract says yes, but only in part.
+> @0.35 point Extra pipe supports
+> @0.8 point Yes, in part
+Night work? No. And the notice came four days too late.
+> @0.05 click Night work premium
+> @0.6 point The notice came
+= A fair price
+Next, the price, line by line. The crane is already on site. The welding rate is too high. A fair price is two point nine.
+> @0.02 go #/change-ledger/price
+> @0.3 point Already on site
+> @0.8 point $2.9M
+= Does it cost time?
+They also want fourteen days. Put the change into the real schedule. The finish does not move.
+> @0.02 go #/change-ledger/time
+> @0.45 click Insert the change
+> @0.85 point 0 days
+= One ledger
+Agree, and the reserve goes down in front of you. One list, for every change, on both sides.
+> @0.02 go #/change-ledger/ledger
+> @0.12 click Agree at $2.9M
+= Stop the cause
+And you see why they keep coming. Seven of thirteen came from late design. Fix that, and the rest get easier.
+> @0.02 go #/change-ledger/causes
+> @0.5 point Late design
+You pay what is fair, and you fight less. That is Change Ledger.

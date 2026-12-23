@@ -1,0 +1,26 @@
+Investment Case | Is it still worth building? | A case that is always today's case. | #/investment-case/case
+You approve a project on one set of numbers. Then the project changes, and the numbers do not. Investment Case changes with it.
+= The money, year by year
+This is Mesa Ridge. Money goes out for four years. Then it comes back, year after year.
+> @0.35 point Paid back
+Make the plant cost more, or finish later. You see at once what the owners earn.
+> @0.12 slide Cost to build = 0.8
+> @0.6 slide Days late = 0.6
+= Three futures
+So look at three futures. If all goes well, it earns eleven point eight percent. In the careful one, it falls below the limit.
+> @0.02 go #/investment-case/three
+> @0.45 point 11.8%
+> @0.8 point 8.5%
+= The price of late
+Each late day costs six hundred and seventy thousand dollars. Three months late is sixty million.
+> @0.02 go #/investment-case/late
+> @0.5 slide Days after the promised date = 0.3
+= Will the bank agree?
+Borrow more, and the owners pay less. But at some point, the bank says no.
+> @0.02 go #/investment-case/funding
+> @0.35 slide Share from loans = 0.8
+= Tell the board
+Then it writes the memo, from the same numbers. You read it, and you approve it.
+> @0.02 go #/investment-case/memo
+> @0.7 click Read it, then approve
+You always know if it is still worth building. That is Investment Case.

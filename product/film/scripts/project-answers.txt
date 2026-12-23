@@ -1,0 +1,24 @@
+Project Answers | Ask in plain words. See the working. | An answer in a minute, not in a month. | #/project-answers/ask
+You have a simple question, and you wait two weeks for a report. Project Answers gives you the answer now.
+= Just ask
+Type it the way you would say it. Why did the finish move?
+> @0.2 type Ask a question = Why did the finish move this month?
+> @0.92 click css:.ask .btn
+It moved twenty days, because piping is slow. And next to it, you see where each number came from.
+> @0.45 point Where it comes from
+= Check it yourself
+Do not trust it? Good. Here is the same sum with the AI switched off. Change the speed, and the days change.
+> @0.02 go #/project-answers/check
+> @0.7 slide Real speed = 0.2
+= It tells you first
+And some things should not wait for a question. If the finish moves, it writes to the person who can act.
+> @0.02 go #/project-answers/sent
+> @0.55 point The finish moved
+Each person sees only what their job allows. The contractor cannot see your reserve.
+> @0.3 click Contractor
+> @0.75 point Hidden
+= Nothing is forgotten
+Every answer is kept, with the data of that day. So you always know what you were told, and when.
+> @0.02 go #/project-answers/record
+> @0.5 click 31 Aug 2028
+You ask, you see the proof, and you decide. That is Project Answers.

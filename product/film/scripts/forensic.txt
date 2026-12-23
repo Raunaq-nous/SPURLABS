@@ -1,0 +1,29 @@
+Forensic | What happened, why, and what it is worth. | Settle it with facts. Then start again. | #/forensic/case
+When a project goes wrong, everyone has a story. Forensic finds out what really happened, and what it is worth.
+= Was the plan wrong?
+It starts with the first business case, and gives it eight checks. This one passed three.
+> @0.3 point Compared with past
+> @0.8 point 3 of 8
+= Who caused the delay?
+Then the days. Five events claim two hundred and thirty five late days. Keep only what moved the finish.
+> @0.02 go #/forensic/days
+> @0.65 click Keep only what
+One hundred and ten are left. Fifty two belong to the owner, and twenty to the contractor.
+> @0.4 click css:svg [aria-label="Air permit appeal"]
+> @0.75 click css:svg [aria-label="Piping crews slow"]
+= Why it happened
+Was it a mistake, too much hope, or somebody's reward? Each answer comes with the document that shows it.
+> @0.02 go #/forensic/why
+> @0.45 click Piping output too high
+> @0.75 point css:mark
+= What the claim is worth
+The contractor asks for sixty one million. The evidence supports thirty eight. Count the days another way, and it stays close.
+> @0.02 go #/forensic/claim
+> @0.4 point $38M
+> @0.72 click Plan against actual
+= Start again
+And then a new plan. Two methods agree within four million dollars, and new rules help it hold.
+> @0.02 go #/forensic/reset
+> @0.3 point The new promise
+> @0.75 point The owner makes the forecast
+Less argument. More proof. And a plan that holds. That is Forensic.
