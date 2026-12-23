@@ -25,7 +25,8 @@
 
   /* pictures: white models, with the part that matters in blue. The ground says which phase it belongs to */
   const PH = { Develop: 'sky', Deliver: 'sun', Operate: 'leaf' }, SG = (st) => PH[st.phase], TG = (t) => ({ Deliver: 'sun', Recover: 'sun', Operate: 'leaf' }[t.step] || 'sky');
-  const pic = (id, alt, small) => '<img class="pic" loading="lazy" decoding="async" width="1536" height="1024" src="pictures/' + (small ? 's/' : '') + id + '.webp" alt="' + (alt || '') + '">';
+  const ground = (id) => (/^[ic]-/.test(id) ? 'stone' : { 'l-frontline': 'sky', 'l-integrated': 'sun', 'l-portfolio': 'leaf', 'n-base-rates': 'sun', 'n-outside-view': 'sky' }[id] || (id.startsWith('s-') ? SG(STG[SI[id.slice(2)]]) : TG(TOOL[id])));
+  const pic = (id, alt, small) => '<img class="pic" style="background:var(--' + ground(id) + ')" loading="lazy" decoding="async" width="1536" height="1024" src="pictures/' + (small ? 's/' : '') + id + '.webp" alt="' + (alt || '') + '">';
 
   /* films: a card for each tool, a player, and the live demo */
   const FL = S.FILMS || {}, clock = (n) => Math.floor(n / 60) + ':' + String(n % 60).padStart(2, '0');
@@ -182,7 +183,7 @@
     const slug = (h || '').split('/')[1], a = SPURS.find((x) => x.slug === slug);
     if (a) { $('#insights').innerHTML = phead(slug === 'base-rates' ? 'sun' : 'sky', 'n-' + slug, a.title, a.kind, a.title, a.lede).replace('href="#">← SPURLABS', 'href="#spurs">← Spurs') + '<div class="page">' + a.ch.map(([t2, b]) => sec(t2, '<p class="big">' + b + '</p>')).join('') + '<p class="src">Source: Flyvbjerg and Gardner, How Big Things Get Done, 2023.</p></div>'; window.scrollTo(0, 0); return; }
     const CATS = ['Analysis', 'Articles', 'Case studies', 'Solution briefs', 'Implementations', 'Industry updates'];
-    $('#insights').innerHTML = phead('leaf', 'hindsight-leaf', 'Finished projects', 'Spurs', 'Spurs', 'Long-form analysis of capital projects, industry by industry, with the evidence behind it.').replace('hindsight-leaf', 'l-portfolio') + '<div class="page"><div class="ins">' + SPURS.map((x) => '<a class="tile" href="#spurs/' + x.slug + '">' + pic('n-' + x.slug) + '<i>' + x.kind + '</i><b>' + x.title + '</b><span>' + x.lede + '</span></a>').join('') + '</div>' + sec('In research', list(CATS.map((c) => c + ': built with each industry study'))) + '</div>'; window.scrollTo(0, 0); }
+    $('#insights').innerHTML = phead('leaf', 'l-portfolio', 'Finished projects', 'Spurs', 'Spurs', 'Long-form analysis of capital projects, industry by industry, with the evidence behind it.') + '<div class="page"><div class="ins">' + SPURS.map((x) => '<a class="tile" href="#spurs/' + x.slug + '">' + pic('n-' + x.slug) + '<i>' + x.kind + '</i><b>' + x.title + '</b><span>' + x.lede + '</span></a>').join('') + '</div>' + sec('In research', list(CATS.map((c) => c + ': built with each industry study'))) + '</div>'; window.scrollTo(0, 0); }
   /* logo study */
   function logoPage() {
     const wm = (a, b, c1, c2) => '<svg class="wm" viewBox="0 0 150 22"><text x="0" y="17.5"><tspan style="font-weight:' + a + ';fill:' + c1 + '">SPUR</tspan><tspan style="font-weight:' + b + ';fill:' + c2 + '">LABS</tspan></text></svg>';
@@ -197,4 +198,6 @@
   function route() { if (MOVED[location.hash]) history.replaceState(null, '', MOVED[location.hash]); closeTools(); const h = location.hash; const isT = h.startsWith('#tool/'), isC = h.startsWith('#customer/'), isI = h.startsWith('#industry/'), isS = h.startsWith('#stage/'), isL = h === '#logo', isN = h === '#insights' || h.startsWith('#spurs'); $('#insights').hidden = !isN; if (isN) insightsPage(h); $('#home').hidden = isT || isL || isC || isI || isS || isN; $('#tool').hidden = !isT; $('#customer').hidden = !isC; $('#industry').hidden = !isI; $('#stage').hidden = !isS; $('#logo').hidden = !isL; const k = h.split('/')[1]; if (isT) toolPage(k); if (isC) custPage(k); if (isI) indPage(k); if (isS) stagePage(k); if (isL) logoPage(); }
   window.addEventListener('hashchange', () => { route(); top(); }); route();
   addEventListener('scroll', top, { passive: true }); addEventListener('resize', top); top();
+  /* once the page has settled, fetch the small pictures so nothing arrives late while scrolling */
+  addEventListener('load', () => setTimeout(() => $$('#home img[loading="lazy"]').forEach((x) => (x.loading = 'eager')), 1200));
 })();
